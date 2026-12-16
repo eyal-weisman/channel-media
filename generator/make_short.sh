@@ -8,6 +8,7 @@ gcc -O3 -march=native -ffast-math -DW=1080 -DH=1920 -DSECS=$SECS "$SRC" -o /tmp/
 case $SCENE in snow) DPS=0;; window) DPS=160;; *) DPS=60;; esac
 python3 audio_v2.py /tmp/a.wav "$SECS" "" "$DPS" "$SEED" >/dev/null
 if [ "$HOOK" = 1 ] && [ "$SCENE" != snow ]; then python3 thunder_add.py /tmp/a.wav /tmp/a2.wav 0.05; FL="eq=brightness=0.45:contrast=0.7:enable='lt(t,0.13)',eq=brightness=0.22:enable='between(t,0.26,0.42)',"; else cp /tmp/a.wav /tmp/a2.wav; FL=""; fi
+[ "$SCENE" = snow ] && { ffmpeg -loglevel error -y -i /tmp/a2.wav -af "lowpass=f=600,lowpass=f=600,tremolo=f=0.15:d=0.5,volume=2.2" /tmp/a3.wav; mv /tmp/a3.wav /tmp/a2.wav; }
 B=/usr/share/fonts/truetype/dejavu/DejaVuSans-Bold.ttf
 esc(){ printf '%s' "$1" | sed "s/'/’/g; s/:/\\\\:/g"; }
 /tmp/scene_$SCENE | ffmpeg -loglevel error -y -f rawvideo -pix_fmt rgb24 -s 1080x1920 -r 30 -i - -i /tmp/a2.wav \
