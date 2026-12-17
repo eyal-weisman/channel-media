@@ -12,5 +12,5 @@ Strategy: (1) "real night" non-repeating 8h videos that fade to dark, no thunder
 ## Image-based scenes (Gemini images by Eyal, animated here)
 - `scenes/cabin/` — cabin_source.jpg (Gemini, realistic → mark "altered or synthetic" on upload), cabin.c (rain on window, fire flicker, cup steam; reads bg.rgb 1920x1080: `ffmpeg -i cabin_source.jpg -vf scale=1920:1080 -f rawvideo -pix_fmt rgb24 bg.rgb`), fire_audio.py (crackle + roar loop).
 - `generator/night_audio.py HOURS` — non-repeating "real night" audio (s16le 48 kHz stereo to stdout; heavy rain, thunder only in first 25 min, softens over the night).
-- Long "real night" video = 15 min of scene fading to black + black segment + night audio, assembled on Eyal's PC with Build-NightVideo.ps1 (files <400 MB each to send).
+- Long "real night" video = 15 min of scene fading to black + black segment + night audio, assembled on Eyal's PC with `long/<slug>/Build-NightVideo.ps1` (downloads a 20 s seamless scene loop + night_audio.py from this repo, pipes the audio into ffmpeg; needs ffmpeg + Python/numpy). Each long video folder also has thumbnail.jpg and UPLOAD.md (title, description, tags, Studio settings).
 - Plan doc: https://claude.ai/artifact/VV2y3N8or7WH6jpjMMGeNf
