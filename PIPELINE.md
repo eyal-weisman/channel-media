@@ -2,7 +2,7 @@
 
 - `generator/*.c` — procedural scenes (rain = city skyline, window = rain on glass with bokeh, snow = pine forest). Raw RGB frames to stdout; `-DW -DH -DSECS` set size/length; loops are seamless.
 - `generator/audio_v2.py out.wav secs "thunder,times" drops_per_sec seed` — original rain audio, seamless loop, no clicks.
-- `generator/make_short.sh scene out.mp4 "line1" "line2" [secs] [seed] [hook]` — finished vertical Short.
+- `generator/make_short.sh scene out.mp4 "line1" "line2" [secs] [seed] [hook]` — finished vertical Short. `scene` can also be an image scene in `scenes/<name>/` (e.g. `cabin`): the animated still is shown large in the middle over a blurred copy, audio = rain + that scene's fire_audio.py. Mark "altered or synthetic" in Studio for these.
 - Finished Shorts go in `shorts/` (<100 MB each); upload via Windsor `youtube_upload_video` from the raw.githubusercontent.com URL, always **private**. Publishing needs Eyal's explicit OK.
 - `shorts/LOG.md` — what was uploaded, when, video id.
 
