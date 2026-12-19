@@ -17,3 +17,6 @@
 | short04 D0SrqFVJE4U | quiet POV | 5 | n/a yet | n/a |
 | long mPcLywxSwWM (8h) | — | 4 | 3 | avg view 0.5% |
 Reading: first two Shorts got YouTube's new-channel test batch, but ~87% swiped away; distribution then dropped. Quiet-vs-lightning is confounded with that drop, so no verdict yet.
+
+## Experiment change 2026-12-19 (approved by Eyal)
+Next 3 Shorts (2026-12-20..22): scene = Gemini cabin (`make_short.sh cabin ... hook 0`), quiet POV text opening, new text each. Compare "stayed to watch" at 72h vs short03-05. Hypothesis: 13% -> 25%+. Mark "altered or synthetic" in Studio.
