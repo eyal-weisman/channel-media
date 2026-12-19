@@ -5,5 +5,15 @@
 | 2026-12-16 | short01_rainy_city_night.mp4 | hYH8CJsIWUY | public | lightning hook (baseline) |
 | 2026-12-16 | short02 (v2, uploaded manually) | j8wFltUicm4 | public | lightning hook (baseline) |
 | 2026-12-17 | short03_snow_forest.mp4 | EE1JDUyABic | public (approved 2026-12-17) | hook test: quiet POV-text opening, no lightning (vs short01/02); measure "stayed to watch" 72h after publish |
-| 2026-12-18 | short04_window_quiet.mp4 | D0SrqFVJE4U | private – awaiting approval | hook test: quiet POV-text opening, no lightning, same window scene as lightning-hook short02 (direct A/B); measure "stayed to watch" 72h after publish |
+| 2026-12-18 | short04_window_quiet.mp4 | D0SrqFVJE4U | public (published by Eyal) | hook test: quiet POV-text opening, no lightning, same window scene as lightning-hook short02 (direct A/B); measure "stayed to watch" 72h after publish |
 | 2026-12-19 | short05_city_quiet.mp4 | cIi55Wj1oT8 | private – awaiting approval | hook test: quiet POV-text opening, no lightning, same city scene as lightning-hook short01 (direct A/B); measure "stayed to watch" 72h after publish |
+
+## Data check 2026-12-19 (Windsor; analytics lag ~2 days, lifetime views as of today)
+| video | hook | lifetime views | day-1 views | engaged/views day 1 |
+|---|---|---|---|---|
+| short01 hYH8CJsIWUY | lightning | 419 | 416 | 56/416 = 13% |
+| short02 j8wFltUicm4 | lightning | 140 | 131 | 17/131 = 13% |
+| short03 EE1JDUyABic | quiet POV | 20 | 6 | 4/6 (too few) |
+| short04 D0SrqFVJE4U | quiet POV | 5 | n/a yet | n/a |
+| long mPcLywxSwWM (8h) | — | 4 | 3 | avg view 0.5% |
+Reading: first two Shorts got YouTube's new-channel test batch, but ~87% swiped away; distribution then dropped. Quiet-vs-lightning is confounded with that drop, so no verdict yet.
