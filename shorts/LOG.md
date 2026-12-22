@@ -9,6 +9,7 @@
 | 2026-12-19 | short05_city_quiet.mp4 | cIi55Wj1oT8 | private – awaiting approval | hook test: quiet POV-text opening, no lightning, same city scene as lightning-hook short01 (direct A/B); measure "stayed to watch" 72h after publish |
 | 2026-12-20 | short06_cabin_fire.mp4 | qcWziYb5VvI | private – awaiting approval | scene test 1/3: Gemini cabin (realistic) vs illustrated short03-05, quiet POV text, no lightning; measure "stayed to watch" 72h after publish; mark "altered or synthetic" |
 | 2026-12-21 | short07_cabin_embers.mp4 | mlNpbtM9f_w | private – awaiting approval | scene test 2/3: Gemini cabin (realistic) vs illustrated short03-05, quiet POV text ("POV: 2am and you're still warm"), no lightning, seed 7; measure "stayed to watch" 72h after publish; mark "altered or synthetic" |
+| 2026-12-22 | short08_cabin_nowifi.mp4 | iOMBcYXlk90 | private – awaiting approval | scene test 3/3: Gemini cabin (realistic) vs illustrated short03-05, quiet text opening ("This cabin has no Wi-Fi"), no lightning, seed 13; measure "stayed to watch" 72h after publish; mark "altered or synthetic" |
 
 ## Data check 2026-12-19 (Windsor; analytics lag ~2 days, lifetime views as of today)
 | video | hook | lifetime views | day-1 views | engaged/views day 1 |
