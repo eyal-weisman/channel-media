@@ -50,3 +50,6 @@ Earth and Moon maps: NASA. Original animation and sound design, made from scratc
 Which disaster should we simulate next?
 
 #space #science #whatif #moon #earth #physics #astronomy #shorts
+
+## Early reading for short10 (2026-12-23 22:42 Israel, from Eyal's Studio)
+100 views, 35% stayed to watch (rain Shorts: 13%; day-30 target: 50%). Early and small sample, not the 72h measurement. Opening type = question.
