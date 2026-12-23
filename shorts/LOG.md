@@ -28,7 +28,7 @@ Next 3 Shorts (2026-12-20..22): scene = Gemini cabin (`make_short.sh cabin ... h
 
 ## Channel conversion 2026-12-23 (decided by Eyal)
 Rain & sleep -> realistic science-disaster simulations. Rain Shorts short05-09 stay private and are not to be published. The cabin scene test closed without a result.
-Eyal approved the look of short10 as THE channel format, and gave standing approval to publish one Short a day in this format as public.
+Eyal approved the look of short10 as THE channel format, and asked for one Short a day in this format. Later the same day he chose: Claude uploads PRIVATE, Eyal marks "AI use: yes" and makes it public.
 Hook test: alternate the opening type (question / surprising claim), 3 of each, label the type in every row. Next = claim.
 
 ## Upload metadata for short10
