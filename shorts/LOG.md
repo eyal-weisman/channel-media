@@ -11,7 +11,7 @@
 | 2026-12-21 | short07_cabin_embers.mp4 | mlNpbtM9f_w | private – awaiting approval | scene test 2/3: Gemini cabin (realistic) vs illustrated short03-05, quiet POV text ("POV: 2am and you're still warm"), no lightning, seed 7; measure "stayed to watch" 72h after publish; mark "altered or synthetic" |
 | 2026-12-22 | short08_cabin_nowifi.mp4 | iOMBcYXlk90 | private – awaiting approval | scene test 3/3: Gemini cabin (realistic) vs illustrated short03-05, quiet text opening ("This cabin has no Wi-Fi"), no lightning, seed 13; measure "stayed to watch" 72h after publish; mark "altered or synthetic" |
 | 2026-12-23 | short09_cabin_stay.mp4 | 38RTHa1Msac | private – awaiting approval | scene test extra sample 4: Gemini cabin (realistic) vs illustrated short03-05, quiet text opening ("Nobody knows you're here"), no lightning, seed 21; added while 3/3 window awaits publish+72h; mark "altered or synthetic" |
-| 2026-12-23 | short10_moon_falls.mp4 | PENDING UPLOAD | approved by Eyal 2026-12-23 to publish PUBLIC; Windsor daily limit was used, upload on 2026-12-24 | hook test, type = question ("What if the Moon fell to Earth?"); new science-disaster format, realistic renderer |
+| 2026-12-23 | short10_moon_falls.mp4 | uploaded manually by Eyal (id to be filled in from Windsor get_data) | public, published by Eyal himself on 2026-12-23. DO NOT UPLOAD AGAIN; make a new Short on 2026-12-24 | hook test, type = question ("What if the Moon fell to Earth?"); new science-disaster format, realistic renderer |
 
 ## Data check 2026-12-19 (Windsor; analytics lag ~2 days, lifetime views as of today)
 | video | hook | lifetime views | day-1 views | engaged/views day 1 |
