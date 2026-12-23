@@ -11,6 +11,7 @@
 | 2026-12-21 | short07_cabin_embers.mp4 | mlNpbtM9f_w | private – awaiting approval | scene test 2/3: Gemini cabin (realistic) vs illustrated short03-05, quiet POV text ("POV: 2am and you're still warm"), no lightning, seed 7; measure "stayed to watch" 72h after publish; mark "altered or synthetic" |
 | 2026-12-22 | short08_cabin_nowifi.mp4 | iOMBcYXlk90 | private – awaiting approval | scene test 3/3: Gemini cabin (realistic) vs illustrated short03-05, quiet text opening ("This cabin has no Wi-Fi"), no lightning, seed 13; measure "stayed to watch" 72h after publish; mark "altered or synthetic" |
 | 2026-12-23 | short09_cabin_stay.mp4 | 38RTHa1Msac | private – awaiting approval | scene test extra sample 4: Gemini cabin (realistic) vs illustrated short03-05, quiet text opening ("Nobody knows you're here"), no lightning, seed 21; added while 3/3 window awaits publish+72h; mark "altered or synthetic" |
+| 2026-12-23 | short10_moon_falls.mp4 | PENDING UPLOAD | approved by Eyal 2026-12-23 to publish PUBLIC; Windsor daily limit was used, upload on 2026-12-24 | hook test, type = question ("What if the Moon fell to Earth?"); new science-disaster format, realistic renderer |
 
 ## Data check 2026-12-19 (Windsor; analytics lag ~2 days, lifetime views as of today)
 | video | hook | lifetime views | day-1 views | engaged/views day 1 |
@@ -24,3 +25,28 @@ Reading: first two Shorts got YouTube's new-channel test batch, but ~87% swiped 
 
 ## Experiment change 2026-12-19 (approved by Eyal)
 Next 3 Shorts (2026-12-20..22): scene = Gemini cabin (`make_short.sh cabin ... hook 0`), quiet POV text opening, new text each. Compare "stayed to watch" at 72h vs short03-05. Hypothesis: 13% -> 25%+. Mark "altered or synthetic" in Studio.
+
+## Channel conversion 2026-12-23 (decided by Eyal)
+Rain & sleep -> realistic science-disaster simulations. Rain Shorts short05-09 stay private and are not to be published. The cabin scene test closed without a result.
+Eyal approved the look of short10 as THE channel format, and gave standing approval to publish one Short a day in this format as public.
+Hook test: alternate the opening type (question / surprising claim), 3 of each, label the type in every row. Next = claim.
+
+## Upload metadata for short10
+Title: What If the Moon Fell to Earth? 🌕💥 #space #science #whatif
+Category 28, public, not made for kids. Tags: what if, moon, moon falls to earth, roche limit, space simulation, astronomy, physics, science explained, earth, shorts
+Description:
+What if the Moon fell to Earth? It would never hit us in one piece.
+
+• At half its distance, the Moon's tidal pull would be about 8x stronger (tidal force grows with 1/distance³).
+• Around 18,000 km from Earth's center it would cross the Roche limit, where Earth's gravity pulls it apart.
+• The debris would spread into a ring, and part of it would rain down.
+• In reality the Moon is moving away from us, about 3.8 cm every year.
+
+This is a thought experiment, not a prediction. Animation is not to scale.
+More on the drifting Moon: https://www.space.com/astronomy/moon/the-moon-is-getting-slightly-farther-away-from-the-earth-each-year-a-physicist-explains-why
+
+Earth and Moon maps: NASA. Original animation and sound design, made from scratch for this channel.
+
+Which disaster should we simulate next?
+
+#space #science #whatif #moon #earth #physics #astronomy #shorts
