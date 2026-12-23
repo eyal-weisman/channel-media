@@ -53,3 +53,9 @@ Which disaster should we simulate next?
 
 ## Early reading for short10 (2026-12-23 22:42 Israel, from Eyal's Studio)
 100 views, 35% stayed to watch (rain Shorts: 13%; day-30 target: 50%). Early and small sample, not the 72h measurement. Opening type = question.
+
+## Next topic: 2026-12-24 (use this one unless Eyal asked for another)
+Title: "What If Earth Fell Into the Sun?" Opening type = surprising claim. Hook: "Earth would hit the Sun / in just 65 days".
+Premise: Earth's orbital motion stops and it falls. Live counter: days left + distance to the Sun.
+Own calculations, verify all before use: free fall from 1 AU = 365.25/(4*sqrt(2)) = 64.6 days; arrival speed about 600 km/s; the Sun's tides tear a fluid Earth apart only about 1.5 solar radii from its centre.
+Story: Sun grows in frame, oceans boil, atmosphere stripped, surface melts, Earth stretched and swallowed. Calming twist: Earth moves about 30 km/s sideways and nothing known could stop it.
