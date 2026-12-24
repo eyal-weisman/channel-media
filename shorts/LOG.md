@@ -88,4 +88,5 @@ Eyal may have little time, so short12 (black hole, for 25.12) was built and uplo
 short12 estimates (parabolic free fall, 10 solar masses): 3.6 h from 10 million km; tides 15,000x the Moon's there, 51,000x at 6.7 million km; tidal pull equals surface gravity at 1.2 million km, 9 min before the end. Gaia BH1 about 1,600 light-years, about 10 solar masses (CfA); disk about 12 million C (NASA SVS 11206).
 
 ## Views reported by Eyal (2026-12-24, ~11:00 Israel)
-short10 Moon falls (hook = question, published 23.12): 1.8K views. short11 Earth into the Sun (hook = claim, published 24.12): 56 views. Not yet comparable: short10 had about a day more. Ask for "stayed to watch" for both in the Friday review before deciding anything.
+short10 Moon falls (hook = question, published 23.12): 1.8K views. short11 Earth into the Sun (hook = claim, published 24.12): 56 views. Not yet comparable: short10 had about 12 hours more (corrected from Studio). Ask for "stayed to watch" for both in the Friday review before deciding anything.
+Studio screenshot, 24.12 (later the same day): short11 at 2h58m: 578 views, 20 likes, 3 comments (includes Eyal's own replies, if any). short10 at 14h59m: 1.8K views, 27 likes, 1 comment. Channel, last 28 days: 2.4K views, 7.9 watch hours. Eyal reported 5 subscribers. short12 stays private until the morning of 25.12, as agreed.
