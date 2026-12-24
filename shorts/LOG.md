@@ -100,3 +100,6 @@ The daily task runs Sunday to Friday. Never send Eyal a message or notification 
 
 Studio, 24.12, about 4 h after publishing: short11 (Sun) 1.3K views, 5.1 watch hours (about 14 s per view of 39 s, rounded), "stayed to watch" 64.2% as given by Eyal. Still needed: the same number for short10 (Moon). The public view counter lags Studio (873 against 1.3K), so use Studio numbers.
 short10 (Moon) "stayed to watch": 60.8% as given by Eyal on 24.12. Against short11 (Sun) 64.2%: a 3.4-point gap, early numbers, and the two differ in topic, hook type and cold open, so no conclusion about any one of them. Both are above the plan's 50% target. Measure both again 72 h after publishing.
+
+## short12b: more realistic black hole (Eyal asked, 2026-12-24)
+shorts/short12b_black_hole.mp4, NOT UPLOADED. Same narration, captions and timing as short12 (l3L_nFEvyMg); new picture: solid molten teardrop instead of a hollow shell, stream on integrated orbits that is bent by the traced light, brighter cold open. Generator: bh2.c + make_bh2_short.sh (render about 11 min). Waiting for Eyal's choice: he uploads the file himself, or the 25.12 run uploads it private (it then uses that day's upload, and the asteroid is uploaded on Sunday). Without an answer: do not upload it, and short12 is published as planned. Never publish both versions.
