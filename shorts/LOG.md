@@ -13,7 +13,7 @@
 | 2026-12-23 | short09_cabin_stay.mp4 | 38RTHa1Msac | private – awaiting approval | scene test extra sample 4: Gemini cabin (realistic) vs illustrated short03-05, quiet text opening ("Nobody knows you're here"), no lightning, seed 21; added while 3/3 window awaits publish+72h; mark "altered or synthetic" |
 | 2026-12-23 | short10_moon_falls.mp4 | uploaded manually by Eyal (id to be filled in from Windsor get_data) | public, published by Eyal himself on 2026-12-23. DO NOT UPLOAD AGAIN; make a new Short on 2026-12-24 | hook test, type = question ("What if the Moon fell to Earth?"); new science-disaster format, realistic renderer |
 | 2026-12-24 | short11_earth_sun.mp4 | uploaded manually by Eyal (id to be filled in from Windsor get_data) | public, published by Eyal 2026-12-24 | opening type = claim ("Earth would hit the Sun in just 65 days") + first COLD OPEN: 2.2 s of the climax, 0.7 s rewind, "65 days earlier..." |
-| 2026-12-24 (for 25.12) | short12_black_hole.mp4 | l3L_nFEvyMg | private - Eyal marks AI use and publishes on 25.12 | narration test 1: claim hook + cold open + am_michael voice; traced light bending |
+| 2026-12-24 (for 25.12) | short12_black_hole.mp4 | l3L_nFEvyMg | private - REPLACED by short12b, keep private, do not publish | narration test 1: claim hook + cold open + am_michael voice; traced light bending |
 
 ## Data check 2026-12-19 (Windsor; analytics lag ~2 days, lifetime views as of today)
 | video | hook | lifetime views | day-1 views | engaged/views day 1 |
@@ -74,7 +74,7 @@ Every Short now starts with about 2 s of its climax (impact within the first sec
 short11 facts: 65 days, day 41 Venus, day 57 Mercury: universetoday.com/articles/earth-stopped-orbiting-sun. Mass 332,900x, escape velocity 617.6 km/s: NASA Sun Fact Sheet. Own estimates: sunlight 1.9x / 6.7x (1/r^2); absorbed heat is under 1% of what boiling the oceans dry needs; 1500 K at the subsolar point about 12 h before impact.
 
 ## Schedule until 2026-12-30 (agreed direction with Eyal, 2026-12-24)
-Shorts: 25.12 Earth pulled into a black hole (hook = claim, narrated); 26.12 a 10 km asteroid (claim); 27.12 Earth stops spinning (question); 28-29.12 free choice from the topic list. NARRATION TEST (approved by Eyal 2026-12-24): the 25.12 black hole Short is built with narration from the start: voice am_michael, setup in PIPELINE.md, script and scene timing written for the voice, ducked original sound, short on-screen words that do not repeat the narration word for word, hook text still on screen from the first frame (many people watch muted) and spoken within the first second. Question/claim alternation is paused while narration is tested: use a claim hook, like short11. If it does well, make two more narrated Shorts before deciding on a default. Do not re-upload short11.
+(Dates below were moved, see the short12b section.) Shorts: 25.12 Earth pulled into a black hole (hook = claim, narrated); 26.12 a 10 km asteroid (claim); 27.12 Earth stops spinning (question); 28-29.12 free choice from the topic list. NARRATION TEST (approved by Eyal 2026-12-24): the 25.12 black hole Short is built with narration from the start: voice am_michael, setup in PIPELINE.md, script and scene timing written for the voice, ducked original sound, short on-screen words that do not repeat the narration word for word, hook text still on screen from the first frame (many people watch muted) and spoken within the first second. Question/claim alternation is paused while narration is tested: use a claim hook, like short11. If it does well, make two more narrated Shorts before deciding on a default. Do not re-upload short11.
 First long video, "5 Ways Earth Could End", 8-10 min, 1920x1080, under 100 MB: Moon, Sun, black hole, asteroid, stopped spin; open with the climax of the best-performing one.
 - From 25.12, keep every new scene renderable in landscape too, and draft that scene's narration script with sources in long/five_ways/SCRIPT.md.
 - 27-29.12: render the landscape scenes in the background, narrate with am_michael (see PIPELINE.md), few on-screen words (numbers and key terms only), ducked original sound, chapters, thumbnail.
@@ -84,7 +84,7 @@ Eyal has no separate tags field on his phone: always give him hashtags inside th
 Realism upgrade (24.12): see "Higher realism" in PIPELINE.md. 25.12 black hole = physically traced light bending plus motion blur. 26.12 asteroid = first Short with a Blender hero shot of the impact, if it renders in time; otherwise the C renderer.
 
 ## One day ahead since 2026-12-24
-Eyal may have little time, so short12 (black hole, for 25.12) was built and uploaded a day early. Scheduled run of 25.12: do NOT make the black hole again. Remind Eyal in one line to publish short12, do the Friday review, then build the asteroid Short for 26.12 and upload it private. Keep staying one day ahead: every run builds the next day's Short.
+Eyal may have little time, so short12 (black hole, for 25.12) was built and uploaded a day early. Scheduled run of 25.12: replaced by the short12b section below. Keep staying one day ahead: every run builds the next day's Short.
 short12 estimates (parabolic free fall, 10 solar masses): 3.6 h from 10 million km; tides 15,000x the Moon's there, 51,000x at 6.7 million km; tidal pull equals surface gravity at 1.2 million km, 9 min before the end. Gaia BH1 about 1,600 light-years, about 10 solar masses (CfA); disk about 12 million C (NASA SVS 11206).
 
 ## Views reported by Eyal (2026-12-24, ~11:00 Israel)
@@ -93,13 +93,46 @@ Studio screenshot, 24.12 (later the same day): short11 at 2h58m: 578 views, 20 l
 
 ## Topic expansion requested by Eyal (2026-12-24)
 After the current disaster run, widen the range: size comparisons between stars, and other interesting galactic topics. The schedule until 30.12 does not change; the free slots on 28-29.12 may be used for the first one. Ideas proposed by Claude, not yet chosen by Eyal: a giant star (Stephenson 2-18, size uncertain) in the Sun's place; size ladder from Earth to the largest stars; Milky Way and Andromeda colliding; a trip to the black hole at the centre of the galaxy. Keep "What If" titles. In the Friday review, place this in the plan doc.
-Eyal agreed (24.12): the first one is Stephenson 2-18 in the Sun's place, for 28.12. The other ideas stay open.
+Eyal agreed (24.12): the first one is Stephenson 2-18 in the Sun's place, for 28.12 (moved to 29.12, see short12b). The other ideas stay open.
 
 ## No runs and no messages on Saturdays (Eyal, 2026-12-24)
-The daily task runs Sunday to Friday. Never send Eyal a message or notification from Friday 15:00 until Saturday night, Israel time; if a Friday run is still going at 15:00, finish quietly and send the result on Sunday. On Fridays do everything that needs him early in the day. The asteroid Short built on Friday 25.12 is for him to publish on Saturday night or Sunday, whichever suits him. Do not ask him to publish anything on a Saturday during the day. The Sunday run builds the Short for that same day, then returns to one day ahead when possible.
+The daily task runs Sunday to Friday. Never send Eyal a message or notification from Friday 15:00 until Saturday night, Israel time; if a Friday run is still going at 15:00, finish quietly and send the result on Sunday. On Fridays do everything that needs him early in the day. The asteroid Short is built on Friday 25.12 and uploaded on Sunday 27.12 (see short12b). Do not ask him to publish anything on a Saturday during the day. The Sunday 27.12 run uploads the asteroid, then builds the next day's Short.
 
 Studio, 24.12, about 4 h after publishing: short11 (Sun) 1.3K views, 5.1 watch hours (about 14 s per view of 39 s, rounded), "stayed to watch" 64.2% as given by Eyal. Still needed: the same number for short10 (Moon). The public view counter lags Studio (873 against 1.3K), so use Studio numbers.
 short10 (Moon) "stayed to watch": 60.8% as given by Eyal on 24.12. Against short11 (Sun) 64.2%: a 3.4-point gap, early numbers, and the two differ in topic, hook type and cold open, so no conclusion about any one of them. Both are above the plan's 50% target. Measure both again 72 h after publishing.
 
 ## short12b: more realistic black hole (Eyal asked, 2026-12-24)
-shorts/short12b_black_hole.mp4, NOT UPLOADED. Same narration, captions and timing as short12 (l3L_nFEvyMg); new picture: solid molten teardrop instead of a hollow shell, stream on integrated orbits that is bent by the traced light, brighter cold open. Generator: bh2.c + make_bh2_short.sh (render about 11 min). Waiting for Eyal's choice: he uploads the file himself, or the 25.12 run uploads it private (it then uses that day's upload, and the asteroid is uploaded on Sunday). Without an answer: do not upload it, and short12 is published as planned. Never publish both versions.
+shorts/short12b_black_hole.mp4, NOT UPLOADED. Same narration, captions and timing as short12 (l3L_nFEvyMg); new picture: solid molten teardrop instead of a hollow shell, stream on integrated orbits that is bent by the traced light, brighter cold open. Generator: bh2.c + make_bh2_short.sh (render about 11 min). PENDING UPLOAD: Eyal approved on 24.12 that the 25.12 run uploads it PRIVATE. This replaces every earlier instruction in this log about 25.12.
+
+### Run of Friday 25.12, in this order
+1. First thing: upload short12b_black_hole.mp4 (account 213843, category 28, private, not made for kids) with the metadata below, then notify Eyal at once so he can mark AI use and publish it in the morning. Say clearly that he publishes the NEW one and leaves the old l3L_nFEvyMg private. Do not publish, delete or change the old one.
+2. Friday review from the plan.
+3. Build the asteroid Short, commit it and mark it PENDING UPLOAD for Sunday 27.12 (the upload of 25.12 is used). No messages after 15:00.
+
+Title: What If a Black Hole Swallowed Earth? 🕳️🌍 #space #science #whatif
+Tags: what if, black hole, black hole swallows earth, spaghettification, space simulation, astronomy, physics, science explained, earth, shorts
+Pinned comment: Which disaster should we simulate next? 🕳️
+Description:
+What if a black hole with 10 times the mass of the Sun came for Earth? It would be only about 60 km wide.
+
+• From 10 million km away, falling in would take about 3.5 hours.
+• Its tides would already be tens of thousands of times stronger than the Moon's.
+• About 9 minutes before the end, it would pull on the near side of Earth harder than Earth's own gravity can hold it.
+• The planet would be stretched into a stream of glowing rock.
+• The gas spiralling in would heat up to millions of degrees.
+• Relax: the closest black hole we know of, Gaia BH1, is about 1,600 light-years away.
+
+This is a thought experiment, not a prediction. Animation is not to scale. Times and tides are our own estimates.
+
+Sources:
+https://cfa.harvard.edu/index.php/news/astronomers-discover-closest-black-hole-earth
+https://svs.gsfc.nasa.gov/11206/
+
+Earth maps: NASA. Original animation and sound design, made from scratch for this channel.
+
+Which disaster should we simulate next?
+
+#space #science #whatif #blackhole #earth #physics #astronomy #shorts
+
+### Schedule after the change
+25.12 black hole (short12b); 26.12 nothing; 27.12 asteroid; 28.12 Earth stops spinning; 29.12 Stephenson 2-18; 30.12 first long video.
