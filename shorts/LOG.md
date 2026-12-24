@@ -62,3 +62,4 @@ Story: Sun grows in frame, oceans boil, atmosphere stripped, surface melts, Eart
 
 ## short10 update (2026-12-24 06:07 Israel, from Eyal's Studio)
 1,700 views, almost 60% stayed to watch (first reading: 100 views, 35%). Above the day-30 target of 50% and the best result on the channel so far (rain best: 419 views, 13%). Final reading at 72h, 2026-12-26 evening.
+short10, same morning: 6.6 watch hours (about 14 s per view, about 23 s per viewer who stayed, if the hours are for this video only), maybe 1 new subscriber. Weak point = subscribers, not retention.
