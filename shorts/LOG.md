@@ -93,3 +93,4 @@ Studio screenshot, 24.12 (later the same day): short11 at 2h58m: 578 views, 20 l
 
 ## Topic expansion requested by Eyal (2026-12-24)
 After the current disaster run, widen the range: size comparisons between stars, and other interesting galactic topics. The schedule until 30.12 does not change; the free slots on 28-29.12 may be used for the first one. Ideas proposed by Claude, not yet chosen by Eyal: a giant star (Stephenson 2-18, size uncertain) in the Sun's place; size ladder from Earth to the largest stars; Milky Way and Andromeda colliding; a trip to the black hole at the centre of the galaxy. Keep "What If" titles. In the Friday review, place this in the plan doc.
+Eyal agreed (24.12): the first one is Stephenson 2-18 in the Sun's place, for 28.12. The other ideas stay open.
