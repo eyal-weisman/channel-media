@@ -185,7 +185,7 @@ Which disaster should we simulate next?
 
 Studio realtime, 24.12 about 20:25 Israel: 3,571 views in 48 h; short10 2.1K, short11 1.3K (no visible growth since about 13:00). Both had the same shape: slow first hours, one burst of 1-3 hours, then a low trickle. Do not judge a Short by its first quiet hours. Measure at 72 h.
 
-## 20 topic ideas proposed by Claude on 24.12 (for after 29.12; Eyal has not chosen yet, all facts still to be verified)
+## 20 topic ideas proposed by Claude on 24.12 (for after 29.12; all facts still to be verified). On 24.12 Eyal left the choice and order to Claude and asked for a professional, impressive result: start with the suggested five, one continuous shot each
 Suggested first five: Sun disappears; Jupiter as close as the Moon; Sun replaced by a black hole of the same mass; all the planets between Earth and the Moon; Betelgeuse explodes.
 Others: rogue planet passes; Mars hits Earth; Moon disappears; Earth has rings; Earth loses its air for 5 seconds; no magnetic field; gravity off for 10 seconds; all ice melts; falling through a tunnel in Earth; Sun becomes a red giant; two neutron stars collide nearby; gamma-ray burst hits Earth; a teaspoon of neutron star; Milky Way and Andromeda collide; falling into the galaxy's central black hole.
 Eyal's own idea, still on the list: an atomic bomb over a fictional city (rules in the task prompt).
