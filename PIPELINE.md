@@ -27,3 +27,6 @@ Strategy: (1) "real night" non-repeating 8h videos that fade to dark, no thunder
 - `generator/night_audio.py HOURS` — non-repeating "real night" audio (s16le 48 kHz stereo to stdout; heavy rain, thunder only in first 25 min, softens over the night).
 - Long "real night" video = 15 min of scene fading to black + black segment + night audio, assembled on Eyal's PC with `long/<slug>/Build-NightVideo.ps1` (downloads a 20 s seamless scene loop + night_audio.py from this repo, pipes the audio into ffmpeg; needs ffmpeg + Python/numpy). Each long video folder also has thumbnail.jpg and UPLOAD.md (title, description, tags, Studio settings).
 - Plan doc: https://claude.ai/artifact/VV2y3N8or7WH6jpjMMGeNf
+
+## Narration (free, runs locally)
+Kokoro-82M (Apache-2.0). Weights: npm `kokoro-q8-shards` (join the 6 parts, sha256 fbae9257...a1478); voices: npm `kokoro-js` (package/voices); runtime: pip `kokoro-onnx soundfile`. Example with ducked background: `generator/narrate_sample.py` (paths expect those packages unpacked next to it). Eyal chooses the voice from the two samples: am_michael (American) or bm_george (British).
