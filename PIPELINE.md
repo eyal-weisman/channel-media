@@ -30,3 +30,9 @@ Strategy: (1) "real night" non-repeating 8h videos that fade to dark, no thunder
 
 ## Narration (free, runs locally)
 Kokoro-82M (Apache-2.0). Weights: npm `kokoro-q8-shards` (join the 6 parts, sha256 fbae9257...a1478); voices: npm `kokoro-js` (package/voices); runtime: pip `kokoro-onnx soundfile`. Example with ducked background: `generator/narrate_sample.py` (paths expect those packages unpacked next to it). **Chosen by Eyal 2026-12-24: am_michael (American), speed 0.92.** Use it for all long videos.
+
+## Higher realism (Eyal asked 2026-12-24)
+- Blender works here for free: `pip install --break-system-packages bpy` (5.3.1, Cycles on CPU). `generator/blender_test.py`: real shadows, crater relief, depth of field. Measured 37 s per 1080x1920 frame at 32 samples with denoising on 2 cores, so a whole Short would take about 12 hours.
+- Therefore: use Blender only for hero shots (2-3 s: impact, breakup), at 720x1280 with fewer samples, then upscale; render in the background in chunks. Everything else stays in the C renderer. Rocks need finer subdivision, smooth shading and real rock textures; the test rocks look like clay.
+- Black hole: do not use Blender. Trace bent light paths per pixel in the C renderer (gravitational lensing, photon ring, Doppler-brightened disk).
+- Cheap gains everywhere: motion blur (average 4 sub-frames), camera moving in 3D with parallax, foreground debris out of focus, shadows of bodies on each other, a sense of scale.

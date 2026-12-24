@@ -79,3 +79,5 @@ First long video, "5 Ways Earth Could End", 8-10 min, 1920x1080, under 100 MB: M
 - 27-29.12: render the landscape scenes in the background, narrate with am_michael (see PIPELINE.md), few on-screen words (numbers and key terms only), ducked original sound, chapters, thumbnail.
 - 30.12: upload it PRIVATE instead of a Short, send Eyal title, description with hashtags, thumbnail, and the AI-use step.
 Eyal has no separate tags field on his phone: always give him hashtags inside the description block.
+
+Realism upgrade (24.12): see "Higher realism" in PIPELINE.md. 25.12 black hole = physically traced light bending plus motion blur. 26.12 asteroid = first Short with a Blender hero shot of the impact, if it renders in time; otherwise the C renderer.
