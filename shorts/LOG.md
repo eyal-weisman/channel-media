@@ -13,6 +13,7 @@
 | 2026-12-23 | short09_cabin_stay.mp4 | 38RTHa1Msac | private – awaiting approval | scene test extra sample 4: Gemini cabin (realistic) vs illustrated short03-05, quiet text opening ("Nobody knows you're here"), no lightning, seed 21; added while 3/3 window awaits publish+72h; mark "altered or synthetic" |
 | 2026-12-23 | short10_moon_falls.mp4 | uploaded manually by Eyal (id to be filled in from Windsor get_data) | public, published by Eyal himself on 2026-12-23. DO NOT UPLOAD AGAIN; make a new Short on 2026-12-24 | hook test, type = question ("What if the Moon fell to Earth?"); new science-disaster format, realistic renderer |
 | 2026-12-24 | short11_earth_sun.mp4 | uploaded manually by Eyal (id to be filled in from Windsor get_data) | public, published by Eyal 2026-12-24 | opening type = claim ("Earth would hit the Sun in just 65 days") + first COLD OPEN: 2.2 s of the climax, 0.7 s rewind, "65 days earlier..." |
+| 2026-12-24 (for 25.12) | short12_black_hole.mp4 | l3L_nFEvyMg | private - Eyal marks AI use and publishes on 25.12 | narration test 1: claim hook + cold open + am_michael voice; traced light bending |
 
 ## Data check 2026-12-19 (Windsor; analytics lag ~2 days, lifetime views as of today)
 | video | hook | lifetime views | day-1 views | engaged/views day 1 |
@@ -81,3 +82,7 @@ First long video, "5 Ways Earth Could End", 8-10 min, 1920x1080, under 100 MB: M
 Eyal has no separate tags field on his phone: always give him hashtags inside the description block.
 
 Realism upgrade (24.12): see "Higher realism" in PIPELINE.md. 25.12 black hole = physically traced light bending plus motion blur. 26.12 asteroid = first Short with a Blender hero shot of the impact, if it renders in time; otherwise the C renderer.
+
+## One day ahead since 2026-12-24
+Eyal may have little time, so short12 (black hole, for 25.12) was built and uploaded a day early. Scheduled run of 25.12: do NOT make the black hole again. Remind Eyal in one line to publish short12, do the Friday review, then build the asteroid Short for 26.12 and upload it private. Keep staying one day ahead: every run builds the next day's Short.
+short12 estimates (parabolic free fall, 10 solar masses): 3.6 h from 10 million km; tides 15,000x the Moon's there, 51,000x at 6.7 million km; tidal pull equals surface gravity at 1.2 million km, 9 min before the end. Gaia BH1 about 1,600 light-years, about 10 solar masses (CfA); disk about 12 million C (NASA SVS 11206).
