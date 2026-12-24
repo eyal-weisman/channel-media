@@ -86,3 +86,6 @@ Realism upgrade (24.12): see "Higher realism" in PIPELINE.md. 25.12 black hole =
 ## One day ahead since 2026-12-24
 Eyal may have little time, so short12 (black hole, for 25.12) was built and uploaded a day early. Scheduled run of 25.12: do NOT make the black hole again. Remind Eyal in one line to publish short12, do the Friday review, then build the asteroid Short for 26.12 and upload it private. Keep staying one day ahead: every run builds the next day's Short.
 short12 estimates (parabolic free fall, 10 solar masses): 3.6 h from 10 million km; tides 15,000x the Moon's there, 51,000x at 6.7 million km; tidal pull equals surface gravity at 1.2 million km, 9 min before the end. Gaia BH1 about 1,600 light-years, about 10 solar masses (CfA); disk about 12 million C (NASA SVS 11206).
+
+## Views reported by Eyal (2026-12-24, ~11:00 Israel)
+short10 Moon falls (hook = question, published 23.12): 1.8K views. short11 Earth into the Sun (hook = claim, published 24.12): 56 views. Not yet comparable: short10 had about a day more. Ask for "stayed to watch" for both in the Friday review before deciding anything.
