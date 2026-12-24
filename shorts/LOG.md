@@ -189,3 +189,33 @@ Studio realtime, 24.12 about 20:25 Israel: 3,571 views in 48 h; short10 2.1K, sh
 Suggested first five: Sun disappears; Jupiter as close as the Moon; Sun replaced by a black hole of the same mass; all the planets between Earth and the Moon; Betelgeuse explodes.
 Others: rogue planet passes; Mars hits Earth; Moon disappears; Earth has rings; Earth loses its air for 5 seconds; no magnetic field; gravity off for 10 seconds; all ice melts; falling through a tunnel in Earth; Sun becomes a red giant; two neutron stars collide nearby; gamma-ray burst hits Earth; a teaspoon of neutron star; Milky Way and Andromeda collide; falling into the galaxy's central black hole.
 Eyal's own idea, still on the list: an atomic bomb over a fictional city (rules in the task prompt).
+
+## short14_zoom.mp4 - READY, NOT UPLOADED, no date yet (Eyal's idea and request, 2026-12-24)
+46.2 s, one continuous zoom from the largest known structure to a quark, narrated, cold open on a giant star. All in code (no AI clips): zoom_web.py, zoom.c, zoom_text.py, zoom_audio.py, make_zoom_short.sh (about 45 min; render in 60-frame chunks because long background jobs get killed here). Do not upload until Eyal has watched it and a date is set here.
+Title: What If You Could Zoom From the Biggest Thing to the Smallest? 🌌⚛️ #space #science #whatif
+Tags: what if, scale of the universe, universe zoom, size comparison, milky way, stephenson 2-18, atom, quark, science explained, shorts
+Pinned comment: Where would you stop the zoom? 🔭
+Description:
+One zoom, from the biggest thing we know to the smallest.
+
+• Hercules-Corona Borealis Great Wall: about 10 billion light-years, but astronomers still debate whether it is a real structure.
+• Milky Way: about 100,000 light-years across.
+• Stephenson 2-18, one of the largest known stars: about 2,150 times the Sun's radius. Its size is uncertain.
+• The Sun: 1.4 million km. Earth: 12,742 km.
+• A grain of sand: about half a millimeter. A virus: about 100 nanometers.
+• An atom is mostly empty space. The proton at its center is about 100,000 times smaller.
+• Quarks: no size has ever been measured. If they have one, it is below about 10^-19 meters.
+
+Object sizes are real. Positions, colors and textures are an artist's view.
+
+Sources:
+https://en.wikipedia.org/wiki/List_of_largest_cosmic_structures
+https://www.star-facts.com/stephenson-2-18/
+https://openstax.org/books/astronomy/pages/1-8-the-universe-of-the-very-small
+https://www.pbs.org/wgbh/nova/article/smaller-than-small
+
+Earth maps: NASA. Original animation and sound design, made from scratch for this channel.
+
+Which disaster should we simulate next?
+
+#space #science #whatif #universe #scale #atom #physics #shorts
