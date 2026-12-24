@@ -97,3 +97,5 @@ Eyal agreed (24.12): the first one is Stephenson 2-18 in the Sun's place, for 28
 
 ## No runs and no messages on Saturdays (Eyal, 2026-12-24)
 The daily task runs Sunday to Friday. Never send Eyal a message or notification from Friday 15:00 until Saturday night, Israel time; if a Friday run is still going at 15:00, finish quietly and send the result on Sunday. On Fridays do everything that needs him early in the day. The asteroid Short built on Friday 25.12 is for him to publish on Saturday night or Sunday, whichever suits him. Do not ask him to publish anything on a Saturday during the day. The Sunday run builds the Short for that same day, then returns to one day ahead when possible.
+
+Studio, 24.12, about 4 h after publishing: short11 (Sun) 1.3K views, 5.1 watch hours (about 14 s per view of 39 s, rounded), "stayed to watch" 64.2% as given by Eyal. Still needed: the same number for short10 (Moon). The public view counter lags Studio (873 against 1.3K), so use Studio numbers.
