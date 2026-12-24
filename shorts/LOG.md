@@ -153,7 +153,7 @@ Eyal makes clips in Google Flow (free, 50 credits a day, 5 clips of 8 s, 720x128
 
 ## short13_asteroid.mp4 - PENDING UPLOAD on Sunday 27.12 (not earlier), private
 Built on 24.12, 44.7 s, narrated (am_michael), claim hook, cold open. Scenes in code (asteroid.c) + Flow clips fall, impact, ejecta. Build: VOICE=<folder> generator/make_asteroid_short.sh (7 min). If Eyal asks for changes, rebuild before the upload.
-Eyal cannot play mp4 files sent in chat: show videos on his private page https://claude.ai/artifact (title "סרטונים לצפייה") as a 720p copy, or send the private YouTube link.
+Eyal cannot play mp4 files sent in chat: show videos on his private page https://claude.ai/artifact/HLDLbwXRY5aUCqWEpaghdQ ("סרטונים לצפייה") as a 720p copy, or send the private YouTube link.
 Title: What If a 10 km Asteroid Hit Earth? ☄️🌍 #space #science #whatif
 Tags: what if, asteroid, asteroid impact, dinosaurs, chicxulub, space simulation, astronomy, physics, science explained, shorts
 Pinned comment: Which disaster should we simulate next? ☄️
