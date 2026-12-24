@@ -96,7 +96,7 @@ After the current disaster run, widen the range: size comparisons between stars,
 Eyal agreed (24.12): the first one is Stephenson 2-18 in the Sun's place, for 28.12 (moved to 29.12, see short12b). The other ideas stay open.
 
 ## No runs and no messages on Saturdays (Eyal, 2026-12-24)
-The daily task runs Sunday to Friday. Never send Eyal a message or notification from Friday 15:00 until Saturday night, Israel time; if a Friday run is still going at 15:00, finish quietly and send the result on Sunday. On Fridays do everything that needs him early in the day. The asteroid Short is built on Friday 25.12 and uploaded on Sunday 27.12 (see short12b). Do not ask him to publish anything on a Saturday during the day. The Sunday 27.12 run uploads the asteroid, then builds the next day's Short.
+The daily task runs Sunday to Friday. Never send Eyal a message or notification from Friday 15:00 until Saturday night, Israel time; if a Friday run is still going at 15:00, finish quietly and send the result on Sunday. On Fridays do everything that needs him early in the day. The asteroid Short is built on Friday 25.12 and uploaded on Sunday 27.12 (see short12b). Do not ask him to publish anything on a Saturday during the day. The Sunday 27.12 run uploads the asteroid (short13), then builds the next Short that is missing.
 
 Studio, 24.12, about 4 h after publishing: short11 (Sun) 1.3K views, 5.1 watch hours (about 14 s per view of 39 s, rounded), "stayed to watch" 64.2% as given by Eyal. Still needed: the same number for short10 (Moon). The public view counter lags Studio (873 against 1.3K), so use Studio numbers.
 short10 (Moon) "stayed to watch": 60.8% as given by Eyal on 24.12. Against short11 (Sun) 64.2%: a 3.4-point gap, early numbers, and the two differ in topic, hook type and cold open, so no conclusion about any one of them. Both are above the plan's 50% target. Measure both again 72 h after publishing.
@@ -107,7 +107,7 @@ shorts/short12b_black_hole.mp4, NOT UPLOADED. Same narration, captions and timin
 ### Run of Friday 25.12, in this order
 1. First thing: upload short12b_black_hole.mp4 (account 213843, category 28, private, not made for kids) with the metadata below, then notify Eyal at once so he can mark AI use and publish it in the morning. Say clearly that he publishes the NEW one and leaves the old l3L_nFEvyMg private. Do not publish, delete or change the old one.
 2. Friday review from the plan.
-3. Build the asteroid Short, commit it and mark it PENDING UPLOAD for Sunday 27.12 (the upload of 25.12 is used). No messages after 15:00.
+3. The asteroid Short is already built (short13, below): do NOT build it again. Build the next one instead, Earth stops spinning (for 28.12), and commit it as PENDING UPLOAD for 28.12. No messages after 15:00.
 
 Title: What If a Black Hole Swallowed Earth? 🕳️🌍 #space #science #whatif
 Tags: what if, black hole, black hole swallows earth, spaghettification, space simulation, astronomy, physics, science explained, earth, shorts
@@ -150,3 +150,34 @@ Eyal makes clips in Google Flow (free, 50 credits a day, 5 clips of 8 s, 720x128
 - ejecta.mp4 (added later on 24.12): excellent, the best clip. Glowing debris sprays above the horizon, night side with city lights. Use 0.5-6 s, sped up about 1.25x, after a second white flash. This is the climax, and the best candidate for the cold open. It shows debris going OUT, so do not caption it as debris falling back.
 - Tested order: fall -> white flash -> impact (0-0.6 s) -> white flash -> ejecta. Works.
 - Eyal also sent a dust-cloud clip. NOT used and not saved: a smoke tower rises out of the planet and a small moon floats in front. Build the dust-covered Earth in code (NASA map slowly darkening under brown clouds).
+
+## short13_asteroid.mp4 - PENDING UPLOAD on Sunday 27.12 (not earlier), private
+Built on 24.12, 44.7 s, narrated (am_michael), claim hook, cold open. Scenes in code (asteroid.c) + Flow clips fall, impact, ejecta. Build: VOICE=<folder> generator/make_asteroid_short.sh (7 min). If Eyal asks for changes, rebuild before the upload.
+Eyal cannot play mp4 files sent in chat: show videos on his private page https://claude.ai/artifact (title "סרטונים לצפייה") as a 720p copy, or send the private YouTube link.
+Title: What If a 10 km Asteroid Hit Earth? ☄️🌍 #space #science #whatif
+Tags: what if, asteroid, asteroid impact, dinosaurs, chicxulub, space simulation, astronomy, physics, science explained, shorts
+Pinned comment: Which disaster should we simulate next? ☄️
+Description:
+What if a 10 km asteroid hit Earth? A rock about this size ended the age of the dinosaurs 66 million years ago.
+
+• At 20 km per second, it gets from the Moon to Earth in about 5 hours.
+• It crosses the atmosphere (about 100 km) in about 5 seconds.
+• The crater would be roughly 150 km wide or more, like Chicxulub in Mexico.
+• Molten rock is thrown into space and falls back all over the planet.
+• Fine dust could stop plants from growing for almost 2 years.
+• Last time, about 75% of species disappeared.
+• Relax: about 95% of near-Earth asteroids over 1 km are already found, and one study says none is likely to hit us for at least 1,000 years.
+
+This is a thought experiment, not a prediction. Animation is not to scale. Speed and times are our own estimates for a typical impact.
+
+Sources:
+https://www.nhm.ac.uk/discover/how-an-asteroid-caused-extinction-of-dinosaurs.html
+https://www.smithsonianmag.com/science-nature/what-happened-seconds-hours-weeks-after-dino-killing-asteroid-hit-earth-180960032/
+https://www.nature.com/articles/s41561-023-01290-4
+https://www.space.com/earth-probably-safe-devastating-asteroid-impact-thousand-years
+
+Earth and Moon maps: NASA. Animation by us, with some AI-generated shots. Original sound design.
+
+Which disaster should we simulate next?
+
+#space #science #whatif #asteroid #dinosaurs #earth #astronomy #shorts
