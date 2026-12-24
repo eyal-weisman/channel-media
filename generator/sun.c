@@ -7,7 +7,7 @@
 #endif
 #define TI 26.5f   // impact
 #define TC 31.6f   // cut back to the safe Earth
-#define NJ 5000
+#define NJ 9000
 static float LX, LY, LZ;
 static float fbmo(float x, float y, float z, int o, float g) { float s = 0, a = 1, n = 0; for (int i = 0; i < o; i++) { s += a * vnoise(x, y, z); n += a; a *= g; float t = x * 2.03f + 1.7f; x = y * 2.03f + 9.2f; y = z * 2.03f + 3.1f; z = t; } return s / n; }
 static void suncol(float v, float *o) { // SDO-like palette: deep red -> orange -> pale yellow
@@ -29,7 +29,7 @@ int main(int argc, char **argv) {
     // Earth
     float fall = sstep(23.8f, TI, tf); fall *= fall;
     float ex = 540, ey = 860 + 10 * sinf(ts * 0.5f), R = 250 * (1 + 0.05f * sstep(0, 12, tf)) * (1 - 0.35f * sstep(14, 23.5f, tf));
-    ey += (limb + 10 - ey) * fall; R *= 1 - 0.86f * fall;
+    ey += (limb + 10 - ey) * fall; R *= 1 - 0.50f * fall;
     float shake = tf > TI ? 14 * expf(-(tf - TI) * 2.2f) : 2.5f * sstep(17, 26, tf); if (safe) shake = 0;
     float shx = shake * sinf(t * 53), shy = shake * cosf(t * 41); ex += shx; ey += shy; scx += shx; scy += shy;
     { float lx = scx - ex, ly = fminf(scy, ey + 900) - ey, l = sqrtf(lx * lx + ly * ly); lx /= l; ly /= l; float fr = 0.62f - 0.25f * sstep(10, 22, tf); LX = lx * sqrtf(1 - fr * fr); LY = ly * sqrtf(1 - fr * fr); LZ = fr; }
@@ -41,7 +41,7 @@ int main(int argc, char **argv) {
     for (int i = 0; i < 1500; i++) { uint32_t a = hsh(i * 77 + 5), b = hsh(a), c = hsh(b); float X = fmodf((a & 0xffff) / 65536.f * (W + 40) + drift * (0.4f + 0.6f * ((c >> 8) & 255) / 255.f), W + 40) - 20, Y = (b & 0xffff) / 65536.f * H, m = powf((c & 255) / 255.f, 5) * 0.9f + 0.03f; splat(X, Y, 0.8f + 0.5f * m, m * dim, m * dim, m * 1.1f * dim); }
     // ---- Sun
     float hb = 90 + SR * 0.25f; int oct = 5 + (int)clampf(log2f(SR / 60), 0, 5); float bright = 1 + 0.9f * (tf > TI ? expf(-(tf - TI) * 1.6f) : 0);
-    int near_ = SR > 180; float wave = tf > TI ? (tf - TI) * 420 : -1;
+    int near_ = SR > 180; float wave = tf > TI ? (tf - TI) * 560 : -1;
     #pragma omp parallel for
     for (int y = 0; y < H; y++) for (int x = 0; x < W; x++) {
       float dx = x + .5f - scx, dy = y + .5f - scy, d = sqrtf(dx * dx + dy * dy);
@@ -51,7 +51,7 @@ int main(int argc, char **argv) {
         float fil = fabsf(fbmo(qx * 9 + 20, qy * 9 + wx * 2, nz * 9 + t * 0.03f, 5, .55f) - .5f), spot = sstep(.68f, .80f, fbmo(qx * 4 + 50, qy * 4, nz * 4, 3, .5f));
         float v = (0.30f + 2.1f * (n - 0.36f)) * (0.55f + 0.45f * powf(nz, .5f)) + 0.10f * sstep(.05f, 0, fil); v *= 1 - .75f * spot; v = v * v * 1.1f + .10f; v += .35f * powf(1 - nz, 3);
         if (!near_) v = v * SR / 180 + 1.35f * (1 - SR / 180.f);
-        if (wave > 0) { float w = hypotf(x - 540.f, (y - limb) * 1.6f); v += 0.9f * expf(-powf((w - wave) / 38, 2)) * expf(-(tf - TI) * 0.9f); v += 1.6f * expf(-w * w / 26000) * expf(-(tf - TI) * 1.3f); }
+        if (wave > 0) { float w = hypotf(x - 540.f, (y - limb) * 1.6f); v += 0.9f * expf(-powf((w - wave) / 38, 2)) * expf(-(tf - TI) * 0.9f); v += 1.6f * expf(-w * w / 60000) * expf(-(tf - TI) * 1.3f); }
         suncol(v * bright, c3); if (!near_) { float k = 1 - SR / 180; c3[1] += k * 0.9f; c3[2] += k * 0.7f; }
         float cov = clampf(SR + .5f - d, 0, 1); for (int c = 0; c < 3; c++) img[y][x][c] = img[y][x][c] * (1 - cov) + c3[c] * cov;
       }
@@ -98,7 +98,7 @@ int main(int argc, char **argv) {
             float m1 = fbmo(gx * 5 + 11, gy * 5, gz * 5, 6, .6f), ck = fabsf(fbmo(gx * 7 + 31, gy * 7, gz * 7, 5, .55f) - .5f);
             float hot = melt * sstep(.75f - 1.15f * melt, 1.15f - 1.0f * melt, ndl + (m1 - .5f) * 1.1f), crust = sstep(.40f, .62f, m1);
             float em = hot * (.10f + .55f * (1 - crust) * (1 - crust) + 1.0f * sstep(.05f, 0, ck));
-            for (int c = 0; c < 3; c++) col[c] *= 1 - .85f * hot; col[0] += em * 1.25f; col[1] += em * .33f * (1 + .5f * hot); col[2] += em * .04f; }
+            for (int c = 0; c < 3; c++) col[c] *= 1 - .85f * hot; col[0] += em * 1.25f; col[1] += em * .25f * (1 + .5f * hot); col[2] += em * .04f; }
           float rim = powf(1 - nz, 2.6f) * powf(clampf(ndl + .15f, 0, 1), 1.2f); col[0] += rim * (.10f + .8f * steam); col[1] += rim * (.28f + .15f * steam); col[2] += rim * (.75f - .65f * steam);
           float cov = clampf((1 - rr) * R * .9f, 0, 1); for (int c = 0; c < 3; c++) img[y][x][c] = img[y][x][c] * (1 - cov) + col[c] * cov;
         }
@@ -106,8 +106,8 @@ int main(int argc, char **argv) {
       }
     } else if (!safe) {
       // ---- impact: flash + plasma arcs falling back
-      float q = tf - TI, fk = expf(-q * 5); if (fk > .01f) { float w = 90 + 500 * q; for (int y = 0; y < H; y++) for (int x = 0; x < W; x++) { float d2 = ((x - ex) * (x - ex) + (y - limb) * (y - limb)) / (w * w); if (d2 < 9) { float g = expf(-d2) * fk; add(x, y, 3 * g, 2.1f * g, 1.2f * g); } } }
-      for (int i = 0; i < NJ; i++) { float *j = jr[i], an = -PI / 2 + (j[0] + j[1] - 1) * 1.05f, sp = 120 + 620 * powf(j[2], 1.6f), G = 330, y = sinf(an) * sp * q + .5f * G * q * q; if (y > 6) continue; float x = cosf(an) * sp * q, a = clampf(1.3f - q * .62f, 0, 1) * (.25f + .5f * j[3]); float vx = cosf(an) * sp, vy = sinf(an) * sp + G * q;
+      float q = tf - TI, fk = expf(-q * 4); if (fk > .01f) { float w = 170 + 900 * q; for (int y = 0; y < H; y++) for (int x = 0; x < W; x++) { float d2 = ((x - ex) * (x - ex) + (y - limb) * (y - limb)) / (w * w); if (d2 < 9) { float g = expf(-d2) * fk; add(x, y, 3 * g, 2.1f * g, 1.2f * g); } } }
+      for (int i = 0; i < NJ; i++) { float *j = jr[i], an = -PI / 2 + (j[0] + j[1] - 1) * 1.05f, sp = 160 + 1000 * powf(j[2], 1.6f), G = 520, y = sinf(an) * sp * q + .5f * G * q * q; if (y > 6) continue; float x = cosf(an) * sp * q, a = clampf(1.3f - q * .62f, 0, 1) * (.25f + .5f * j[3]); float vx = cosf(an) * sp, vy = sinf(an) * sp + G * q;
         for (int k = 0; k < 4; k++) splat(ex + x - vx * k * .008f, limb + y - vy * k * .008f, .9f + 1.5f * j[4] * j[4], a * 1.2f, a * .42f, a * .08f); }
     }
     // ---- bloom + tone map

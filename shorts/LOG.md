@@ -12,6 +12,7 @@
 | 2026-12-22 | short08_cabin_nowifi.mp4 | iOMBcYXlk90 | private – awaiting approval | scene test 3/3: Gemini cabin (realistic) vs illustrated short03-05, quiet text opening ("This cabin has no Wi-Fi"), no lightning, seed 13; measure "stayed to watch" 72h after publish; mark "altered or synthetic" |
 | 2026-12-23 | short09_cabin_stay.mp4 | 38RTHa1Msac | private – awaiting approval | scene test extra sample 4: Gemini cabin (realistic) vs illustrated short03-05, quiet text opening ("Nobody knows you're here"), no lightning, seed 21; added while 3/3 window awaits publish+72h; mark "altered or synthetic" |
 | 2026-12-23 | short10_moon_falls.mp4 | uploaded manually by Eyal (id to be filled in from Windsor get_data) | public, published by Eyal himself on 2026-12-23. DO NOT UPLOAD AGAIN; make a new Short on 2026-12-24 | hook test, type = question ("What if the Moon fell to Earth?"); new science-disaster format, realistic renderer |
+| 2026-12-24 | short11_earth_sun.mp4 | uploaded manually by Eyal (id to be filled in from Windsor get_data) | Eyal marks AI use and publishes | opening type = claim ("Earth would hit the Sun in just 65 days") + first COLD OPEN: 2.2 s of the climax, 0.7 s rewind, "65 days earlier..." |
 
 ## Data check 2026-12-19 (Windsor; analytics lag ~2 days, lifetime views as of today)
 | video | hook | lifetime views | day-1 views | engaged/views day 1 |
@@ -66,3 +67,7 @@ Story: Sun grows in frame, oceans boil, atmosphere stripped, surface melts, Eart
 ## short10 update (2026-12-24 06:07 Israel, from Eyal's Studio)
 1,700 views, almost 60% stayed to watch (first reading: 100 views, 35%). Above the day-30 target of 50% and the best result on the channel so far (rain best: 419 views, 13%). Final reading at 72h, 2026-12-26 evening.
 short10, same morning: 6.6 watch hours (about 14 s per view, about 23 s per viewer who stayed, if the hours are for this video only), maybe 1 new subscriber. Weak point = subscribers, not retention.
+
+## Format change 2026-12-24 (Eyal): cold open
+Every Short now starts with about 2 s of its climax (impact within the first second), then a fast rewind, then the story from the start. Note: short11 differs from short10 in opening type AND cold open, so the two alone cannot separate the effects. From short11 on, all have the cold open and only question/claim alternates.
+short11 facts: 65 days, day 41 Venus, day 57 Mercury: universetoday.com/articles/earth-stopped-orbiting-sun. Mass 332,900x, escape velocity 617.6 km/s: NASA Sun Fact Sheet. Own estimates: sunlight 1.9x / 6.7x (1/r^2); absorbed heat is under 1% of what boiling the oceans dry needs; 1500 K at the subsolar point about 12 h before impact.

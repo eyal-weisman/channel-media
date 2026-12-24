@@ -3,6 +3,7 @@
 - Reference look: `shorts/short10_moon_falls.mp4`. Match its realism, pacing, typography and sound level.
 - `generator/moon.c` - realistic space renderer (NASA maps from `scenes/space/`, linear light, clouds, city lights, atmosphere, bloom, shaded rock fragments, burning surface). Copy it as the base for a new scene. Accepts `first_frame end_frame` for parallel rendering, so every frame must depend only on t.
 - `generator/moon_audio.py` - sound design. `generator/make_moon_short.sh out.mp4` - parallel render, captions, live counter, loudness (-15 LUFS). About 3-5 minutes on 2 cores.
+- `generator/space.h` - shared helpers. `generator/sun.c`, `sun_audio.py`, `make_sun_short.sh` - Sun scene with the cold open: video time tv is remapped to scene time (climax clip, rewind, story); captions, counters and audio use the same remap. Copy this for new Shorts. Full render about 6-9 minutes, so run it in the background.
 - Fast preview: `MOON_CFLAGS=-DSTEP=15 RATE=2 bash make_moon_short.sh preview.mp4`, then look at a contact sheet. Do this before every full render.
 - Lessons: pure black space (no haze); captions at the top, y 190-330; nothing collides with them; counter at y 1600; bodies large in frame; no hard-edged glow; rocks irregular, not round.
 - `branding/` - channel profile picture and banner.

@@ -40,7 +40,7 @@ while IFS='|' read -r a b l1 l2; do
 done <<< "$CAPS"
 T="if(lt(t\,2.2)\,25.6+t\,if(lt(t\,2.9)\,27.8*pow(1-(t-2.2)/0.7\,2)\,t-2.9))"
 E="3.005*(1-pow(1-clip($T/26.5\,0\,1)\,1.35))"
-F+="drawtext=fontfile=$B:text='DAY %{eif\:64.57*($E+sin($E))/PI\:d}':fontsize=44:fontcolor=white@0.92:borderw=3:bordercolor=black@0.7:x=(w-tw)/2:y=395:enable='lt(t,0.9)+between(t,2.25,29.4)',"
+F+="drawtext=fontfile=$B:text='DAY %{eif\:0.5+64.57*($E+sin($E))/PI\:d}':fontsize=44:fontcolor=white@0.92:borderw=3:bordercolor=black@0.7:x=(w-tw)/2:y=395:enable='lt(t,0.9)+between(t,2.25,29.4)',"
 F+="drawtext=fontfile=$B:text='%{eif\:max(1\,0.5+149.6*(1+cos($E))/2)\:d} million km to go':fontsize=32:fontcolor=white@0.7:borderw=3:bordercolor=black@0.7:x=(w-tw)/2:y=452:enable='lt(t,0.9)+between(t,2.25,29.4)',"
 F+="drawtext=fontfile=$B:text='Not to scale':fontsize=24:fontcolor=white@0.55:borderw=2:bordercolor=black@0.5:x=(w-tw)/2:y=505[v]"
 printf '%s' "$F" > "$TD/filter.txt"
