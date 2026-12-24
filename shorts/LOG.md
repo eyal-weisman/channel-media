@@ -90,3 +90,6 @@ short12 estimates (parabolic free fall, 10 solar masses): 3.6 h from 10 million 
 ## Views reported by Eyal (2026-12-24, ~11:00 Israel)
 short10 Moon falls (hook = question, published 23.12): 1.8K views. short11 Earth into the Sun (hook = claim, published 24.12): 56 views. Not yet comparable: short10 had about 12 hours more (corrected from Studio). Ask for "stayed to watch" for both in the Friday review before deciding anything.
 Studio screenshot, 24.12 (later the same day): short11 at 2h58m: 578 views, 20 likes, 3 comments (includes Eyal's own replies, if any). short10 at 14h59m: 1.8K views, 27 likes, 1 comment. Channel, last 28 days: 2.4K views, 7.9 watch hours. Eyal reported 5 subscribers. short12 stays private until the morning of 25.12, as agreed.
+
+## Topic expansion requested by Eyal (2026-12-24)
+After the current disaster run, widen the range: size comparisons between stars, and other interesting galactic topics. The schedule until 30.12 does not change; the free slots on 28-29.12 may be used for the first one. Ideas proposed by Claude, not yet chosen by Eyal: a giant star (Stephenson 2-18, size uncertain) in the Sun's place; size ladder from Earth to the largest stars; Milky Way and Andromeda colliding; a trip to the black hole at the centre of the galaxy. Keep "What If" titles. In the Friday review, place this in the plan doc.
