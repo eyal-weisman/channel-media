@@ -54,7 +54,10 @@ Which disaster should we simulate next?
 ## Early reading for short10 (2026-12-23 22:42 Israel, from Eyal's Studio)
 100 views, 35% stayed to watch (rain Shorts: 13%; day-30 target: 50%). Early and small sample, not the 72h measurement. Opening type = question.
 
-## Next topic: 2026-12-24 (use this one unless Eyal asked for another)
+## 2026-12-24: DONE IN CHAT, SCHEDULED RUN SHOULD NOT MAKE OR UPLOAD A SHORT TODAY
+Eyal asked Claude to build the Sun Short in the live chat and uploads it himself. The 2026-12-24 run only reads this, makes nothing, uploads nothing and sends no message.
+
+## Topic of 2026-12-24 (short11, built in chat)
 Title: "What If Earth Fell Into the Sun?" Opening type = surprising claim. Hook: "Earth would hit the Sun / in just 65 days".
 Premise: Earth's orbital motion stops and it falls. Live counter: days left + distance to the Sun.
 Own calculations, verify all before use: free fall from 1 AU = 365.25/(4*sqrt(2)) = 64.6 days; arrival speed about 600 km/s; the Sun's tides tear a fluid Earth apart only about 1.5 solar radii from its centre.
