@@ -59,3 +59,6 @@ Title: "What If Earth Fell Into the Sun?" Opening type = surprising claim. Hook:
 Premise: Earth's orbital motion stops and it falls. Live counter: days left + distance to the Sun.
 Own calculations, verify all before use: free fall from 1 AU = 365.25/(4*sqrt(2)) = 64.6 days; arrival speed about 600 km/s; the Sun's tides tear a fluid Earth apart only about 1.5 solar radii from its centre.
 Story: Sun grows in frame, oceans boil, atmosphere stripped, surface melts, Earth stretched and swallowed. Calming twist: Earth moves about 30 km/s sideways and nothing known could stop it.
+
+## short10 update (2026-12-24 06:07 Israel, from Eyal's Studio)
+1,700 views, almost 60% stayed to watch (first reading: 100 views, 35%). Above the day-30 target of 50% and the best result on the channel so far (rain best: 419 views, 13%). Final reading at 72h, 2026-12-26 evening.
