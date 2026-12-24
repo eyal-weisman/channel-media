@@ -136,3 +136,14 @@ Which disaster should we simulate next?
 
 ### Schedule after the change
 25.12 black hole (short12b); 26.12 nothing; 27.12 asteroid; 28.12 Earth stops spinning; 29.12 Stephenson 2-18; 30.12 first long video.
+
+## Google Flow clips for the asteroid Short (Eyal, 2026-12-24)
+Eyal makes clips in Google Flow (free, 50 credits a day, 5 clips of 8 s, 720x1280, 24 fps, no visible logo seen). Files in scenes/asteroid_flow/ for the asteroid Short built on 25.12:
+- fall.mp4: very good. Use 1.0-8.0 s, sped up about 2.6x. The fire trail starts while the asteroid is still in space, which is wrong: prefer the last seconds, near the atmosphere.
+- impact.mp4: only 0-0.6 s is usable (flash and expanding dome), slowed about 2.4x. After that a pillar of fire rises, which is not how an impact looks: never show it.
+- Join: fall -> 0.35 s white flash -> impact -> our own render for the shock wave, ejecta and aftermath. Upscale with lanczos to 1080x1920, 30 fps, match grain and colour. Tested, works.
+- More clips may be added to that folder before the run. Without them, build the rest in code.
+- Mute the clips' sound; use our own sound design. AI use = yes when publishing, as always.
+- Description: write "Animation by us, with some AI-generated shots" instead of "Original animation ... from scratch". Do not claim the AI shots as our own simulation.
+- Experiment note: this Short changes two things at once (narration and AI shots), so do not use it to decide on narration alone.
+- Prompt lessons: one event per clip; say what must NOT appear; the model turns every big explosion into a mushroom or a pillar, so cut early.
