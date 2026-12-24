@@ -147,3 +147,6 @@ Eyal makes clips in Google Flow (free, 50 credits a day, 5 clips of 8 s, 720x128
 - Description: write "Animation by us, with some AI-generated shots" instead of "Original animation ... from scratch". Do not claim the AI shots as our own simulation.
 - Experiment note: this Short changes two things at once (narration and AI shots), so do not use it to decide on narration alone.
 - Prompt lessons: one event per clip; say what must NOT appear; the model turns every big explosion into a mushroom or a pillar, so cut early.
+- ejecta.mp4 (added later on 24.12): excellent, the best clip. Glowing debris sprays above the horizon, night side with city lights. Use 0.5-6 s, sped up about 1.25x, after a second white flash. This is the climax, and the best candidate for the cold open. It shows debris going OUT, so do not caption it as debris falling back.
+- Tested order: fall -> white flash -> impact (0-0.6 s) -> white flash -> ejecta. Works.
+- Eyal also sent a dust-cloud clip. NOT used and not saved: a smoke tower rises out of the planet and a small moon floats in front. Build the dust-covered Earth in code (NASA map slowly darkening under brown clouds).
