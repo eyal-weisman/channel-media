@@ -182,3 +182,5 @@ Earth and Moon maps: NASA. Animation by us, with some AI-generated shots. Origin
 Which disaster should we simulate next?
 
 #space #science #whatif #asteroid #dinosaurs #earth #astronomy #shorts
+
+Studio realtime, 24.12 about 20:25 Israel: 3,571 views in 48 h; short10 2.1K, short11 1.3K (no visible growth since about 13:00). Both had the same shape: slow first hours, one burst of 1-3 hours, then a low trickle. Do not judge a Short by its first quiet hours. Measure at 72 h.
