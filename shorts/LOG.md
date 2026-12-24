@@ -93,7 +93,7 @@ Studio screenshot, 24.12 (later the same day): short11 at 2h58m: 578 views, 20 l
 
 ## Topic expansion requested by Eyal (2026-12-24)
 After the current disaster run, widen the range: size comparisons between stars, and other interesting galactic topics. The schedule until 30.12 does not change; the free slots on 28-29.12 may be used for the first one. Ideas proposed by Claude, not yet chosen by Eyal: a giant star (Stephenson 2-18, size uncertain) in the Sun's place; size ladder from Earth to the largest stars; Milky Way and Andromeda colliding; a trip to the black hole at the centre of the galaxy. Keep "What If" titles. In the Friday review, place this in the plan doc.
-Eyal agreed (24.12): the first one is Stephenson 2-18 in the Sun's place, for 28.12 (moved to 29.12, see short12b). The other ideas stay open.
+Eyal agreed (24.12): the first one is Stephenson 2-18 in the Sun's place, for 28.12 (moved to January, see short12b). The other ideas stay open.
 
 ## No runs and no messages on Saturdays (Eyal, 2026-12-24)
 The daily task runs Sunday to Friday. Never send Eyal a message or notification from Friday 15:00 until Saturday night, Israel time; if a Friday run is still going at 15:00, finish quietly and send the result on Sunday. On Fridays do everything that needs him early in the day. The asteroid Short is built on Friday 25.12 and uploaded on Sunday 27.12 (see short12b). Do not ask him to publish anything on a Saturday during the day. The Sunday 27.12 run uploads the asteroid (short13), then builds the next Short that is missing.
@@ -135,7 +135,7 @@ Which disaster should we simulate next?
 #space #science #whatif #blackhole #earth #physics #astronomy #shorts
 
 ### Schedule after the change
-25.12 black hole (short12b); 26.12 nothing; 27.12 asteroid; 28.12 Earth stops spinning; 29.12 Stephenson 2-18; 30.12 first long video.
+25.12 black hole (short12b); 26.12 nothing; 27.12 asteroid; 28.12 Earth stops spinning; 29.12 zoom from the largest structure to a quark (short14, built); 30.12 first long video. Stephenson 2-18 in the Sun's place moves to January.
 
 ## Google Flow clips for the asteroid Short (Eyal, 2026-12-24)
 Eyal makes clips in Google Flow (free, 50 credits a day, 5 clips of 8 s, 720x1280, 24 fps, no visible logo seen). Files in scenes/asteroid_flow/ for the asteroid Short built on 25.12:
@@ -190,8 +190,8 @@ Suggested first five: Sun disappears; Jupiter as close as the Moon; Sun replaced
 Others: rogue planet passes; Mars hits Earth; Moon disappears; Earth has rings; Earth loses its air for 5 seconds; no magnetic field; gravity off for 10 seconds; all ice melts; falling through a tunnel in Earth; Sun becomes a red giant; two neutron stars collide nearby; gamma-ray burst hits Earth; a teaspoon of neutron star; Milky Way and Andromeda collide; falling into the galaxy's central black hole.
 Eyal's own idea, still on the list: an atomic bomb over a fictional city (rules in the task prompt).
 
-## short14_zoom.mp4 - READY, NOT UPLOADED, no date yet (Eyal's idea and request, 2026-12-24)
-46.2 s, one continuous zoom from the largest known structure to a quark, narrated, cold open on a giant star. All in code (no AI clips): zoom_web.py, zoom.c, zoom_text.py, zoom_audio.py, make_zoom_short.sh (about 45 min; render in 60-frame chunks because long background jobs get killed here). Do not upload until Eyal has watched it and a date is set here.
+## short14_zoom.mp4 - PENDING UPLOAD on Tuesday 29.12 (not earlier), private (Eyal's idea; he approved the date on 24.12)
+46.2 s, one continuous zoom from the largest known structure to a quark, narrated, cold open on a giant star. All in code (no AI clips): zoom_web.py, zoom.c, zoom_text.py, zoom_audio.py, make_zoom_short.sh (about 45 min; render in 60-frame chunks because long background jobs get killed here). If he asks for changes before then, rebuild first. Already built: the 28.12 run does not need to build a Short for 29.12, so use that time for the long video.
 Title: What If You Could Zoom From the Biggest Thing to the Smallest? 🌌⚛️ #space #science #whatif
 Tags: what if, scale of the universe, universe zoom, size comparison, milky way, stephenson 2-18, atom, quark, science explained, shorts
 Pinned comment: Where would you stop the zoom? 🔭
