@@ -29,4 +29,4 @@ Strategy: (1) "real night" non-repeating 8h videos that fade to dark, no thunder
 - Plan doc: https://claude.ai/artifact/VV2y3N8or7WH6jpjMMGeNf
 
 ## Narration (free, runs locally)
-Kokoro-82M (Apache-2.0). Weights: npm `kokoro-q8-shards` (join the 6 parts, sha256 fbae9257...a1478); voices: npm `kokoro-js` (package/voices); runtime: pip `kokoro-onnx soundfile`. Example with ducked background: `generator/narrate_sample.py` (paths expect those packages unpacked next to it). Eyal chooses the voice from the two samples: am_michael (American) or bm_george (British).
+Kokoro-82M (Apache-2.0). Weights: npm `kokoro-q8-shards` (join the 6 parts, sha256 fbae9257...a1478); voices: npm `kokoro-js` (package/voices); runtime: pip `kokoro-onnx soundfile`. Example with ducked background: `generator/narrate_sample.py` (paths expect those packages unpacked next to it). **Chosen by Eyal 2026-12-24: am_michael (American), speed 0.92.** Use it for all long videos.

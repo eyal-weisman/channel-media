@@ -71,3 +71,11 @@ short10, same morning: 6.6 watch hours (about 14 s per view, about 23 s per view
 ## Format change 2026-12-24 (Eyal): cold open
 Every Short now starts with about 2 s of its climax (impact within the first second), then a fast rewind, then the story from the start. Note: short11 differs from short10 in opening type AND cold open, so the two alone cannot separate the effects. From short11 on, all have the cold open and only question/claim alternates.
 short11 facts: 65 days, day 41 Venus, day 57 Mercury: universetoday.com/articles/earth-stopped-orbiting-sun. Mass 332,900x, escape velocity 617.6 km/s: NASA Sun Fact Sheet. Own estimates: sunlight 1.9x / 6.7x (1/r^2); absorbed heat is under 1% of what boiling the oceans dry needs; 1500 K at the subsolar point about 12 h before impact.
+
+## Schedule until 2026-12-30 (agreed direction with Eyal, 2026-12-24)
+Shorts: 25.12 Earth pulled into a black hole (hook = question); 26.12 a 10 km asteroid (claim); 27.12 Earth stops spinning (question); 28-29.12 free choice from the topic list. Shorts stay without narration for now; "narration vs text only" joins the experiment queue.
+First long video, "5 Ways Earth Could End", 8-10 min, 1920x1080, under 100 MB: Moon, Sun, black hole, asteroid, stopped spin; open with the climax of the best-performing one.
+- From 25.12, keep every new scene renderable in landscape too, and draft that scene's narration script with sources in long/five_ways/SCRIPT.md.
+- 27-29.12: render the landscape scenes in the background, narrate with am_michael (see PIPELINE.md), few on-screen words (numbers and key terms only), ducked original sound, chapters, thumbnail.
+- 30.12: upload it PRIVATE instead of a Short, send Eyal title, description with hashtags, thumbnail, and the AI-use step.
+Eyal has no separate tags field on his phone: always give him hashtags inside the description block.
