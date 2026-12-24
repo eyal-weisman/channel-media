@@ -152,7 +152,7 @@ Eyal makes clips in Google Flow (free, 50 credits a day, 5 clips of 8 s, 720x128
 - Eyal also sent a dust-cloud clip. NOT used and not saved: a smoke tower rises out of the planet and a small moon floats in front. Build the dust-covered Earth in code (NASA map slowly darkening under brown clouds).
 
 ## short13_asteroid.mp4 - PENDING UPLOAD on Sunday 27.12 (not earlier), private
-Built on 24.12, 44.7 s, narrated (am_michael), claim hook, cold open. Scenes in code (asteroid.c) + Flow clips fall, impact, ejecta. Build: VOICE=<folder> generator/make_asteroid_short.sh (7 min). If Eyal asks for changes, rebuild before the upload.
+Version 2 (Eyal, 24.12: version 1 was impressive but had no real continuity like our other videos). Now one continuous shot, 42.6 s, narrated (am_michael), claim hook, cold open. Scenes in code (asteroid.c) + Flow clips fall, impact, ejecta. Build: VOICE=<folder> generator/make_asteroid_short.sh (about 16 min). LESSON for every video with AI clips: never cut between separate clips. Match camera, horizon and light at each join, keep one ground plate, put effects from other clips on top of it (asteroid_comp.py). If Eyal asks for changes, rebuild before the upload.
 Eyal cannot play mp4 files sent in chat: show videos on his private page https://claude.ai/artifact/HLDLbwXRY5aUCqWEpaghdQ ("סרטונים לצפייה") as a 720p copy, or send the private YouTube link.
 Title: What If a 10 km Asteroid Hit Earth? ☄️🌍 #space #science #whatif
 Tags: what if, asteroid, asteroid impact, dinosaurs, chicxulub, space simulation, astronomy, physics, science explained, shorts
