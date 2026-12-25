@@ -264,3 +264,28 @@ When Eyal sends a clip, or a render is finished, review it critically BEFORE ren
 3. Does the last shot land? Physics mistakes, things that pop in, objects that change?
 4. What is weak, and is it good enough to publish: yes, no, or fix first? Give the fix.
 Problems first, praise second and only if earned. If something important is wrong, wait for his answer before building.
+
+## short15_fall_black_hole.mp4 - built live on 25.12, waiting for Eyal to watch it. NOT UPLOADED
+30.7 s, first person, narrated, two Muse (Meta) clips by Eyal joined into one shot (fall_comp.py), cold open on Earth torn apart, countdown 12.8 s at the end, no calming ending. If he approves, the live chat uploads it private on 25.12 (the day's upload is free). The scheduled run must not upload it.
+Title: What If You Fell Into a Black Hole? 🕳️😱 #space #science #whatif
+Tags: what if, black hole, falling into a black hole, event horizon, spaghettification, time dilation, space simulation, physics, science explained, shorts
+Pinned comment: Would you jump in? 🕳️
+Description:
+What if you fell into a black hole with 4 million times the mass of the Sun?
+
+• It is like the giant at the center of our galaxy. Its edge, the event horizon, is about 25 million km wide.
+• At this distance its pull would tear Earth apart before it ever reached the edge.
+• From far away, you would seem to slow down and freeze at the edge.
+• You would cross it at almost the speed of light.
+• After that, NASA's simulation gives you just 12.8 seconds before you are pulled into a thread.
+
+This is a thought experiment, not a prediction. Not to scale. The distance counter is our own estimate.
+
+Source:
+https://science.nasa.gov/supermassive-black-holes/new-nasa-black-hole-visualization-takes-viewers-beyond-the-brink/
+
+AI-generated visuals. Editing, narration script and sound design by this channel.
+
+What should we simulate next?
+
+#space #science #whatif #blackhole #physics #astronomy #shorts
