@@ -235,7 +235,7 @@ He thinks collision videos are common and wants something more distinctive, but 
 Traffic sources, whole channel, last 28 days (Studio, 25.12): Shorts feed 93.0%, YouTube search 3.2%, other YouTube features 2.4%, channel pages 1.1%, other 0.2%. Includes the old rain videos. Compare again after the first long video.
 
 ## Clip for "Earth stops spinning" (28.12), sent by Eyal on 25.12
-scenes/spin_clip/spin_full.mp4: 15 s, 720x1280, 24 fps, one unbroken shot, engine not named yet. No visible logo. CONFIRM WITH EYAL which engine it is and that monetised YouTube use is allowed before uploading a Short that contains it; if unclear, build the Short in code only.
+scenes/spin_clip/spin_full.mp4: 15 s, 720x1280, 24 fps, one unbroken shot, engine not named yet. No visible logo. Eyal said on 25.12 that the engine allows uploading to YouTube, so the clip may be used in the 28.12 Short. Still open: the engine's name and whether commercial (monetised) use is allowed. The channel is not monetised yet; clear this up before joining the partner program.
 - 0-10 s excellent: calm orbit, clouds streak, dust, the giant wave, pull-back to the whole Earth. Use as the backbone. The wave (about 5-8 s) is the cold open.
 - 6.5-8 s: white streaks fly through black space above the horizon: darken the sky there.
 - After about 10 s: the night side slides over Earth as a hard straight line. Wrong. Leave the clip at the full-Earth view (about 9.8 s) with a matched dissolve into our own globe (asteroid.c globe, same position and size, Africa and the Atlantic in view) with a soft day/night edge and dust bands.
