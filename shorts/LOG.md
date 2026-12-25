@@ -250,3 +250,9 @@ Weekly review: Windsor has data only up to 22.12, so the new Shorts are not in i
 Decision: no change to the experiment. Narration test runs from short12b (28.12) against short10/short11 (text only); short13 (narration + AI shots) and short14 (other lane) do not decide it.
 Plan doc updated 25.12: name Cosmoclysm (change 31.12), three content lanes, Google Flow clips in the product table, current numbers in the metrics table, weekly review line, experiment dates.
 Asked Eyal for 72 h numbers: short10 on 26.12 evening, short11 on 27.12 (stayed to watch, average percentage viewed, watch hours, new subscribers).
+
+## STANDING RULE: no calming ending (Eyal, 2026-12-25). Overrides "a calming twist at the end" in the task prompt and in the plan
+He says it costs watch time. End every Short on its strongest or darkest moment, right after the last fact, and make the last frame lead back into the first so that it loops. No "Relax..." line in the voice or on screen. Still required, because the scenes look real: "Not to scale" on screen, a "What If" title, and "This is a thought experiment, not a prediction" in the description. The reassuring fact may stay in the description.
+Done on 25.12: short13 (asteroid) cut from 42.6 to 35.0 s, short12b (black hole) cut from 41.3 to 34.6 s. The longer versions are in the git history. short14 (zoom) never had such an ending. The build scripts of short12b and short13 still make the long version: trim after a rebuild.
+
+Fact for a "fall into a black hole" Short: 12.8 s from the horizon of a 4.3-million-Sun black hole to being torn apart; horizon about 25 million km wide; a distant observer sees you freeze (NASA: science.nasa.gov/supermassive-black-holes/new-nasa-black-hole-visualization-takes-viewers-beyond-the-brink/).
