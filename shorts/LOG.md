@@ -305,3 +305,9 @@ short15 early reading (Eyal, 25.12, a few hours after publishing): 15 views, "st
 - 20-26 s pull-back to the whole Earth with dust bands: good, continuous, no hard night line (better than spin_full.mp4).
 - 26-30 s the bands fade and Earth looks calm again: weak ending, against the no-calm-ending rule. End about 26 s, or loop back to the wave.
 Verdict: usable after fixes. Waiting for Eyal's answer before building.
+## Third spin clip (final, Eyal's weekly budget for the engine is used up): scenes/spin_clip/spin_v3.mp4
+30 s, 720x1280, 24 fps, no sound, one unbroken shot. USE THIS ONE for "Earth stops spinning". Review:
+- 0-8 s slow push-in, a storm forms: works as the story start under the counter.
+- 10-20 s winds build, land turns brown, surge along the coast: the most realistic part. Cold open candidate: about 17-21 s.
+- 21-30 s pull-back to the whole Earth wrapped in storms and dust, ends at its strongest (fits the no-calm-ending rule).
+- Weak: from about 22 s the breaking waves are continent-sized and look painted, not real; at the end puffs of spray stick out past the planet's edge. Cannot be regenerated: hide in the edit (keep that part fast, do not hold on the limb).
