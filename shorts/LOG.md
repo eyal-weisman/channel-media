@@ -104,6 +104,9 @@ short10 (Moon) "stayed to watch": 60.8% as given by Eyal on 24.12. Against short
 ## short12b: more realistic black hole (Eyal asked, 2026-12-24)
 shorts/short12b_black_hole.mp4, NOT UPLOADED. Same narration, captions and timing as short12 (l3L_nFEvyMg); new picture: solid molten teardrop instead of a hollow shell, stream on integrated orbits that is bent by the traced light, brighter cold open. Generator: bh2.c + make_bh2_short.sh (render about 11 min). PENDING UPLOAD: Eyal approved on 24.12 that the 25.12 run uploads it PRIVATE. This replaces every earlier instruction in this log about 25.12.
 
+### STOP - changed by Eyal live on 25.12, before the 10:37 run. This overrides everything below and every PENDING UPLOAD mark.
+The 25.12 scheduled run must NOT upload anything (keep the day's single upload free) and must NOT build any Short. Eyal is replacing today's video in the live chat, which will build and upload it. The run does only the Friday review from the plan (step 2 below), updates the plan doc, commits, and sends Eyal one short message with the review. short12b (black hole) moves to Monday 28.12.
+
 ### Run of Friday 25.12, in this order
 1. First thing: upload short12b_black_hole.mp4 (account 213843, category 28, private, not made for kids) with the metadata below, then notify Eyal at once so he can mark AI use and publish it in the morning. Say clearly that he publishes the NEW one and leaves the old l3L_nFEvyMg private. Do not publish, delete or change the old one.
 2. Friday review from the plan.
