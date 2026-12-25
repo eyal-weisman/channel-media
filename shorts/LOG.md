@@ -231,3 +231,5 @@ He thinks collision videos are common and wants something more distinctive, but 
 - What stays the same everywhere and makes us recognisable: one unbroken shot, a live counter with real numbers, honest facts.
 - January rhythm proposed by Claude: about two disasters for every one experiment from lanes 2-3. Compare "stayed to watch", average watch time and new subscribers at 72 h; a lane needs at least 3 videos before a conclusion.
 - Friday review of 25.12: add this to the plan doc in short form.
+
+Traffic sources, whole channel, last 28 days (Studio, 25.12): Shorts feed 93.0%, YouTube search 3.2%, other YouTube features 2.4%, channel pages 1.1%, other 0.2%. Includes the old rain videos. Compare again after the first long video.
