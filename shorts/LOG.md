@@ -292,3 +292,4 @@ What should we simulate next?
 Eyal: "not the most perfect, but we will improve from time to time". Known weak spots for next time: soft change of sky at 13 s, Earth sharpens like a mountain at 17 s, captions run over the bright ring, countdown is not in real time.
 Experiment note: first person + narration + AI video, all new at once; use it only as an overall comparison with short10/short11.
 Next: 27.12 asteroid (short13), 28.12 open: short12b shows the same topic (black hole) again, so ask Eyal whether to use "Earth stops spinning" instead (Muse clip and notes are ready).
+Eyal, 25.12 (after the upload): short15 stays as it is. He expects little from it (nice graphics, but not one continuous shot: visible joins at about 13 s and 17 s). It is kept as a test of how this style (first person, AI clips) is received. No new rule about visible joins for now; decide after its 72 h numbers.
