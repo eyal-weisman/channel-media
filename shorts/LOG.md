@@ -265,8 +265,8 @@ When Eyal sends a clip, or a render is finished, review it critically BEFORE ren
 4. What is weak, and is it good enough to publish: yes, no, or fix first? Give the fix.
 Problems first, praise second and only if earned. If something important is wrong, wait for his answer before building.
 
-## short15_fall_black_hole.mp4 - built live on 25.12, waiting for Eyal to watch it. NOT UPLOADED
-30.7 s, first person, narrated, two Muse (Meta) clips by Eyal joined into one shot (fall_comp.py), cold open on Earth torn apart, countdown 12.8 s at the end, no calming ending. If he approves, the live chat uploads it private on 25.12 (the day's upload is free). The scheduled run must not upload it.
+## short15_fall_black_hole.mp4 - UPLOADED 25.12 11:31, id ntxRv0s6IB4, private - Eyal marks AI use and publishes (approved by him)
+30.7 s, first person, narrated, two Muse (Meta) clips by Eyal joined into one shot (fall_comp.py), cold open on Earth torn apart, countdown 12.8 s at the end, no calming ending. Opening: claim, cold open. The upload of 25.12 is used.
 Title: What If You Fell Into a Black Hole? 🕳️😱 #space #science #whatif
 Tags: what if, black hole, falling into a black hole, event horizon, spaghettification, time dilation, space simulation, physics, science explained, shorts
 Pinned comment: Would you jump in? 🕳️
@@ -289,3 +289,6 @@ AI-generated visuals. Editing, narration script and sound design by this channel
 What should we simulate next?
 
 #space #science #whatif #blackhole #physics #astronomy #shorts
+Eyal: "not the most perfect, but we will improve from time to time". Known weak spots for next time: soft change of sky at 13 s, Earth sharpens like a mountain at 17 s, captions run over the bright ring, countdown is not in real time.
+Experiment note: first person + narration + AI video, all new at once; use it only as an overall comparison with short10/short11.
+Next: 27.12 asteroid (short13), 28.12 open: short12b shows the same topic (black hole) again, so ask Eyal whether to use "Earth stops spinning" instead (Muse clip and notes are ready).
