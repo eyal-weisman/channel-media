@@ -219,3 +219,6 @@ Earth maps: NASA. Original animation and sound design, made from scratch for thi
 Which disaster should we simulate next?
 
 #space #science #whatif #universe #scale #atom #physics #shorts
+
+## Channel name: do NOT use "Worst Case Physics" (checked 2026-12-25)
+Another active channel already has this name and handle (@WorstCasePhysics, UCh7AwJcvgAB-L_RW-L482Xg), same niche, daily Shorts, with a "What If Earth ___?" series. Also taken: @EarthsWorstDay, @CosmicWhatIf, @WhatIfPhysics. No page found, so probably free: @EdgeCaseUniverse, @WorstDayInTheUniverse. Claude recommended "Edge Case Universe"; waiting for Eyal's choice. After he chooses: new banner and profile picture in branding/, and update the plan doc. Do not put a channel name inside videos until then.
