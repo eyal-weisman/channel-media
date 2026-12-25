@@ -311,3 +311,34 @@ Verdict: usable after fixes. Waiting for Eyal's answer before building.
 - 10-20 s winds build, land turns brown, surge along the coast: the most realistic part. Cold open candidate: about 17-21 s.
 - 21-30 s pull-back to the whole Earth wrapped in storms and dust, ends at its strongest (fits the no-calm-ending rule).
 - Weak: from about 22 s the breaking waves are continent-sized and look painted, not real; at the end puffs of spray stick out past the planet's edge. Cannot be regenerated: hide in the edit (keep that part fast, do not hold on the limb).
+
+## short16_earth_stops_spinning.mp4 - BUILT 25.12, NOT UPLOADED, waiting for Eyal: Saturday night 26.12 or Sunday 27.12 (private)
+31.4 s, built from spin_v3.mp4 (one unbroken clip, Eyal's engine, name not given yet), narrated (am_michael), claim hook, cold open on the coastal surge (clip 17-20.4 s), 0.5 s rewind, live counter (spin at the equator 1,670 -> 0 km/h, then wind 1,670 km/h, then "one day = 365 days"), dark ending, no calming line. Soft dark band behind the captions. -14 LUFS, peak -4 dBFS, 43 MB. Build: VOICE=<folder with sp0..7.wav from spin_lines.py> generator/make_spin_short.sh (about 1 minute).
+Known weak spot (from the clip, cannot be regenerated this week): from about 26 s video time the waves are continent-sized and look painted.
+Experiment note: narration + AI video + claim hook, like short15; overall comparison only.
+Title: What If Earth Stopped Spinning? 🌍🌪️ #space #science #whatif
+Tags: what if, earth stops spinning, earth rotation, what if earth stopped spinning, wind, tsunami, space simulation, physics, science explained, shorts
+Pinned comment: Which disaster should we simulate next? 🌍
+Description:
+What if Earth suddenly stopped spinning? The planet would stop. The air and the oceans would not.
+
+• At the equator, Earth's surface moves at about 1,670 km/h.
+• If the ground stopped, the air would keep going at about that speed.
+• That is about 4 times the strongest wind gust ever measured: 408 km/h, Barrow Island, Australia, 1996.
+• The oceans would keep moving too, sweeping over the land.
+• Afterwards, one day would last a whole year: about six months of daylight, then six months of night.
+• In reality, Earth's spin slows very gently: tides add about 1.7 milliseconds to the day every century.
+
+This is a thought experiment, not a prediction. Not to scale.
+
+Sources:
+https://www.universetoday.com/articles/what-would-happen-if-the-earth-stopped-spinning
+https://www.space.com/what-would-happen-if-earth-stopped-spinning
+https://wmo.int/asu-map?map=Wind_028
+https://www.scientificamerican.com/article/earth-rotation-summer-solstice/
+
+AI-generated visuals. Editing, narration script and sound design by this channel.
+
+What should we simulate next?
+
+#space #science #whatif #earth #physics #weather #shorts
