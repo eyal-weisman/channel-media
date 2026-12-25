@@ -243,3 +243,10 @@ scenes/spin_clip/spin_full.mp4: 15 s, 720x1280, 24 fps, one unbroken shot, engin
 - 6.5-8 s: white streaks fly through black space above the horizon: darken the sky there.
 - After about 10 s: the night side slides over Earth as a hard straight line. Wrong. Leave the clip at the full-Earth view (about 9.8 s) with a matched dissolve into our own globe (asteroid.c globe, same position and size, Africa and the Atlantic in view) with a soft day/night edge and dust bands.
 - It has no slow story part: add our own opening (rotating Earth, live counter 1,670 km/h at the equator dropping to 0) that matches the first frame of the clip. Verify all numbers. Mute the clip's sound.
+
+## Run of Friday 25.12 (scheduled, 10:37): review only, as Eyal set live before the run
+No upload, no new Short (the day's upload is left to the live chat). short12b stays PENDING UPLOAD for Monday 28.12.
+Weekly review: Windsor has data only up to 22.12, so the new Shorts are not in it; numbers come from Eyal's Studio readings above. "Stayed to watch" short10 60.8%, short11 64.2% (target 50%, early readings). Watch hours about 12 this week (target 50 by day 30). Subscribers 5 in total (target 25 new a week): the weak point. No long video yet, so no CTR or average percentage viewed.
+Decision: no change to the experiment. Narration test runs from short12b (28.12) against short10/short11 (text only); short13 (narration + AI shots) and short14 (other lane) do not decide it.
+Plan doc updated 25.12: name Cosmoclysm (change 31.12), three content lanes, Google Flow clips in the product table, current numbers in the metrics table, weekly review line, experiment dates.
+Asked Eyal for 72 h numbers: short10 on 26.12 evening, short11 on 27.12 (stayed to watch, average percentage viewed, watch hours, new subscribers).
