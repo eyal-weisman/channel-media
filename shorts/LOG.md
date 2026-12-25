@@ -295,3 +295,13 @@ Next: 27.12 asteroid (short13), 28.12 open: short12b shows the same topic (black
 Eyal, 25.12 (after the upload): short15 stays as it is. He expects little from it (nice graphics, but not one continuous shot: visible joins at about 13 s and 17 s). It is kept as a test of how this style (first person, AI clips) is received. No new rule about visible joins for now; decide after its 72 h numbers.
 Eyal, 25.12 (corrected): short15 (ntxRv0s6IB4) is already PUBLIC, published by him on 25.12. If it does well by Saturday evening 26.12, the next step is another, higher-quality Muse Short (one continuous shot, no visible joins). If not, stay with the code-built style. Its 72 h reading for the experiment stays separate (about 28.12).
 short15 early reading (Eyal, 25.12, a few hours after publishing): 15 views, "stayed to watch" 63.5%. Too few views to judge; retention is at the level of short10/short11.
+
+## Second clip for "Earth stops spinning", sent by Eyal on 25.12 (scenes/spin_clip/spin_v2.mp4)
+30 s, 720x1280 (rotation flag), 24 fps, one unbroken shot, has its own sound (mute it). Engine not named yet. Review by Claude:
+- 0-8 s calm orbit, almost static: too slow as it is; speed up and put our counter (1,670 km/h -> 0) over it.
+- 8-10 s one huge puffy cloud grows and drifts: looks oversized, acceptable.
+- 10-15 s clouds streak: good. About 15 s the streaks vanish and the sky clears in half a second, just before the wave: physically backwards (winds should get stronger). Cut through it fast or cover it.
+- 16.5-19 s giant wave along the coast, land turns brown: the best moment, the cold open.
+- 20-26 s pull-back to the whole Earth with dust bands: good, continuous, no hard night line (better than spin_full.mp4).
+- 26-30 s the bands fade and Earth looks calm again: weak ending, against the no-calm-ending rule. End about 26 s, or loop back to the wave.
+Verdict: usable after fixes. Waiting for Eyal's answer before building.
