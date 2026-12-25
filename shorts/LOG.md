@@ -224,3 +224,10 @@ Which disaster should we simulate next?
 Another active channel already has this name and handle (@WorstCasePhysics, UCh7AwJcvgAB-L_RW-L482Xg), same niche, daily Shorts, with a "What If Earth ___?" series. Also taken: @EarthsWorstDay, @CosmicWhatIf, @WhatIfPhysics. No page found, so probably free: @EdgeCaseUniverse, @WorstDayInTheUniverse. Eyal says "Worst Case Universe" is also taken. NAME CHOSEN 25.12: Cosmoclysm, handle @Cosmoclysm (on 25.12 Studio showed it as free, but YouTube blocks both the name and the handle change until 31.12; backups Astroclysm, Zero Hour Universe). New banner and picture: branding/cosmoclysm_*.png; the older files there are obsolete. He changes it on 31.12 (reminder set). Until then the channel is still "ew Rain & Sleep". Do not put a channel name inside videos until then.
 
 Studio realtime, 25.12 about 07:20 Israel: 3,685 views in 48 h; short10 2.2K, short11 1.4K. Only about 110 more since 20:25 the evening before: both are in their quiet phase.
+
+## Channel direction agreed with Eyal (2026-12-25)
+He thinks collision videos are common and wants something more distinctive, but not a fixed setting: he turned down "always the same beach" as the channel's home because it limits us (black holes, galaxies). Decision: widen the range and run an experiment here and there to see what catches on.
+- Lanes: 1) disasters; 2) sizes and scale (zoom on 29.12 is the first); 3) journeys and surprises (fall into a black hole, tunnel through Earth, view from the ground once in a while).
+- What stays the same everywhere and makes us recognisable: one unbroken shot, a live counter with real numbers, honest facts.
+- January rhythm proposed by Claude: about two disasters for every one experiment from lanes 2-3. Compare "stayed to watch", average watch time and new subscribers at 72 h; a lane needs at least 3 videos before a conclusion.
+- Friday review of 25.12: add this to the plan doc in short form.
