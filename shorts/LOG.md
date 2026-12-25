@@ -256,3 +256,11 @@ He says it costs watch time. End every Short on its strongest or darkest moment,
 Done on 25.12: short13 (asteroid) cut from 42.6 to 35.0 s, short12b (black hole) cut from 41.3 to 34.6 s. The longer versions are in the git history. short14 (zoom) never had such an ending. The build scripts of short12b and short13 still make the long version: trim after a rebuild.
 
 Fact for a "fall into a black hole" Short: 12.8 s from the horizon of a 4.3-million-Sun black hole to being torn apart; horizon about 25 million km wide; a distant observer sees you freeze (NASA: science.nasa.gov/supermassive-black-holes/new-nasa-black-hole-visualization-takes-viewers-beyond-the-brink/).
+
+## STANDING RULE: critical review before building (Eyal, 2026-12-25)
+When Eyal sends a clip, or a render is finished, review it critically BEFORE rendering or building anything, and tell him. He had to point out himself that Earth was barely pulled in and that the ending moved away from the black hole; Claude had only praised the clip. Check and report:
+1. Does it show what the story needs, strongly enough to be noticed on a phone?
+2. Does the camera move in the right direction from start to end? Is any part static or empty?
+3. Does the last shot land? Physics mistakes, things that pop in, objects that change?
+4. What is weak, and is it good enough to publish: yes, no, or fix first? Give the fix.
+Problems first, praise second and only if earned. If something important is wrong, wait for his answer before building.
