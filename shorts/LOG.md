@@ -349,3 +349,7 @@ short15 (fall into a black hole) numbers from Eyal, 26.12 evening, about 1.5 day
 ## Schedule change (Eyal, 26.12 evening)
 27.12 asteroid (short13), as planned, approved again. 28.12 (Monday): the zoom (short14_zoom.mp4, PENDING UPLOAD, metadata in its section), moved up from 29.12. 29.12: open, see Eyal's answer (proposed: a new code-built Short, the Sun replaced by a black hole of the same mass). short12b stays on hold (black hole again, right after short15 did not catch on). 30.12 first long video.
 Eyal, 27.12 morning: 114 views, "stayed to watch" 46.9%. Taken as short16 (Earth stops spinning, published the evening before); correct if it is short15. Below the 50% target. Second AI-clip Short in a row under the code-built ones (short10 60.8%, short11 64.2%), even though this clip is continuous.
+
+## Narration under suspicion (Eyal, 27.12)
+Eyal approved for Tuesday 29.12: "What If the Sun Became a Black Hole?" (same mass), built fully in code, WITHOUT narration: text on screen only, original sound design, like short10/short11. Claim hook, cold open. The Monday 28.12 run builds it and marks it PENDING UPLOAD for 29.12.
+Why: every narrated Short so far is below the text-only ones (short15 51.8%, short16 46.9% vs 60.8% / 64.2%), but the narrated ones were also AI-clip videos. Clean comparison now: zoom (code + narration, 28.12) vs Sun -> black hole (code, no narration, 29.12). Asteroid (27.12) has both narration and AI shots. Measure all at 72 h before deciding on narration for good.
