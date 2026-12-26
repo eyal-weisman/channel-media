@@ -343,3 +343,5 @@ What should we simulate next?
 
 #space #science #whatif #earth #physics #weather #shorts
 Eyal, 26.12 evening: short15 (fall into a black hole, first person, Muse) did not catch on. Per his rule from 25.12: no new Muse Short for now; stay with the code-built style. Numbers still to get from him (views, stayed to watch). One video is not enough to rule the style out for good.
+Eyal, 26.12 evening: short16 (Earth stops spinning, OeqALJviZm0) is now PUBLIC, published by him.
+short15 (fall into a black hole) numbers from Eyal, 26.12 evening, about 1.5 days after publishing: 96 views, "stayed to watch" 51.8% (short10 60.8%, short11 64.2%, early readings). Retention is still above the 50% target but the lowest of the new format; YouTube did not push it. (Assumed these numbers are short15's, the ones asked for; correct if they belong to short16.)
