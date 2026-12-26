@@ -193,7 +193,7 @@ Suggested first five: Sun disappears; Jupiter as close as the Moon; Sun replaced
 Others: rogue planet passes; Mars hits Earth; Moon disappears; Earth has rings; Earth loses its air for 5 seconds; no magnetic field; gravity off for 10 seconds; all ice melts; falling through a tunnel in Earth; Sun becomes a red giant; two neutron stars collide nearby; gamma-ray burst hits Earth; a teaspoon of neutron star; Milky Way and Andromeda collide; falling into the galaxy's central black hole.
 Eyal's own idea, still on the list: an atomic bomb over a fictional city (rules in the task prompt).
 
-## short14_zoom.mp4 - PENDING UPLOAD on Tuesday 29.12 (not earlier), private (Eyal's idea; he approved the date on 24.12)
+## short14_zoom.mp4 - PENDING UPLOAD on Monday 28.12 (moved up by Eyal on 26.12; not earlier), private (Eyal's idea; he approved the date on 24.12)
 46.2 s, one continuous zoom from the largest known structure to a quark, narrated, cold open on a giant star. All in code (no AI clips): zoom_web.py, zoom.c, zoom_text.py, zoom_audio.py, make_zoom_short.sh (about 45 min; render in 60-frame chunks because long background jobs get killed here). If he asks for changes before then, rebuild first. Already built: the 28.12 run does not need to build a Short for 29.12, so use that time for the long video.
 Title: What If You Could Zoom From the Biggest Thing to the Smallest? 🌌⚛️ #space #science #whatif
 Tags: what if, scale of the universe, universe zoom, size comparison, milky way, stephenson 2-18, atom, quark, science explained, shorts
@@ -345,3 +345,6 @@ What should we simulate next?
 Eyal, 26.12 evening: short15 (fall into a black hole, first person, Muse) did not catch on. Per his rule from 25.12: no new Muse Short for now; stay with the code-built style. Numbers still to get from him (views, stayed to watch). One video is not enough to rule the style out for good.
 Eyal, 26.12 evening: short16 (Earth stops spinning, OeqALJviZm0) is now PUBLIC, published by him.
 short15 (fall into a black hole) numbers from Eyal, 26.12 evening, about 1.5 days after publishing: 96 views, "stayed to watch" 51.8% (short10 60.8%, short11 64.2%, early readings). Retention is still above the 50% target but the lowest of the new format; YouTube did not push it. (Assumed these numbers are short15's, the ones asked for; correct if they belong to short16.)
+
+## Schedule change (Eyal, 26.12 evening)
+27.12 asteroid (short13), as planned, approved again. 28.12 (Monday): the zoom (short14_zoom.mp4, PENDING UPLOAD, metadata in its section), moved up from 29.12. 29.12: open, see Eyal's answer (proposed: a new code-built Short, the Sun replaced by a black hole of the same mass). short12b stays on hold (black hole again, right after short15 did not catch on). 30.12 first long video.
