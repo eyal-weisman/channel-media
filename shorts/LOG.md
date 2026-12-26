@@ -342,3 +342,4 @@ AI-generated visuals. Editing, narration script and sound design by this channel
 What should we simulate next?
 
 #space #science #whatif #earth #physics #weather #shorts
+Eyal, 26.12 evening: short15 (fall into a black hole, first person, Muse) did not catch on. Per his rule from 25.12: no new Muse Short for now; stay with the code-built style. Numbers still to get from him (views, stayed to watch). One video is not enough to rule the style out for good.
