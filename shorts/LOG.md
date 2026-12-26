@@ -312,7 +312,7 @@ Verdict: usable after fixes. Waiting for Eyal's answer before building.
 - 21-30 s pull-back to the whole Earth wrapped in storms and dust, ends at its strongest (fits the no-calm-ending rule).
 - Weak: from about 22 s the breaking waves are continent-sized and look painted, not real; at the end puffs of spray stick out past the planet's edge. Cannot be regenerated: hide in the edit (keep that part fast, do not hold on the limb).
 
-## short16_earth_stops_spinning.mp4 - BUILT 25.12, UPLOAD SCHEDULED Saturday 26.12 20:00 Israel (private, approved by Eyal), reminder in the live session; Sunday 27.12 asteroid stays
+## short16_earth_stops_spinning.mp4 - UPLOADED 26.12 20:00, id OeqALJviZm0, private - Eyal marks AI use and publishes. Sunday 27.12 asteroid stays
 31.4 s, built from spin_v3.mp4 (one unbroken clip, Eyal's engine, name not given yet), narrated (am_michael), claim hook, cold open on the coastal surge (clip 17-20.4 s), 0.5 s rewind, live counter (spin at the equator 1,670 -> 0 km/h, then wind 1,670 km/h, then "one day = 365 days"), dark ending, no calming line. Soft dark band behind the captions. -14 LUFS, peak -4 dBFS, 43 MB. Build: VOICE=<folder with sp0..7.wav from spin_lines.py> generator/make_spin_short.sh (about 1 minute).
 Known weak spot (from the clip, cannot be regenerated this week): from about 26 s video time the waves are continent-sized and look painted.
 Experiment note: narration + AI video + claim hook, like short15; overall comparison only.
