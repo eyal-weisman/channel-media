@@ -348,3 +348,4 @@ short15 (fall into a black hole) numbers from Eyal, 26.12 evening, about 1.5 day
 
 ## Schedule change (Eyal, 26.12 evening)
 27.12 asteroid (short13), as planned, approved again. 28.12 (Monday): the zoom (short14_zoom.mp4, PENDING UPLOAD, metadata in its section), moved up from 29.12. 29.12: open, see Eyal's answer (proposed: a new code-built Short, the Sun replaced by a black hole of the same mass). short12b stays on hold (black hole again, right after short15 did not catch on). 30.12 first long video.
+Eyal, 27.12 morning: 114 views, "stayed to watch" 46.9%. Taken as short16 (Earth stops spinning, published the evening before); correct if it is short15. Below the 50% target. Second AI-clip Short in a row under the code-built ones (short10 60.8%, short11 64.2%), even though this clip is continuous.
