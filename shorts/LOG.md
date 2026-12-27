@@ -354,3 +354,38 @@ Eyal, 27.12 morning: 114 views, "stayed to watch" 46.9%. Taken as short16 (Earth
 ## Narration under suspicion (Eyal, 27.12)
 Eyal approved for Tuesday 29.12: "What If the Sun Became a Black Hole?" (same mass), built fully in code, WITHOUT narration: text on screen only, original sound design, like short10/short11. Claim hook, cold open. The Monday 28.12 run builds it and marks it PENDING UPLOAD for 29.12.
 Why: every narrated Short so far is below the text-only ones (short15 51.8%, short16 46.9% vs 60.8% / 64.2%), but the narrated ones were also AI-clip videos. Clean comparison now: zoom (code + narration, 28.12) vs Sun -> black hole (code, no narration, 29.12). Asteroid (27.12) has both narration and AI shots. Measure all at 72 h before deciding on narration for good.
+
+## short17_sun_black_hole.mp4 - PENDING UPLOAD on Tuesday 29.12 (not earlier), private (built 27.12 by the scheduled run, one day ahead)
+37.0 s, fully in code (no AI clips), NO narration: text on screen only, original sound design, like short10/short11. Claim hook + cold open (day side goes dark from the sub-solar point outward, city lights come on), 0.7 s rewind, then one unbroken shot: Sun collapses into a black hole with traced light bending, camera turns and rides the last sunlight to Earth (counter LAST SUNLIGHT 0:00 -> 8:20, million km to Earth), day side goes dark, camera adapts to starlight, Earth freezes (counter DAY 0 -> 365, average surface 15 -> -73 C). Dark ending, no calming line (standing rule). -18 LUFS, peak -0.6 dBTP, 12.9 MB.
+Build: generator/make_sunbh_short.sh <out.mp4> (sunbh.c + sunbh_audio.py; about 5 min on 2 cores). Preview copy on Eyal's page "סרטונים לצפייה".
+Experiment: clean narration comparison: this (code, no narration) vs short14 zoom (code + narration, 28.12). Measure both at 72 h.
+Known weak spots (own review): the ice front reads as a band across the tropics for about 2 s; the ride to Earth (about 11-19 s) has a small Earth and relies on the counter; the temperature curve is a smooth interpolation between the sourced points (below freezing within about a week, about -73 C / 200 K after a year), not a climate model.
+Title: What If the Sun Became a Black Hole? 🌑☀️ #space #science #whatif
+Tags: what if, black hole, sun, sun black hole, space simulation, astronomy, physics, science explained, earth, shorts
+Pinned comment: Earth wouldn't fall in, but would you survive the cold? Which disaster should we simulate next? 🌑
+Description:
+What if the Sun were suddenly crushed into a black hole with the same mass?
+
+• Earth would NOT fall in: with the same mass, its pull on Earth stays the same.
+• The Sun would shrink from about 700,000 km to about 3 km in radius (about 6 km wide).
+• Sunlight takes about 8 minutes 20 seconds to reach Earth, so for 8 minutes nothing would look different.
+• Then the day side goes dark in about 1/50 of a second (the time light needs to cross Earth's radius).
+• Within about a week the surface would drop below the freezing point of seawater and the oceans would start to ice over.
+• After about a year: around 200 K, about -73°C.
+• The deepest oceans would need about 1,000 years to freeze solid.
+• Good news: the Sun is far too light to ever become a black hole. It will end as a white dwarf.
+
+This is a thought experiment, not a prediction. Animation is not to scale. The temperature counter is a smooth curve between the sourced points.
+
+Sources:
+https://imagine.gsfc.nasa.gov/educators/blackholes/imagine/page26.html
+https://www.iflscience.com/if-the-sun-turned-into-a-black-hole-earth-would-continue-its-orbit-73947
+https://howthingsfly.si.edu/ask-an-explainer/how-long-does-it-take-light-sun-get-earth
+https://experts.caltech.edu/news/caltech-question-month-if-sun-ceased-exist-right-now-how-long-would-mankind-survive-would
+
+Earth maps: NASA.
+Original animation and sound design, made from scratch for this channel.
+
+Which disaster should we simulate next?
+
+#space #science #whatif #blackhole #sun #earth #astronomy #shorts
