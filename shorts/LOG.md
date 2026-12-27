@@ -14,6 +14,7 @@
 | 2026-12-23 | short10_moon_falls.mp4 | uploaded manually by Eyal (id to be filled in from Windsor get_data) | public, published by Eyal himself on 2026-12-23. DO NOT UPLOAD AGAIN; make a new Short on 2026-12-24 | hook test, type = question ("What if the Moon fell to Earth?"); new science-disaster format, realistic renderer |
 | 2026-12-24 | short11_earth_sun.mp4 | uploaded manually by Eyal (id to be filled in from Windsor get_data) | public, published by Eyal 2026-12-24 | opening type = claim ("Earth would hit the Sun in just 65 days") + first COLD OPEN: 2.2 s of the climax, 0.7 s rewind, "65 days earlier..." |
 | 2026-12-24 (for 25.12) | short12_black_hole.mp4 | l3L_nFEvyMg | private - REPLACED by short12b, keep private, do not publish | narration test 1: claim hook + cold open + am_michael voice; traced light bending |
+| 2026-12-27 | short13_asteroid.mp4 | OKNHEesSSw0 | private - Eyal marks AI use and publishes | claim hook + cold open; narration + AI shots (does not decide the narration test) |
 
 ## Data check 2026-12-19 (Windsor; analytics lag ~2 days, lifetime views as of today)
 | video | hook | lifetime views | day-1 views | engaged/views day 1 |
@@ -154,7 +155,7 @@ Eyal makes clips in Google Flow (free, 50 credits a day, 5 clips of 8 s, 720x128
 - Tested order: fall -> white flash -> impact (0-0.6 s) -> white flash -> ejecta. Works.
 - Eyal also sent a dust-cloud clip. NOT used and not saved: a smoke tower rises out of the planet and a small moon floats in front. Build the dust-covered Earth in code (NASA map slowly darkening under brown clouds).
 
-## short13_asteroid.mp4 - PENDING UPLOAD on Sunday 27.12 (not earlier), private
+## short13_asteroid.mp4 - UPLOADED 27.12 ~10:45 Israel, id OKNHEesSSw0, private - Eyal marks AI use and publishes (claim hook, narration + AI shots; overall comparison only)
 Eyal watched version 2 and approved it on 24.12. Upload it as it is.
 Version 2 (Eyal, 24.12: version 1 was impressive but had no real continuity like our other videos). Now one continuous shot, 42.6 s, narrated (am_michael), claim hook, cold open. Scenes in code (asteroid.c) + Flow clips fall, impact, ejecta. Build: VOICE=<folder> generator/make_asteroid_short.sh (about 16 min). LESSON for every video with AI clips: never cut between separate clips. Match camera, horizon and light at each join, keep one ground plate, put effects from other clips on top of it (asteroid_comp.py). If Eyal asks for changes, rebuild before the upload.
 Eyal cannot play mp4 files sent in chat: show videos on his private page https://claude.ai/artifact/HLDLbwXRY5aUCqWEpaghdQ ("סרטונים לצפייה") as a 720p copy, or send the private YouTube link.
