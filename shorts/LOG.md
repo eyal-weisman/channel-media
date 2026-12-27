@@ -369,6 +369,7 @@ What if the Sun were suddenly crushed into a black hole with the same mass?
 • Earth would NOT fall in: with the same mass, its pull on Earth stays the same.
 • The Sun would shrink from about 700,000 km to about 3 km in radius (about 6 km wide).
 • Sunlight takes about 8 minutes 20 seconds to reach Earth, so for 8 minutes nothing would look different.
+• Even a change in gravity travels at the speed of light (measured in 2017 with gravitational waves and light from the same neutron-star merger), and here the pull does not change at all.
 • Then the day side goes dark in about 1/50 of a second (the time light needs to cross Earth's radius).
 • Within about a week the surface would drop below the freezing point of seawater and the oceans would start to ice over.
 • After about a year: around 200 K, about -73°C.
@@ -382,6 +383,7 @@ https://imagine.gsfc.nasa.gov/educators/blackholes/imagine/page26.html
 https://www.iflscience.com/if-the-sun-turned-into-a-black-hole-earth-would-continue-its-orbit-73947
 https://howthingsfly.si.edu/ask-an-explainer/how-long-does-it-take-light-sun-get-earth
 https://experts.caltech.edu/news/caltech-question-month-if-sun-ceased-exist-right-now-how-long-would-mankind-survive-would
+https://arxiv.org/abs/1710.05834
 
 Earth maps: NASA.
 Original animation and sound design, made from scratch for this channel.
