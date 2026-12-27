@@ -391,3 +391,4 @@ Original animation and sound design, made from scratch for this channel.
 Which disaster should we simulate next?
 
 #space #science #whatif #blackhole #sun #earth #astronomy #shorts
+Eyal, 27.12 midday: short13 (asteroid, OKNHEesSSw0) at 2 views so far, shortly after publishing. Early reading only; measure at 72 h.
