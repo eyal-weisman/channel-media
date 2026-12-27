@@ -393,3 +393,4 @@ Which disaster should we simulate next?
 #space #science #whatif #blackhole #sun #earth #astronomy #shorts
 Eyal, 27.12 midday: short13 (asteroid, OKNHEesSSw0) at 2 views so far, shortly after publishing. Early reading only; measure at 72 h.
 Eyal, 27.12: daily updates in the chat are enough, no email. Keep the push notification; also put the full update (video link, two steps, pinned comment) in a SendUserMessage in the session, because the push on 27.12 did not reach him.
+Eyal, 27.12 afternoon: short13 traffic is 100% channel pages (about 5 views), 0% Shorts feed: YouTube has not started testing it yet. To check: Content tab Restrictions column, that it is listed under the Shorts tab, Shorts-feed share again in the evening and the next morning.
