@@ -194,7 +194,7 @@ Suggested first five: Sun disappears; Jupiter as close as the Moon; Sun replaced
 Others: rogue planet passes; Mars hits Earth; Moon disappears; Earth has rings; Earth loses its air for 5 seconds; no magnetic field; gravity off for 10 seconds; all ice melts; falling through a tunnel in Earth; Sun becomes a red giant; two neutron stars collide nearby; gamma-ray burst hits Earth; a teaspoon of neutron star; Milky Way and Andromeda collide; falling into the galaxy's central black hole.
 Eyal's own idea, still on the list: an atomic bomb over a fictional city (rules in the task prompt).
 
-## short14_zoom.mp4 - PENDING UPLOAD on Monday 28.12 (moved up by Eyal on 26.12; not earlier), private (Eyal's idea; he approved the date on 24.12)
+## short14_zoom.mp4 - PENDING UPLOAD on Tuesday 29.12 (swapped with short17 by Eyal on 27.12; not earlier), private (Eyal's idea; he approved the date on 24.12)
 46.2 s, one continuous zoom from the largest known structure to a quark, narrated, cold open on a giant star. All in code (no AI clips): zoom_web.py, zoom.c, zoom_text.py, zoom_audio.py, make_zoom_short.sh (about 45 min; render in 60-frame chunks because long background jobs get killed here). If he asks for changes before then, rebuild first. Already built: the 28.12 run does not need to build a Short for 29.12, so use that time for the long video.
 Title: What If You Could Zoom From the Biggest Thing to the Smallest? 🌌⚛️ #space #science #whatif
 Tags: what if, scale of the universe, universe zoom, size comparison, milky way, stephenson 2-18, atom, quark, science explained, shorts
@@ -355,7 +355,7 @@ Eyal, 27.12 morning: 114 views, "stayed to watch" 46.9%. Taken as short16 (Earth
 Eyal approved for Tuesday 29.12: "What If the Sun Became a Black Hole?" (same mass), built fully in code, WITHOUT narration: text on screen only, original sound design, like short10/short11. Claim hook, cold open. The Monday 28.12 run builds it and marks it PENDING UPLOAD for 29.12.
 Why: every narrated Short so far is below the text-only ones (short15 51.8%, short16 46.9% vs 60.8% / 64.2%), but the narrated ones were also AI-clip videos. Clean comparison now: zoom (code + narration, 28.12) vs Sun -> black hole (code, no narration, 29.12). Asteroid (27.12) has both narration and AI shots. Measure all at 72 h before deciding on narration for good.
 
-## short17_sun_black_hole.mp4 - PENDING UPLOAD on Tuesday 29.12 (not earlier), private (built 27.12 by the scheduled run, one day ahead)
+## short17_sun_black_hole.mp4 - PENDING UPLOAD on Monday 28.12 (moved up by Eyal on 27.12; not earlier), private (built 27.12 by the scheduled run)
 37.0 s, fully in code (no AI clips), NO narration: text on screen only, original sound design, like short10/short11. Claim hook + cold open (day side goes dark from the sub-solar point outward, city lights come on), 0.7 s rewind, then one unbroken shot: Sun collapses into a black hole with traced light bending, camera turns and rides the last sunlight to Earth (counter LAST SUNLIGHT 0:00 -> 8:20, million km to Earth), day side goes dark, camera adapts to starlight, Earth freezes (counter DAY 0 -> 365, average surface 15 -> -73 C). Dark ending, no calming line (standing rule). -18 LUFS, peak -0.6 dBTP, 12.9 MB.
 Build: generator/make_sunbh_short.sh <out.mp4> (sunbh.c + sunbh_audio.py; about 5 min on 2 cores). Preview copy on Eyal's page "סרטונים לצפייה".
 Experiment: clean narration comparison: this (code, no narration) vs short14 zoom (code + narration, 28.12). Measure both at 72 h.
@@ -394,3 +394,5 @@ Which disaster should we simulate next?
 Eyal, 27.12 midday: short13 (asteroid, OKNHEesSSw0) at 2 views so far, shortly after publishing. Early reading only; measure at 72 h.
 Eyal, 27.12: daily updates in the chat are enough, no email. Keep the push notification; also put the full update (video link, two steps, pinned comment) in a SendUserMessage in the session, because the push on 27.12 did not reach him.
 Eyal, 27.12 afternoon: short13 traffic is 100% channel pages (about 5 views), 0% Shorts feed: YouTube has not started testing it yet. To check: Content tab Restrictions column, that it is listed under the Shorts tab, Shorts-feed share again in the evening and the next morning.
+
+Eyal, 27.12 afternoon (approved): SWAP. Monday 28.12 = short17 (Sun -> black hole, code, no narration). Tuesday 29.12 = short14 (zoom, code + narration). Reason: the last three Shorts (narration and/or AI clips) did badly; short17 is the formula of short10/short11. The narration comparison stays the same, only the order changes. The 28.12 run uploads short17 with the metadata in its section and does not build a Short for 29.12 (zoom is built); use the time for the first long video (due 30.12).
