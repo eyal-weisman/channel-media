@@ -402,7 +402,7 @@ Eyal found short17 not interesting (no climax, empty stretches, static dark seco
 Lesson from short10/short11: Earth stays large on screen the whole time, damage escalates in visible steps, one shot, text only, saturated colours. A topic whose surprise is "nothing happens" does not work as a Short.
 Tuesday 29.12 is open: the 28.12 run builds a new Short on the same lines (idea: a rogue planet passes too close; the ejection part of a prompt Eyal pasted on 27.12).
 
-## short18_neutron_stars.mp4 - PENDING UPLOAD on Monday 28.12, private. APPROVED by Eyal as it is (night of 27-28.12). Suggest publishing at 17:00-19:00 Israel time
+## short18_neutron_stars.mp4 - UPLOADED 28.12 ~10:45 Israel, id RfVMN0TjFCI, private - Eyal marks AI use and publishes (question hook, no cold open, code, no narration). Suggest publishing at 17:00-19:00 Israel time
 33.0 s, one shot, all in code (no AI clips), no narration, no cold open, question hook, dark ending. About -14 LUFS. Two neutron stars at the Sun's distance spiral in (real chirp: counter 100 s -> 0, 12 -> 300+ orbits per second, 400 -> about 25 km), merge at 11.5 s, jets and kilonova; Earth boils, melts, and is broken into 620 Voronoi blocks when the debris arrives at 26 s.
 Build: WORK=<folder> generator/make_nstar_short.sh <out.mp4> (nstar.c + nstar_audio.py; about 13 min, 60-frame chunks, resumable). The block break-up code is reusable for any planet.
 Experiment: no cold open + question hook, code, no narration (closest to short10). Changes more than one thing against the recent Shorts, so read it as "back to the formula", not as a clean test.
