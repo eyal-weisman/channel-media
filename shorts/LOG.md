@@ -483,3 +483,4 @@ Eyal, 28.12 (live, a few hours after publishing): short18 "stayed to watch" 51.5
 ### PROVISIONAL TEMPLATE for Shorts (approved by Eyal live, 28.12; also in the plan doc). Review on 31.12 with short18's 72 h numbers
 All in code (no AI clips), one continuous shot, text only, NO narration, Earth large the whole time, damage escalating in visible steps, no empty stretches, live counter, dark ending. Undecided: cold open or not, question vs claim hook. Narration experiment closed for Shorts (long videos keep am_michael).
 Current experiment: time until the first visible damage to Earth, within 3 s vs 10 s or more; 3 Shorts each, 72 h. short18 (~11 s) and short19 (~13 s) are both the SLOW type; the next new Shorts should be the fast type.
+Eyal, 28.12 (live, later the same day): short18 at 574 views (up from 407).
