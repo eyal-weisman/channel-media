@@ -474,3 +474,5 @@ Original animation and sound design, made from scratch for this channel.
 Which disaster should we simulate next?
 
 #space #science #whatif #rogueplanet #earth #jupiter #astronomy #shorts
+Note for the 29.12 run: upload short19 as above (unless Eyal changed it), then build the first long video for 30.12 (no Short on 30.12; plan in "Schedule until 2026-12-30"). long/five_ways/ does not exist yet. Candidate segments made in code: moon (short10), sun (short11), neutron stars (short18), rogue planet (short19), Sun -> black hole (short17 topic, as Eyal said).
+Critical review of short19 by the 28.12 run (problems first): the Moon's exit is small and quick (gone by 16 s); the stretch of Earth is subtle on a phone; from 21 s the glow of the cracks gives the oceans a purple-red tint; the rogue planet passes behind the counter at 11-14 s (text still legible after darkening that area). Good: Earth large all the time, clear escalation, live counters, the Sun shrinking to a star at the end.
