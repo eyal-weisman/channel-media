@@ -9,6 +9,8 @@
 - `branding/` - channel profile picture and banner.
 - Maps come only from this repo or from npm/PyPI packages with a clear license. Do not download from other GitHub repositories.
 
+- `generator/rogue.c`, `rogue_audio.py`, `make_rogue_short.sh` - rogue planet flyby (short19): Earth stretch, tidal floods on the coasts, glowing crack network, ice spreading from the poles, receding Sun; reusable for any close-pass or freeze story. About 4 min on 2 cores. Audio uses one fixed gain + limiter instead of loudnorm, because dynamic loudnorm made the quiet opening louder than the climax.
+
 # Old rain format (retired, kept for reference)
 
 # ew Rain & Sleep — production pipeline

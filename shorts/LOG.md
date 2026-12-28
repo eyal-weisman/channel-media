@@ -439,3 +439,38 @@ Original animation and sound design, made from scratch for this channel.
 Which disaster should we simulate next?
 
 #space #science #whatif #neutronstar #kilonova #earth #astronomy #shorts
+
+## short19_rogue_planet.mp4 - PENDING UPLOAD on Tuesday 29.12, private (built by the 28.12 run; Eyal has not seen it yet)
+33.0 s, one shot, all in code (rogue.c + rogue_audio.py, make_rogue_short.sh, about 15 min), no narration, no cold open (as Eyal asked for short18), claim hook, dark ending. Earth stays large the whole time; damage in visible steps: giant approaches -> Moon pulled away -> Earth stretched, floods -> crust cracks and glows -> slung away, Sun shrinks to a star, ice spreads.
+Experiment: claim hook after short18's question hook; otherwise the short10/short11 formula (code, text only).
+Our own estimates (say so if asked): Jupiter-mass rogue at 25 km/s, closest 150,000 km. Tidal pull vs the Moon's = 25,800 x (384,400/150,000)^3 = about 430,000. Fluid Roche limit of Earth for a Jupiter-mass body about 110,000 km, so Earth is not torn apart. Speed kick of order 30 km/s (hyperbolic flyby) added to 29.8 km/s can pass the 42.1 km/s escape speed at 1 AU (sqrt(2) x 29.78), depending on direction. Exit speed ~50 km/s -> past Jupiter's orbit (5.2 AU) in about 190 days; counter uses r = 1 + 4.2*(day/192)^0.85 AU, sunlight = 1/r^2.
+Title: What If a Rogue Planet Passed Closer Than the Moon? 🪐🌍 #space #science #whatif
+Tags: what if, rogue planet, rogue planet earth, jupiter, tides, earth ejected, space simulation, astronomy, physics, science explained
+Pinned comment: There may be more planets drifting alone between the stars than there are stars. 🪐 Which disaster should we simulate next?
+Description:
+What if a planet with no star passed closer to Earth than the Moon?
+
+• Rogue planets drift between the stars, bound to no sun. One NASA estimate: about 20 times more of them than stars.
+• This one is as heavy as Jupiter: 318 times the mass of Earth.
+• It passes 150,000 km away, less than half the Moon's distance, and pulls the Moon away.
+• By our own estimate, its tides are about 400,000 times stronger than the Moon's. It stays just outside the distance (about 110,000 km) where it would tear Earth apart.
+• Earth orbits the Sun at about 30 km/s. Above about 42 km/s, the Sun can no longer hold it.
+• By our estimate, the flyby can push Earth past that speed. In less than a year Earth would be farther out than Jupiter, with under 4% of today's sunlight.
+• The oceans freeze from the top, and Earth becomes a rogue planet itself.
+
+This is a thought experiment, not a prediction. Animation is not to scale and is slowed down. The numbers marked as our estimate are simple calculations for one chosen flyby.
+
+Sources:
+https://www.nasa.gov/missions/roman-space-telescope/new-study-reveals-nasas-roman-could-find-400-earth-mass-rogue-planets
+https://news.osu.edu/rogue-planets-could-outnumber-the-stars
+https://nssdc.gsfc.nasa.gov/planetary/factsheet/jupiterfact.html
+https://nssdc.gsfc.nasa.gov/planetary/factsheet/earthfact.html
+https://www.space.com/rogue-star-kick-earth-out-solar-system.html
+https://www.livescience.com/planet-earth/what-would-happen-to-earth-if-the-sun-suddenly-vanished
+
+Earth and Moon maps: NASA.
+Original animation and sound design, made from scratch for this channel.
+
+Which disaster should we simulate next?
+
+#space #science #whatif #rogueplanet #earth #jupiter #astronomy #shorts
