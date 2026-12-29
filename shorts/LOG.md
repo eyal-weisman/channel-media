@@ -487,8 +487,14 @@ Eyal, 28.12 (live, later the same day): short18 at 574 views (up from 407).
 Eyal, 28.12 (live, later the same day): short18 at 1.2K views, "stayed to watch" 54.9% (up from 51.5% at ~407 views), 10 likes, 3 new subscribers. Retention rose while the audience grew. Still below short10 (60.8%) and short11 (64.2%).
 
 Eyal, 29.12 (live): daily run moved from 10:37 to 10:00 Israel (the upload quota resets at 10:00). The 10:37 run of 29.12 is replaced by this chat: short19 is uploaded.
-Note for the 30.12 run (overrides the older 29.12 note): the first long video is NOT built and Eyal has not approved its scenarios yet. Unless this log says otherwise, build and upload a new Short of the FAST type (visible damage to Earth within 3 s), by the provisional template.
+(OUTDATED, see the end of this log) Note for the 30.12 run: the first long video is NOT built and Eyal has not approved its scenarios yet. Unless this log says otherwise, build and upload a new Short of the FAST type (visible damage to Earth within 3 s), by the provisional template.
 
 ## First long video "5 Ways Earth Could End" (29.12, live)
 Eyal approved the five scenarios in this order: rogue planet, Sun -> black hole, Moon falls, Earth into the Sun, neutron stars. Script draft (about 1,200 words, about 8-9 min with am_michael 0.92, sources and own estimates listed): https://claude.ai/artifact/NyBeXBb44Xcx1hPLhg8H52 (doc id b1e81fd6-8464-4ae2-b8a1-c081e9664271). WAITING for Eyal's OK on the script; do not record the narration or render before it. All scenes must be rendered again in landscape 1920x1080 with new shots, not cropped Shorts.
 Eyal, 29.12 (live): "I trust you to build the best". Decision by Claude: narrated (am_michael 0.92), script as drafted, new landscape renderer; upload when it is good, not necessarily 30.12.
+
+## Long video 1: long/five_ways/five_ways_earth_could_end.mp4 - PENDING UPLOAD on Wednesday 30.12, PRIVATE, INSTEAD of a Short (this overrides every earlier note about 30.12)
+9:00, 1920x1080, 24 fps, 97.4 MB, narrated (am_michael), original score, live counters. Title, description with chapters, tags: long/five_ways/UPLOAD.md. After the upload, set the thumbnail long/five_ways/thumbnail.jpg with youtube_update_video_thumbnail (raw.githubusercontent.com URL); if that fails, ask Eyal to set it in Studio. Do not build a Short for 30.12; build the next FAST-type Short for 31.12 (mark it PENDING UPLOAD for 31.12).
+Unless Eyal writes here or in the chat that he wants changes first. Claude cannot listen to audio: levels were measured, but Eyal should listen to the voice before publishing.
+Measure after 7 days: CTR (target 4%), average percentage viewed (target 40%), watch hours, subscribers.
+Build: scenes.c + shots.h (3D landscape renderer, about 60 shots), narrate.py, score.py, overlay.py, timeline.py, render.py (about 90 min on 2 cores, resumable), assemble.py (about 15 min). Reuse for the next long videos.

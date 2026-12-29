@@ -15,7 +15,7 @@ Style: Sub,Inter Medium,36,&H00D8D8D8,&H00FFFFFF,&H28000000,&H00000000,0,0,0,0,1
 Style: Num,Inter ExtraBold,150,&H007AD2FF,&H00FFFFFF,&H60000000,&H00000000,0,0,0,0,100,100,0,0,1,3,0,4,120,60,0,1
 Style: Ch,Inter ExtraBold,92,&H00FFFFFF,&H00FFFFFF,&H60000000,&H00000000,0,0,0,0,100,100,0,0,1,3,0,4,250,60,0,1
 Style: Ttl,Inter Black,120,&H00FFFFFF,&H00FFFFFF,&H60000000,&H00000000,0,0,0,0,100,100,0,0,1,3,0,5,60,60,0,1
-Style: Note,Inter Medium,24,&H70FFFFFF,&H00FFFFFF,&H90000000,&H00000000,0,0,0,0,100,100,0,0,1,1.5,0,3,60,50,40,1
+Style: Note,Inter Medium,24,&H50FFFFFF,&H00FFFFFF,&H40000000,&H00000000,0,0,0,0,100,100,0,0,1,1.5,0,3,60,50,40,1
 [Events]
 Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
 '''
@@ -47,7 +47,7 @@ def au(t): u=min(1,max(0,(t-at('r9'))/S['r9'][1])); d=365*u**1.6; return d,1+4.2
 live(at('r9')+.2,en('r9')-.2,lambda t:f'DAY {int(au(t)[0])}   SUNLIGHT {max(1,round(100/au(t)[1]**2))}%','after the flyby (our estimate)')
 fact(ln('rogue',7,5.6),6.5,'3.5 EARTH MASSES','needed to keep an ocean liquid without a sun')
 # 2
-fact(ln('hole',1,4.6),4.4,'700,000 KM TO 3 KM','the radius of the Sun, after the collapse')
+fact(ln('hole',1,4.6),4.4,'700,000 KM TO 3 KM',"the Sun's radius, before and after")
 fact(ln('hole',2,4.0),5.5,'SAME MASS, SAME PULL','Earth stays on its orbit')
 live(at('h4')+.2,at('h5')+1.0,lambda t:(lambda q:f'{int(q//60)}:{int(q%60):02d}')(500*max(0,min(1,(t-at('h4')-.2)/(at('h5')+.8-at('h4')-.2)))),'the last sunlight is on its way')
 def tc(d):
@@ -58,7 +58,7 @@ def tc(d):
 live(at('h8')+.3,en('h8')-.3,lambda t:(lambda d:f'DAY {int(d)}   {tc(d):.0f}°C'.replace('-','−'))(365*(min(1,(t-at('h8'))/(S['h8'][1]-2.5)))**2.6),'average surface temperature (curve between sourced points)')
 fact(ln('hole',7,1.8),3.4,'~1,000 YEARS','for the deepest ocean to freeze')
 # 3
-def md(t): u=min(1,max(0,(t-at('m2'))/(ln('moon',6,3.6)-at('m2')))); return 384400*(18000/384400)**u
+def md(t): a,h,b=at('m2'),ln('moon',2,1.3),ln('moon',6,3.6); return 384400*.5**max(0,(t-a)/(h-a)) if t<h else 192200*(18000/192200)**min(1,(t-h)/(b-h))
 live(at('m2')+.2,ln('moon',6,5.2),lambda t:f'{int(round(md(t)/100)*100):,} KM','distance to the Moon')
 fact(ln('moon',6,6.0),7.5,'ROCHE LIMIT','where Earth\'s gravity pulls the Moon apart')
 fact(ln('moon',10,10.0),7.4,'12 KM VS 3,500 KM','the asteroid that ended the dinosaurs, and the Moon')

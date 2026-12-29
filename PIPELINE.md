@@ -11,6 +11,9 @@
 
 - `generator/rogue.c`, `rogue_audio.py`, `make_rogue_short.sh` - rogue planet flyby (short19): Earth stretch, tidal floods on the coasts, glowing crack network, ice spreading from the poles, receding Sun; reusable for any close-pass or freeze story. About 4 min on 2 cores. Audio uses one fixed gain + limiter instead of loudnorm, because dynamic loudnorm made the quiet opening louder than the climax.
 
+# Long videos (since 2026-12-29)
+- `long/five_ways/`: script.txt -> narrate.py -> timeline.py (shots cut on narration lines) -> render.py (scenes.c + shots.h) -> score.py -> overlay.py -> assemble.py. New video = new script, shots.h, CUES in timeline.py, overlays and score cues. Preview any shot with `./scenes <shot> <seconds> <f0> <f1>`.
+
 # Old rain format (retired, kept for reference)
 
 # ew Rain & Sleep — production pipeline
