@@ -498,3 +498,7 @@ Eyal, 29.12 (live): "I trust you to build the best". Decision by Claude: narrate
 Unless Eyal writes here or in the chat that he wants changes first. Claude cannot listen to audio: levels were measured, but Eyal should listen to the voice before publishing.
 Measure after 7 days: CTR (target 4%), average percentage viewed (target 40%), watch hours, subscribers.
 Build: scenes.c + shots.h (3D landscape renderer, about 60 shots), narrate.py, score.py, overlay.py, timeline.py, render.py (about 90 min on 2 cores, resumable), assemble.py (about 15 min). Reuse for the next long videos.
+
+### Long video 1 is PUBLIC: id gpQAiGxX71k, uploaded and published by Eyal on 29.12 (link sent live). Never upload it again.
+Tags added by Claude through Windsor. Measure on 5.1.2027 (7 days): CTR, average percentage viewed, watch hours, subscribers; early look in the Friday review of 1.1. The retention curve decides whether the black hole chapter (2:05-3:43) is too slow.
+Related video: Eyal links it from short18 and short19 in Studio. From now on, remind him to pick this video as "related video" for each new Short.
