@@ -491,3 +491,4 @@ Note for the 30.12 run (overrides the older 29.12 note): the first long video is
 
 ## First long video "5 Ways Earth Could End" (29.12, live)
 Eyal approved the five scenarios in this order: rogue planet, Sun -> black hole, Moon falls, Earth into the Sun, neutron stars. Script draft (about 1,200 words, about 8-9 min with am_michael 0.92, sources and own estimates listed): https://claude.ai/artifact/NyBeXBb44Xcx1hPLhg8H52 (doc id b1e81fd6-8464-4ae2-b8a1-c081e9664271). WAITING for Eyal's OK on the script; do not record the narration or render before it. All scenes must be rendered again in landscape 1920x1080 with new shots, not cropped Shorts.
+Eyal, 29.12 (live): "I trust you to build the best". Decision by Claude: narrated (am_michael 0.92), script as drafted, new landscape renderer; upload when it is good, not necessarily 30.12.
