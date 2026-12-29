@@ -504,3 +504,38 @@ Tags added by Claude through Windsor. Measure on 5.1.2027 (7 days): CTR, average
 Related video: Eyal links it from short18 and short19 in Studio. From now on, remind him to pick this video as "related video" for each new Short.
 Eyal, 29.12 (live): linked the long video from 2 Shorts; advised to link short10 and short11 too.
 Topic proposed to Eyal for the 30.12 Short (short20): "What If Mars Hit Earth?" FAST type: contact by about second 2, then one continuous shot of the shock wave, molten surface, debris ring. Provisional template (code, text only, Earth large, live counter, dark ending). Consider the 3D renderer in long/five_ways/scenes.c (W/H can be set to 1080x1920). Verify all facts first (Mars mass and size, impact speed at least the escape speed, Theia and the origin of the Moon). Waiting for his yes or another topic; if he does not answer, use this one.
+
+## short20_mars_impact.mp4 - PENDING UPLOAD on Wednesday 30.12, private (built live on 29.12, approved topic; overrides the note that the 30.12 run builds a new Short)
+30.0 s, one shot, all in code, text only, no cold open needed (impact at 1.7 s), FAST type, question hook, dark ending. About -14 LUFS. Built on the 3D renderer: generator/mars.h + long/five_ways/scenes.c, mars_audio.py, make_mars_short.py <work dir with textures, see render notes> <out> (about 14 min).
+Experiment: first FAST Short (time to damage 1.7 s) against short18 (~11 s) and short19 (~13 s).
+After uploading it, the 30.12 run builds the next FAST Short for 31.12 on the same renderer.
+Our own estimates (say so if asked): impact speed at least 9.5 km/s = 34,200 km/h (mutual escape speed of Earth + Mars from the fact sheets); energy 2.6e31 J against about 5e23 J for a 12 km asteroid at 20 km/s, so about 55 million times; the wave takes about an hour to reach the far side. Debris follows computed ballistic paths.
+Title: What If Mars Hit Earth? 🔴🌍 #space #science #whatif
+Tags: what if, mars hits earth, mars, planet collision, theia, giant impact, moon formation, space simulation, astronomy, science explained
+Pinned comment: A crash like this may be why we have a Moon. 🌕 Which planet should hit Earth next: 🪐 Saturn or 🔵 Neptune?
+Description:
+What if Mars hit Earth?
+
+• Mars is about half as wide as Earth and has about a tenth of its mass.
+• Gravity alone would pull it in at more than 34,000 km per hour (our estimate).
+• The blast would carry tens of millions of times the energy of the asteroid that ended the dinosaurs (our estimate).
+• The oceans would turn to vapor, and the surface would become a magma ocean hundreds of kilometers deep.
+• For a while the sky would be vaporized rock, at roughly 2,000 K (about 1,700°C).
+• This may have happened before: about 4.5 billion years ago, a Mars-sized body called Theia probably hit the young Earth, and the debris became the Moon.
+• One NASA-backed simulation suggests the Moon could have formed within hours. Other models say months or years.
+
+This is a thought experiment, not a prediction. Animation is not to scale. The timing of the shock wave is our own estimate.
+
+Sources:
+https://nssdc.gsfc.nasa.gov/planetary/factsheet/marsfact.html
+https://nssdc.gsfc.nasa.gov/planetary/factsheet/earthfact.html
+https://www.nasa.gov/centers-and-facilities/ames/collision-may-have-formed-the-moon-in-mere-hours-simulations-reveal/
+https://news.uchicago.edu/explainer/formation-earth-and-moon-explained
+https://arxiv.org/abs/1012.5323
+
+Earth maps: NASA. Mars is our own drawing, not a real map.
+Original animation and sound design, made from scratch for this channel.
+
+Which planet should hit Earth next?
+
+#space #science #whatif #mars #earth #moon #astronomy #shorts

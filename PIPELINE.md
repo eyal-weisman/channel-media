@@ -14,6 +14,8 @@
 # Long videos (since 2026-12-29)
 - `long/five_ways/`: script.txt -> narrate.py -> timeline.py (shots cut on narration lines) -> render.py (scenes.c + shots.h) -> score.py -> overlay.py -> assemble.py. New video = new script, shots.h, CUES in timeline.py, overlays and score cues. Preview any shot with `./scenes <shot> <seconds> <f0> <f1>`.
 
+- **Shorts on the same renderer (best look so far, short20):** `generator/mars.h` + `make_mars_short.py` compile scenes.c with W=1080, H=1920, 30 fps and a custom shot. Copy mars.h for new Shorts. Textures in the work dir: earth_day.rgb 4096x2048, earth_night.rgb 2048x1024, earth_clouds.g 4096x2048, earth_spec.g 2048x1024, moon.rgb 4096x2048, moon_bump.g 2048x1024 (ffmpeg rawvideo from scenes/space/).
+
 # Old rain format (retired, kept for reference)
 
 # ew Rain & Sleep — production pipeline

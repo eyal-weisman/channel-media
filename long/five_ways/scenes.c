@@ -1,11 +1,17 @@
 // Landscape 3D renderer for the long video "5 Ways Earth Could End" (1920x1080, raw RGB24 to stdout).
 // Usage: scenes <shot> <seconds> [first_frame end_frame] [step]. Textures (made by render.py) are read from the cwd.
 // Units: Earth radius = 1, Earth at the origin, y up. Every frame depends only on the shot and its local time s.
+#ifndef W
 #define W 1920
 #define H 1080
+#endif
 #include "../../generator/space.h"
 #undef FPS
+#ifdef FPS_
+#define FPS FPS_
+#else
 #define FPS 24
+#endif
 typedef struct { float x, y, z; } V;
 static inline V v3(float x, float y, float z) { V a = {x, y, z}; return a; }
 static inline V add3(V a, V b) { return v3(a.x + b.x, a.y + b.y, a.z + b.z); }
@@ -134,7 +140,10 @@ static void nstars(void) { float t = nT + 11.5f, q = nT, u = clampf(t / 11.5f, 0
       for (int s = 0; s < S && o[3] > .02f; s++) { float z = zm - (s + jt) * ds, r = sqrtf(d2 + z * z), n0 = fbmo(dx * 2.3f + 3, dy * 2.3f + 1, z * 2.3f + t * .03f, 3, .55f), re = r / (.78f + .50f * n0); if (re > 1) continue; float n = fbmo(dx * 5.5f + n0 * 2 + 7, dy * 5.5f + n0 * 1.4f, z * 5.5f - t * .05f, 5, .62f), fil = powf(sstep(.40f, .74f, n), 1.6f), sh = expf(-powf((re - .84f) / .13f, 2)), den = sstep(1, .93f, re) * (sh * 1.5f + .30f) * (.03f + 2.4f * fil), hot = clampf(1.10f - re * .85f - cage * .38f + 1.5f * (n - .52f), 0, 1), c0 = 1.30f, cg = .10f + .78f * hot, cb = .02f + .85f * hot * hot * hot; if (hot > .72f) c0 = 1.30f - (hot - .72f) * 1.5f; float a = 1 - expf(-den * ds * 5.5f), e = (.10f + 1.0f * hot * hot + .22f * hot) * (1.35f - .35f * cage) * a * o[3]; o[0] += c0 * e; o[1] += cg * e; o[2] += cb * e; o[3] *= 1 - a; } }
     #pragma omp parallel for
     for (int y = 0; y < H; y++) for (int x = 0; x < W; x++) { float o[4]; cs(x + .5f, y + .5f, o); float dx = x + .5f - px, dy = y + .5f - py, d = sqrtf(dx * dx + dy * dy), g = .75f * expf(-d / (50 * nS + cr * .16f)) * (1.2f - .6f * cage) + .035f * expf(-d / (cr * .9f + 60)); for (int c = 0; c < 3; c++) img[y][x][c] = img[y][x][c] * (.25f + .75f * o[3]) + o[c] + g * pc[c]; } } }
-#include "shots.h"
+#ifndef SHOTS
+#define SHOTS "shots.h"
+#endif
+#include SHOTS
 static void frame(void) {
   float shx = shake * sinf(T * 47) * pix, shy = shake * cosf(T * 39) * pix; F = nrm(add3(F, add3(mul(R_, shx), mul(U_, shy)))); R_ = nrm(sub3(R_, mul(F, dot(R_, F)))); U_ = cross(R_, F);
   V sd = {0}; float sa = 0; if (sOn) { V d = sub3(sP, ro); float L = len(d); sd = mul(d, 1 / L); sa = asinf(clampf(sR / L, 0, .9999f)); }
@@ -173,6 +182,9 @@ static void frame(void) {
   if (impN > 0) for (int i = 0; i < (int)impN; i++) { float *j = jr[i], per = 7 + 5 * j[0], ph = fmodf(impT + j[1] * per, per), z = j[2] * 2 - 1, cyc = floorf((impT + j[1] * per) / per); z = fmodf(z + 1 + cyc * .377f, 2) - 1; float a = (j[3] + cyc * .618f) * 2 * PI, rr = sqrtf(1 - z * z), X, Y, k; V n = v3(cosf(a) * rr, z, sinf(a) * rr); if (dot(n, nrm(sub3(ro, n))) < .05f) { if (ph > .6f || hidden(mul(n, 1.05f))) continue; } float big = powf(j[4], 5);
     if (ph < .7f) { V dv = nrm(add3(n, mul(cross(rN, n), 1.6f))); float h = (.7f - ph) * .8f; for (int q = 0; q < 30; q++) { V p = add3(mul(n, 1), mul(dv, h + q * .006f)); if (hidden(p) || !proj(p, &X, &Y, &k)) continue; float b = (.45f + 1.2f * big) * (1 - q / 30.f); splat(X, Y, fmaxf(.8f, k * (.0022f + .006f * big)), b * 1.3f, b * .75f, b * .35f); } }
     else if (!hidden(mul(n, 1.004f)) && proj(mul(n, 1.004f), &X, &Y, &k)) { float s = ph - .7f, b = 2.2f * expf(-s * 2.5f) + .5f * expf(-s * .45f), sz = k * (.0028f + .012f * big) * (1 + .7f * fminf(s, 1.5f)), g = expf(-s * 3); splat(X, Y, clampf(sz, .8f, 16), b * 1.3f, b * (.34f + .6f * g), b * (.05f + .5f * g)); splat(X, Y, clampf(sz * 3.2f, 1, 46), b * .16f, b * .05f, b * .008f); } }
+#ifdef EXTRA
+  extra();
+#endif
 }
 int main(int argc, char **argv) {
   if (argc < 3) { fprintf(stderr, "usage: scenes shot seconds [f0 f1 step]\n"); return 1; }
@@ -186,7 +198,7 @@ int main(int argc, char **argv) {
       for (int x = 0; x < W / 4; x++) for (int c = 0; c < 3; c++) { float a = 0; for (int i = -rd; i < H / 4; i++) { if (i + rd < H / 4) a += bt[i + rd][x][c]; if (i - rd - 1 >= 0) a -= bt[i - rd - 1][x][c]; if (i >= 0) bl[i][x][c] = a / (2 * rd + 1); } } }
     float fd = 1; if (fadeIn > 0) fd *= sstep(0, fadeIn, s); if (fadeOut > 0) fd *= sstep(D, D - fadeOut, s);
     #pragma omp parallel for
-    for (int y = 0; y < H; y++) for (int x = 0; x < W; x++) { float fx = clampf(x / 4.f - .375f, 0, W / 4 - 1.01f), fy = clampf(y / 4.f - .375f, 0, H / 4 - 1.01f); int x0 = fx, y0 = fy; float ax = fx - x0, ay = fy - y0, vx = (x - W * .5f) / 1350.f, vy = (y - H * .5f) / 860.f, vig = (1 - .3f * (vx * vx + vy * vy)) * exposure, gn = ((hsh(x * 3u + y * 7919u + f * 104729u) & 255) / 255.f - .5f) * .012f;
+    for (int y = 0; y < H; y++) for (int x = 0; x < W; x++) { float fx = clampf(x / 4.f - .375f, 0, W / 4 - 1.01f), fy = clampf(y / 4.f - .375f, 0, H / 4 - 1.01f); int x0 = fx, y0 = fy; float ax = fx - x0, ay = fy - y0, vx = (x - W * .5f) / (W > H ? 1350.f : 760.f), vy = (y - H * .5f) / (W > H ? 860.f : 1250.f), vig = (1 - .3f * (vx * vx + vy * vy)) * exposure, gn = ((hsh(x * 3u + y * 7919u + f * 104729u) & 255) / 255.f - .5f) * .012f;
       for (int c = 0; c < 3; c++) { float b = (bl[y0][x0][c] * (1 - ax) + bl[y0][x0 + 1][c] * ax) * (1 - ay) + (bl[y0 + 1][x0][c] * (1 - ax) + bl[y0 + 1][x0 + 1][c] * ax) * ay, v = (img[y][x][c] + b * 1.1f) * vig; v = powf(clampf(1 - expf(-v * 1.2f), 0, 1), 1 / 2.2f) * fd + gn; out[y][x][c] = clampf(v * 255 + .5f, 0, 255); } }
     fwrite(out, 1, sizeof out, stdout); }
   return 0; }
