@@ -539,3 +539,4 @@ Original animation and sound design, made from scratch for this channel.
 Which planet should hit Earth next?
 
 #space #science #whatif #mars #earth #moon #astronomy #shorts
+Eyal, 29.12 (live): the sound of short20 (noise, rumble, crackle) is ANNOYING; he wants something galactic. Two original music versions made with generator/space_music.py (a = floating, b = rhythmic). The file in shorts/ still has the OLD sound until he picks one: put the chosen version in shorts/short20_mars_impact.mp4 before the 30.12 upload. If he has not chosen by then, use version a. STANDING for future Shorts: music from space_music.py plus a soft deep hit, no noise layers.
