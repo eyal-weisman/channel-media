@@ -440,7 +440,7 @@ Which disaster should we simulate next?
 
 #space #science #whatif #neutronstar #kilonova #earth #astronomy #shorts
 
-## short19_rogue_planet.mp4 - PENDING UPLOAD on Tuesday 29.12, private (built by the 28.12 run; Eyal has not seen it yet)
+## short19_rogue_planet.mp4 - UPLOADED 29.12 ~10:06 Israel (live chat), id -oO-zXiqtL4, private - Eyal marks AI use and publishes (claim hook, no cold open, slow type)
 33.0 s, one shot, all in code (rogue.c + rogue_audio.py, make_rogue_short.sh, about 15 min), no narration, no cold open (as Eyal asked for short18), claim hook, dark ending. Earth stays large the whole time; damage in visible steps: giant approaches -> Moon pulled away -> Earth stretched, floods -> crust cracks and glows -> slung away, Sun shrinks to a star, ice spreads.
 Experiment: claim hook after short18's question hook; otherwise the short10/short11 formula (code, text only).
 Our own estimates (say so if asked): Jupiter-mass rogue at 25 km/s, closest 150,000 km. Tidal pull vs the Moon's = 25,800 x (384,400/150,000)^3 = about 430,000. Fluid Roche limit of Earth for a Jupiter-mass body about 110,000 km, so Earth is not torn apart. Speed kick of order 30 km/s (hyperbolic flyby) added to 29.8 km/s can pass the 42.1 km/s escape speed at 1 AU (sqrt(2) x 29.78), depending on direction. Exit speed ~50 km/s -> past Jupiter's orbit (5.2 AU) in about 190 days; counter uses r = 1 + 4.2*(day/192)^0.85 AU, sunlight = 1/r^2.
@@ -485,3 +485,6 @@ All in code (no AI clips), one continuous shot, text only, NO narration, Earth l
 Current experiment: time until the first visible damage to Earth, within 3 s vs 10 s or more; 3 Shorts each, 72 h. short18 (~11 s) and short19 (~13 s) are both the SLOW type; the next new Shorts should be the fast type.
 Eyal, 28.12 (live, later the same day): short18 at 574 views (up from 407).
 Eyal, 28.12 (live, later the same day): short18 at 1.2K views, "stayed to watch" 54.9% (up from 51.5% at ~407 views), 10 likes, 3 new subscribers. Retention rose while the audience grew. Still below short10 (60.8%) and short11 (64.2%).
+
+Eyal, 29.12 (live): daily run moved from 10:37 to 10:00 Israel (the upload quota resets at 10:00). The 10:37 run of 29.12 is replaced by this chat: short19 is uploaded.
+Note for the 30.12 run (overrides the older 29.12 note): the first long video is NOT built and Eyal has not approved its scenarios yet. Unless this log says otherwise, build and upload a new Short of the FAST type (visible damage to Earth within 3 s), by the provisional template.
