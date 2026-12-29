@@ -16,6 +16,8 @@
 
 - **Shorts on the same renderer (best look so far, short20):** `generator/mars.h` + `make_mars_short.py` compile scenes.c with W=1080, H=1920, 30 fps and a custom shot. Copy mars.h for new Shorts. Textures in the work dir: earth_day.rgb 4096x2048, earth_night.rgb 2048x1024, earth_clouds.g 4096x2048, earth_spec.g 2048x1024, moon.rgb 4096x2048, moon_bump.g 2048x1024 (ffmpeg rawvideo from scenes/space/).
 
+- **Standard Short sound (approved 2026-12-29):** `generator/space_music2.py out.wav dread secs impact second_moment` - scary, dramatic, no noise layers. mars_audio.py is retired.
+
 # Old rain format (retired, kept for reference)
 
 # ew Rain & Sleep — production pipeline

@@ -23,11 +23,11 @@ while t<=D+.01:
     t+=1/15
 E.append(f'Dialogue: 0,{f(s0)},{f(D+1)},C,,0,0,384,,{last}') if last else None
 E.append(f'Dialogue: 0,{f(0)},{f(D)},N,,0,0,452,,Thought experiment. Not to scale.')
-open(W+'/mars.ass','w').write(H+'\n'.join(E)+'\n'); run(f'python3 {G}/mars_audio.py {W}/mars.wav {D}')
+open(W+'/mars.ass','w').write(H+'\n'.join(E)+'\n'); run(f'python3 {G}/space_music2.py {W}/mars.wav dread {D} {TC} 19')
 L=[]
 for k in range(0,D*30,60):
     p=f'{W}/mars_{k}.mp4'; L.append(p)
     if not os.path.exists(p): run(f'cd {W} && ./mars x {D} {k} {k+60} | ffmpeg -loglevel error -y -f rawvideo -pix_fmt rgb24 -s 1080x1920 -r 30 -i - -c:v libx264 -preset ultrafast -crf 10 -pix_fmt yuv420p t.mp4 && mv t.mp4 {p}')
 open(W+'/ml.txt','w').write(''.join(f"file '{p}'\n" for p in L))
 li=float([l for l in subprocess.run(f'ffmpeg -i {W}/mars.wav -af ebur128 -f null -',shell=True,capture_output=True,text=True).stderr.splitlines() if l.strip().startswith('I:')][-1].split()[1])
-run(f'ffmpeg -loglevel error -y -f concat -safe 0 -i {W}/ml.txt -i {W}/mars.wav -vf ass={W}/mars.ass -af "volume={-13.8-li}dB,aresample=176400,alimiter=limit=0.56:level=false" -ar 44100 -c:v libx264 -preset medium -crf 18 -maxrate 22M -bufsize 40M -pix_fmt yuv420p -g 60 -c:a aac -b:a 160k -shortest -movflags +faststart {OUT}'); print(os.path.getsize(OUT)/1e6,'MB')
+run(f'ffmpeg -loglevel error -y -f concat -safe 0 -i {W}/ml.txt -i {W}/mars.wav -vf ass={W}/mars.ass -af "volume={-13.8-li}dB,aresample=176400,alimiter=limit=0.70:level=false" -ar 44100 -c:v libx264 -preset medium -crf 18 -maxrate 22M -bufsize 40M -pix_fmt yuv420p -g 60 -c:a aac -b:a 160k -shortest -movflags +faststart {OUT}'); print(os.path.getsize(OUT)/1e6,'MB')
