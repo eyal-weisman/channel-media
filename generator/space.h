@@ -4,8 +4,10 @@
 #include <math.h>
 #include <stdint.h>
 #include <string.h>
+#ifndef W
 #define W 1080
 #define H 1920
+#endif
 #ifndef SECS
 #define SECS 36
 #endif

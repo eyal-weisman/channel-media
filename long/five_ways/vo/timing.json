@@ -1,0 +1,356 @@
+[
+{
+"sec": "intro",
+"i": 0,
+"dur": 2.84,
+"text": "This is Earth, in the last seconds of its life."
+},
+{
+"sec": "intro",
+"i": 1,
+"dur": 12.96,
+"text": "And this is only one way it could happen. We simulated five disasters, with real physics behind each one. In the first, the planet survives. In the last, there is nothing left to save."
+},
+{
+"sec": "rogue",
+"i": 0,
+"dur": 12.6,
+"text": "Not every planet has a sun. Some drift alone between the stars, in permanent night. One NASA estimate says our galaxy holds twenty times more of these rogue planets than stars."
+},
+{
+"sec": "rogue",
+"i": 1,
+"dur": 1.82,
+"text": "So let's send one past Earth."
+},
+{
+"sec": "rogue",
+"i": 2,
+"dur": 13.35,
+"text": "It is as massive as Jupiter. That is three hundred and eighteen Earths. And it never touches us. It passes a hundred and fifty thousand kilometers away, less than half the distance to the Moon."
+},
+{
+"sec": "rogue",
+"i": 3,
+"dur": 5.85,
+"text": "The Moon is the first thing we lose. The giant pulls harder than we do, and drags it away."
+},
+{
+"sec": "rogue",
+"i": 4,
+"dur": 15.03,
+"text": "Then it pulls on us. By our own calculation, its tides are about four hundred thousand times stronger than the Moon's. The sea runs over the coasts. The ground is stretched as well, until the crust begins to crack."
+},
+{
+"sec": "rogue",
+"i": 5,
+"dur": 15.06,
+"text": "But the worst part is quieter than that. Earth circles the Sun at about thirty kilometers per second. At forty-two, the Sun can no longer hold it. A pass this close, from the right direction, can push us over that limit."
+},
+{
+"sec": "rogue",
+"i": 6,
+"dur": 8.67,
+"text": "In less than a year, we are farther out than Jupiter. Sunlight falls below four percent. The oceans freeze, from the top down."
+},
+{
+"sec": "rogue",
+"i": 7,
+"dur": 14.19,
+"text": "Could the water deep below stay liquid, warmed only by the planet itself? In twenty eleven, two scientists worked it out. It can, if the planet is about three and a half times as massive as Earth."
+},
+{
+"sec": "rogue",
+"i": 8,
+"dur": 1.37,
+"text": "Ours is too small."
+},
+{
+"sec": "rogue",
+"i": 9,
+"dur": 4.18,
+"text": "Earth is still in one piece. But now it is a rogue planet, too."
+},
+{
+"sec": "hole",
+"i": 0,
+"dur": 3.77,
+"text": "This time, nothing comes near us. We only change the Sun."
+},
+{
+"sec": "hole",
+"i": 1,
+"dur": 8.77,
+"text": "Take all of its mass, and crush it into a black hole. A star seven hundred thousand kilometers in radius shrinks to about three."
+},
+{
+"sec": "hole",
+"i": 2,
+"dur": 10.19,
+"text": "You might expect Earth to be sucked in. It isn't. The mass is the same, so the pull is the same. Earth stays on its orbit, as if nothing had happened."
+},
+{
+"sec": "hole",
+"i": 3,
+"dur": 6.34,
+"text": "And for eight minutes and twenty seconds, nobody knows. The last sunlight is still on its way."
+},
+{
+"sec": "hole",
+"i": 4,
+"dur": 4.7,
+"text": "Then it ends. The whole day side goes dark, faster than you can blink."
+},
+{
+"sec": "hole",
+"i": 5,
+"dur": 15.55,
+"text": "If there is a full Moon, it shines for about two and a half seconds more, and goes out. Jupiter, on the far side of the sky, can keep glowing for more than an hour. It is still reflecting light from a star that no longer exists."
+},
+{
+"sec": "hole",
+"i": 6,
+"dur": 14.74,
+"text": "Now the cold begins. Within about a week, the surface is below the freezing point of seawater, and ice begins to close over the oceans. After a year, it is around minus seventy-three degrees Celsius."
+},
+{
+"sec": "hole",
+"i": 7,
+"dur": 5.57,
+"text": "The deepest water holds out the longest. It takes about a thousand years to freeze."
+},
+{
+"sec": "hole",
+"i": 8,
+"dur": 8.46,
+"text": "A small number of people might survive for a long time, in shelters kilometers underground, living on the heat of the planet."
+},
+{
+"sec": "hole",
+"i": 9,
+"dur": 6.59,
+"text": "Above them, Earth goes on circling a hole six kilometers wide. Every year, exactly on time."
+},
+{
+"sec": "moon",
+"i": 0,
+"dur": 5.15,
+"text": "The first two disasters came from far away. This one is already in the sky."
+},
+{
+"sec": "moon",
+"i": 1,
+"dur": 3.41,
+"text": "Imagine the Moon losing speed, and spiraling in."
+},
+{
+"sec": "moon",
+"i": 2,
+"dur": 8.24,
+"text": "At half its distance, its tides are eight times stronger. Coastal cities flood, twice a day, a little higher each time."
+},
+{
+"sec": "moon",
+"i": 3,
+"dur": 11.66,
+"text": "The Moon does not only lift the water. It lifts rock. As it comes closer, the ground is squeezed and released, again and again. Faults slip. Mountainsides come down."
+},
+{
+"sec": "moon",
+"i": 4,
+"dur": 3.88,
+"text": "And it keeps growing, until it is the largest thing in the sky."
+},
+{
+"sec": "moon",
+"i": 5,
+"dur": 1.74,
+"text": "But the Moon never lands."
+},
+{
+"sec": "moon",
+"i": 6,
+"dur": 15.65,
+"text": "About eighteen thousand kilometers from the center of the Earth, it reaches a line called the Roche limit. Here, our gravity pulls on the near side of the Moon so much harder than on the far side that the Moon can no longer hold itself together."
+},
+{
+"sec": "moon",
+"i": 7,
+"dur": 1.88,
+"text": "It cracks. Then it comes apart."
+},
+{
+"sec": "moon",
+"i": 8,
+"dur": 9.18,
+"text": "The pieces spread into a ring around the planet, like Saturn's. For a moment, it may be the most beautiful sky anyone has ever seen."
+},
+{
+"sec": "moon",
+"i": 9,
+"dur": 1.76,
+"text": "Then the ring starts to fall."
+},
+{
+"sec": "moon",
+"i": 10,
+"dur": 18.33,
+"text": "The small pieces come first. Most of them burn before they reach the ground, but there are so many that the air itself heats up. The big ones come last. The asteroid that ended the dinosaurs was about twelve kilometers wide. The Moon is about three and a half thousand."
+},
+{
+"sec": "moon",
+"i": 11,
+"dur": 3.4,
+"text": "The planet is still here. Nothing on its surface is."
+},
+{
+"sec": "sun",
+"i": 0,
+"dur": 12.42,
+"text": "Earth is falling right now. It has been falling toward the Sun for four and a half billion years. It keeps missing, because it also moves sideways, at thirty kilometers per second."
+},
+{
+"sec": "sun",
+"i": 1,
+"dur": 1.09,
+"text": "Take that away."
+},
+{
+"sec": "sun",
+"i": 2,
+"dur": 7.74,
+"text": "The fall begins so gently that you would not feel it. For weeks, the Sun only looks a little larger every morning."
+},
+{
+"sec": "sun",
+"i": 3,
+"dur": 5.53,
+"text": "After about a month, the average temperature on Earth is around fifty degrees Celsius."
+},
+{
+"sec": "sun",
+"i": 4,
+"dur": 7.22,
+"text": "Day forty-one. We cross the orbit of Venus. The sunlight is almost twice as strong as it used to be."
+},
+{
+"sec": "sun",
+"i": 5,
+"dur": 6.82,
+"text": "By day fifty, the average is around a hundred and twenty-five degrees. The seas begin to boil."
+},
+{
+"sec": "sun",
+"i": 6,
+"dur": 4.55,
+"text": "Day fifty-seven. The orbit of Mercury. And we are still speeding up."
+},
+{
+"sec": "sun",
+"i": 7,
+"dur": 13.72,
+"text": "There is a strange detail here. The oceans never boil dry. There is simply not enough time. By our calculation, all the heat Earth soaks up on the way is less than one percent of what that would take."
+},
+{
+"sec": "sun",
+"i": 8,
+"dur": 5.09,
+"text": "In the last twelve hours, the rock on the side facing the Sun begins to melt."
+},
+{
+"sec": "sun",
+"i": 9,
+"dur": 5.35,
+"text": "Day sixty-five. Earth goes in at about six hundred kilometers per second."
+},
+{
+"sec": "sun",
+"i": 10,
+"dur": 6.79,
+"text": "And the Sun hardly notices. It is three hundred and thirty-three thousand times more massive than we are."
+},
+{
+"sec": "sun",
+"i": 11,
+"dur": 6.63,
+"text": "Everything that ever happened on this planet ends as one small flash, on a star that keeps on shining."
+},
+{
+"sec": "nstar",
+"i": 0,
+"dur": 6.02,
+"text": "In every story so far, the planet itself lasted almost to the end. Not this time."
+},
+{
+"sec": "nstar",
+"i": 1,
+"dur": 13.22,
+"text": "A neutron star is what remains when a giant star dies. More mass than the Sun, packed into a ball about as wide as a city. One sugar cube of it weighs about a billion tons."
+},
+{
+"sec": "nstar",
+"i": 2,
+"dur": 2.07,
+"text": "Now put two of them where the Sun is."
+},
+{
+"sec": "nstar",
+"i": 3,
+"dur": 18.49,
+"text": "A hundred seconds before the end, they are four hundred kilometers apart, and they circle each other twelve times every second. Each turn costs them energy, so they move closer, and faster. In the final moment, they make hundreds of turns a second. Space itself trembles."
+},
+{
+"sec": "nstar",
+"i": 4,
+"dur": 1.11,
+"text": "Then they touch."
+},
+{
+"sec": "nstar",
+"i": 5,
+"dur": 9.27,
+"text": "The light needs eight minutes to reach us. It is more than a hundred million times brighter than the Sun. The oceans boil. The ground melts."
+},
+{
+"sec": "nstar",
+"i": 6,
+"dur": 1.54,
+"text": "And that is only the light."
+},
+{
+"sec": "nstar",
+"i": 7,
+"dur": 15.48,
+"text": "Behind it comes the debris, at about sixty thousand kilometers per second. By our calculation, it arrives around thirty-three minutes later. It carries about a hundred times the energy needed to tear a planet apart."
+},
+{
+"sec": "nstar",
+"i": 8,
+"dur": 13.54,
+"text": "We know these collisions are real. In twenty seventeen, we detected one, a hundred and thirty million light-years away. By one estimate, it made about ten Earths' worth of gold and platinum."
+},
+{
+"sec": "nstar",
+"i": 9,
+"dur": 5.76,
+"text": "Some of the gold on this planet was probably made the same way, long before there was an Earth."
+},
+{
+"sec": "nstar",
+"i": 10,
+"dur": 1.37,
+"text": "And now it goes back."
+},
+{
+"sec": "nstar",
+"i": 11,
+"dur": 2.58,
+"text": "First comes the light. Then the blast."
+},
+{
+"sec": "nstar",
+"i": 12,
+"dur": 1.41,
+"text": "Then there is no Earth."
+}
+]
