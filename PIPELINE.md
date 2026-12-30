@@ -47,3 +47,6 @@ Kokoro-82M (Apache-2.0). Weights: npm `kokoro-q8-shards` (join the 6 parts, sha2
 - Cheap gains everywhere: motion blur (average 4 sub-frames), camera moving in 3D with parallax, foreground debris out of focus, shadows of bodies on each other, a sense of scale.
 
 - `generator/bh.c`, `bh_audio.py`, `bh_lines.py`, `make_bh_short.sh` (needs VOICE=folder with the narration wavs) - black hole with traced light, planet erosion into blocks and a stream, narration with ducking. Best current base for narrated Shorts. Full render about 6 minutes.
+
+- `generator/giant.h` + `make_giant_short.py <work dir> <out>` (short21, Stephenson 2-18 replaces the Sun): background replaced by the star's glowing gas in extra() (rays that miss Earth), the star's edge sweeping across the sky as a cone around the light direction, vapour tail as soft particles, Earth dissolving into the glow at the end. `STEP=6` gives a quick preview (about 4 min); full render about 20-25 min on 2 cores. Reusable for any "inside a star / heat" story.
+- `space_music2.py` now takes a 6th argument: semitone shift (short21 uses -2), so Shorts do not all sound in the same key.

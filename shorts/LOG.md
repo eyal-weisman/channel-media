@@ -546,3 +546,37 @@ Eyal, 30.12 morning (live): sent a 10 s Kling clip (848x480 landscape, burned-in
 
 
 30.12 scheduled run: short20 uploaded through Windsor, id 487NBTnCxEA, private, metadata as above. Next: build short21 (FAST type, for 31.12) on the same renderer and mark it PENDING UPLOAD.
+
+## short21_stephenson.mp4 - PENDING UPLOAD on Thursday 31.12, private (built by the 30.12 scheduled run; the 30.12 quota went to short20)
+32.0 s, 27.5 MB, one shot, all in code, text only, no cold open, FAST type (the star's edge sweeps over the sky from frame 1 and passes Earth at 0.4 s; light turns red and steam visible by about 2 s), CLAIM hook (short20 was a question), dark ending (Earth fades into the glow). Standard scary score (space_music2.py dread, shifted -2 semitones), -13.8 LUFS, peak -2.5 dBFS.
+Build: generator/giant.h + make_giant_short.py <work dir with textures> <out> (about 25 min; STEP=6 preview about 4 min).
+Experiment: second FAST Short (after short20), against short18/short19 (slow).
+Our own estimates (say so if asked): oceans gone in roughly half a day to a day (flux about 440,000 x the solar constant on Earth's cross-section against the energy to boil the oceans); the on-screen timeline is illustrative. Size and brightness are published estimates with large uncertainty (distance disputed; luminosity estimates range from about 90,000 to 440,000 Suns).
+Title: What If Stephenson 2-18 Replaced the Sun? 🔴☀️ #space #science #whatif
+Tags: what if, stephenson 2-18, biggest star, largest star, red supergiant, sun replaced, star size comparison, space simulation, astronomy, science explained
+Pinned comment: Earth wouldn't orbit this star. It would be INSIDE it. 🔴 Which giant star should we try next: Betelgeuse or UY Scuti?
+Description:
+What if Stephenson 2-18 replaced the Sun?
+
+• Stephenson 2-18 is a red supergiant about 19,000 light-years away, one of the largest stars known.
+• By one estimate its radius is about 2,150 times the Sun's. Its true size is uncertain, mainly because its distance is uncertain.
+• At that size, nearly 10 billion Suns would fit inside it, and its surface would lie beyond Saturn's orbit.
+• In the Sun's place, Earth would be deep inside the star.
+• It may shine up to about 440,000 times brighter than the Sun (estimates vary widely).
+• With that much energy, the oceans would boil away and the crust would melt (our estimate).
+• A planet inside a star is slowed by drag from the gas and spirals inward.
+
+This is a thought experiment, not a prediction. Animation is not to scale. The timeline in the video is our own rough illustration.
+
+Sources:
+https://www.sterngucker.de/en/stars/stephenson-2-18
+https://www.wikiwand.com/simple/Stephenson_2-18
+https://news.ucsc.edu/2022/06/planetary-engulfment/
+
+Earth maps: NASA.
+Original animation and sound design, made from scratch for this channel.
+
+Which disaster should we simulate next?
+
+#space #science #whatif #stephenson218 #biggeststar #sun #astronomy #shorts
+Eyal, 30.12 (live): published short20 (487NBTnCxEA) himself; pinned comment sent to him.

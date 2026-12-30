@@ -1,8 +1,8 @@
-"""Three clearly different original space scores: space_music2.py out.wav <organ|beat|alien|dread> [secs=30] [impact=1.7] [ring=19]"""
+"""Three clearly different original space scores: space_music2.py out.wav <organ|beat|alien|dread> [secs=30] [impact=1.7] [ring=19] [semitone shift=0]"""
 import sys,wave,numpy as np
 from scipy.signal import butter,sosfilt,fftconvolve
 out,mode=sys.argv[1:3]; arg=lambda i,d:float(sys.argv[i]) if len(sys.argv)>i else d
-secs,TC,RG=arg(3,30),arg(4,1.7),arg(5,19); sr=44100; n=int(secs*sr); rng=np.random.default_rng(4); dry=np.zeros((n,2)); wet=np.zeros((n,2)); hz=lambda m:440*2**((m-69)/12); Q=lambda d:np.arange(int(d*sr))/sr
+secs,TC,RG=arg(3,30),arg(4,1.7),arg(5,19); sr=44100; n=int(secs*sr); rng=np.random.default_rng(4); dry=np.zeros((n,2)); wet=np.zeros((n,2)); SH=arg(6,0); hz=lambda m:440*2**((m+SH-69)/12); Q=lambda d:np.arange(int(d*sr))/sr
 def put(b,t,y,p=0,g=1.):
     i=int(max(0,t)*sr); y=y[:max(0,n-i)]; b[i:i+len(y),0]+=y*g*np.cos((p+1)*np.pi/4); b[i:i+len(y),1]+=y*g*np.sin((p+1)*np.pi/4)
 sm=lambda a,b,x:(lambda q:q*q*(3-2*q))(np.clip((x-a)/(b-a),0,1))
