@@ -50,3 +50,6 @@ Kokoro-82M (Apache-2.0). Weights: npm `kokoro-q8-shards` (join the 6 parts, sha2
 
 - `generator/giant.h` + `giant_cam.py` + `make_giant_short.py <work dir> <out>` (short21): three phases in extra(): star swelling behind Earth, wide solar-system view in AU with orbits and labels, Earth inside the star's gas. Reusable for size comparisons and heat stories. giant_cam.py repeats the timing and camera in Python for labels: keep both in step. `STEP=6` = quick preview (4 min); full render about 20 min.
 - `space_music2.py` now takes a 6th argument: semitone shift (short21 uses -2), so Shorts do not all sound in the same key.
+
+- `generator/arrive.h` + `arrive_cam.py` + `arrive_cues.py` + `make_arrive_short.py` (short21): labelled solar system seen from above, a body gliding in and swallowing planets, smooth log zooms, dissolve into a close-up of Earth. Best base for any solar-system story.
+- `space_music2.py` 7th argument: a cue sheet (.py) with hits, STR, CHO, FAL, BEAT at the video's own times; use it for every video longer than 30 s.

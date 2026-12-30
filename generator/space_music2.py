@@ -1,4 +1,4 @@
-"""Three clearly different original space scores: space_music2.py out.wav <organ|beat|alien|dread> [secs=30] [impact=1.7] [ring=19] [semitone shift=0]"""
+"""Three clearly different original space scores: space_music2.py out.wav <organ|beat|alien|dread> [secs=30] [impact=1.7] [ring=19] [semitone shift=0] [cue sheet.py]"""
 import sys,wave,numpy as np
 from scipy.signal import butter,sosfilt,fftconvolve
 out,mode=sys.argv[1:3]; arg=lambda i,d:float(sys.argv[i]) if len(sys.argv)>i else d
@@ -60,17 +60,23 @@ elif mode=='dread': # scary and dramatic: heartbeat, huge low brass-like hits, d
         return (bp(y,320,560)*1.0+bp(y,700,980)*.55+bp(y,2300,2800)*.12)*sm(0,.8,q)*(1-sm(d-.7,d,q))
     def fall(a,b,d): q=Q(d); f=hz(a)*(hz(b)/hz(a))**((q/d)**1.3); ph=2*np.pi*np.cumsum(f*(1+.008*np.sin(2*np.pi*6*q)))/sr; return (np.sin(ph)+.4*np.sin(2.01*ph)+.2*np.sin(3.02*ph))*sm(0,.25,q)*(1-sm(d*.6,d,q))
     beat_=lambda g: np.concatenate([(lambda q:np.sin(2*np.pi*(46*q+3.2*(1-np.exp(-q*30))))*np.exp(-q*13))(Q(.24)),.75*(lambda q:np.sin(2*np.pi*(41*q+2.6*(1-np.exp(-q*30))))*np.exp(-q*12))(Q(.34))])*g
-    put(wet,0,strings((74,75,80,81),TC,.5,1.6),0,.95); put(wet,0,fall(50,74,TC),0,.32)
-    hits=[(TC,26,5.2,2.3),(6.6,25,4.4,.85),(10.9,28,4.6,.95),(15.2,27,4.0,.90),(RG,26,4.2,1.1),(22.6,22,4.0,1.0),(26.2,26,3.8,1.3)]
+    if len(sys.argv)<=7: put(wet,0,strings((74,75,80,81),TC,.5,1.6),0,.95); put(wet,0,fall(50,74,TC),0,.32)
+    CUE=len(sys.argv)>7
+    if CUE: exec(open(sys.argv[7]).read()) # own cue sheet: hits, STR, CHO, FAL, BEAT
+    else: hits=[(TC,26,5.2,2.3),(6.6,25,4.4,.85),(10.9,28,4.6,.95),(15.2,27,4.0,.90),(RG,26,4.2,1.1),(22.6,22,4.0,1.0),(26.2,26,3.8,1.3)]
     for a,m,d,g in hits: put(wet,a,brass(m,d,g),0,.62*g); put(dry,a,deep(.8*min(g,1.8),min(5,secs-a)),0,.70)
-    t0=TC+2.2; 
-    while t0<RG-1.0: put(dry,t0,beat_(1),0,.72); t0+=1.02-.42*(t0-TC)/(RG-TC)
+    if CUE:
+        for a,b,p0,p1,g in BEAT:
+            t0=a
+            while t0<b: put(dry,t0,beat_(1),0,g); t0+=p0+(p1-p0)*(t0-a)/(b-a)
+    t0=TC+2.2
+    while not CUE and t0<RG-1.0: put(dry,t0,beat_(1),0,.72); t0+=1.02-.42*(t0-TC)/(RG-TC)
     t0=RG+1.6
-    while t0<secs-.6: put(dry,t0,beat_(1),0,.60); t0+=1.25
-    for a,b,ms,x,y in [(3.2,6.6,(74,75),.10,.55),(6.8,10.9,(75,76,81),.14,.75),(11.1,15.2,(77,78,83),.18,.95),(15.4,RG,(80,81,86,87),.25,1.5),(22.8,26.2,(74,80,81),.12,.95)]: put(wet,a,strings(ms,b-a,x,y),.25*np.sin(a),.30)
-    for a,b,ms in [(8.6,12.6,(38,45,50,53)),(12.4,16.0,(37,44,49,52)),(15.8,RG+.3,(40,46,52,55)),(RG,22.9,(38,45,50,53,57)),(22.5,26.5,(34,46,50,53,58)),(26.1,secs,(38,45,50,53,56))]:
+    while not CUE and t0<secs-.6: put(dry,t0,beat_(1),0,.60); t0+=1.25
+    for a,b,ms,x,y in STR if CUE else [(3.2,6.6,(74,75),.10,.55),(6.8,10.9,(75,76,81),.14,.75),(11.1,15.2,(77,78,83),.18,.95),(15.4,RG,(80,81,86,87),.25,1.5),(22.8,26.2,(74,80,81),.12,.95)]: put(wet,a,strings(ms,b-a,x,y),.25*np.sin(a),.30)
+    for a,b,ms in CHO if CUE else [(8.6,12.6,(38,45,50,53)),(12.4,16.0,(37,44,49,52)),(15.8,RG+.3,(40,46,52,55)),(RG,22.9,(38,45,50,53,57)),(22.5,26.5,(34,46,50,53,58)),(26.1,secs,(38,45,50,53,56))]:
         for j,m in enumerate(ms): put(wet,a,choir(m,b-a),(j-2)*.35,.115 if a<RG-.1 else .150)
-    for a,x,y,d in [(4.6,86,70,2.2),(9.4,88,71,2.0),(13.6,91,72,2.0),(20.6,86,62,2.6),(27.4,81,50,2.4)]: put(wet,a,fall(x,y,d),.7*np.sin(a*2),.085)
+    for a,x,y,d in FAL if CUE else [(4.6,86,70,2.2),(9.4,88,71,2.0),(13.6,91,72,2.0),(20.6,86,62,2.6),(27.4,81,50,2.4)]: put(wet,a,fall(x,y,d),.7*np.sin(a*2),.085)
     rt,wg=1.35,.60
 else: # alien: singing glides, sonar pings with echoes, warbles over a deep drone; no chords, no beat
     q=Q(secs); dr=sum(a*np.sin(2*np.pi*f*q*(1+.002*np.sin(2*np.pi*.07*q+i))+i) for i,(f,a) in enumerate([(55,.5),(82.5,.3),(110.7,.26),(165,.10)]))*(.45+.55*sm(TC,TC+3,q)); put(wet,0,dr,0,.24)

@@ -548,9 +548,9 @@ Eyal, 30.12 morning (live): sent a 10 s Kling clip (848x480 landscape, burned-in
 30.12 scheduled run: short20 uploaded through Windsor, id 487NBTnCxEA, private, metadata as above. Next: build short21 (FAST type, for 31.12) on the same renderer and mark it PENDING UPLOAD.
 
 ## short21_stephenson.mp4 - PENDING UPLOAD on Thursday 31.12, private (built by the 30.12 scheduled run; the 30.12 quota went to short20)
-VERSION 2 (Eyal, 30.12 live: the first version, seen only from Earth, was a bit boring; he wanted to SEE the swap, the size comparison and the star looming over Earth). 34.0 s, all in code, text only: the Sun behind Earth swells into the giant and engulfs Earth (star fills the sky by 1.8 s, engulfed at 2.4 s) -> wide shot of the solar system, the star outgrows the orbits of Mars, Jupiter and Saturn, live counter 1 to 2,150 Suns, our Sun marked as smaller than a pixel -> dive in -> Earth inside: steam, lava, fades into the glow. NOT one continuous shot: two cuts hidden by flashes. CLAIM hook (short20 was a question), dark ending. Score: space_music2.py dread, -2 semitones; -13.9 LUFS, peak -4.5 dBFS, 36.2 MB.
-Build: generator/giant.h + giant_cam.py (same timing in Python, for counter and labels) + make_giant_short.py <work dir with textures> <out> (about 20 min; STEP=6 preview about 4 min; delete giant_*.mp4 in the work dir after any change).
-Experiment: second FAST Short (after short20), against short18/short19 (slow). Caution: it also changes a second thing (several viewpoints instead of one shot), so read its result with care.
+VERSION 3 is the file in shorts/ (30.12 evening). Eyal REJECTED versions 1 and 2: too fast, uncomfortable (flashes, jumps), and not what he asked for: he wants to see the SOLAR SYSTEM, a giant star arriving and replacing the Sun, and what that does to the planets, Earth above all. v3: 44.0 s, 47.6 MB, all in code, text only, no cuts and no flashes: calm solar system with labels, the giant already at the edge of frame 1 -> glides in and swallows Saturn 4.1 s, Jupiter 5.6, Mars 7.5, Venus 8.8, Sun 9.1, Mercury 9.5, Earth 10.7 (counter PLANETS SWALLOWED) -> size comparison -> pull back: only Uranus and Neptune outside -> slow dive, dissolve to Earth: steam, lava, fades. Question hook, dark ending. -13.8 LUFS, peak -3.6 dBFS. Waiting for his reaction.
+Build: generator/arrive.h (includes giant.h) + arrive_cam.py (same timing in Python) + arrive_cues.py (music cues) + make_arrive_short.py <work dir> <out> (about 20 min; STEP=6 preview 4 min).
+Experiment: NOT a clean data point for fast vs slow damage (first planet at 4.1 s, Earth at 10.7 s, 44 s long, wide view). Read it as a test of a calm, wide solar-system story.
 Our own estimates (say so if asked): oceans gone in roughly half a day to a day (flux about 440,000 x the solar constant on Earth's cross-section against the energy to boil the oceans); the on-screen timeline is illustrative. Size and brightness are published estimates with large uncertainty (distance disputed; luminosity estimates range from about 90,000 to 440,000 Suns).
 Title: What If Stephenson 2-18 Replaced the Sun? 🔴☀️ #space #science #whatif
 Tags: what if, stephenson 2-18, biggest star, largest star, red supergiant, sun replaced, star size comparison, space simulation, astronomy, science explained
@@ -561,12 +561,12 @@ What if Stephenson 2-18 replaced the Sun?
 • Stephenson 2-18 is a red supergiant about 19,000 light-years away, one of the largest stars known.
 • By one estimate its radius is about 2,150 times the Sun's. Its true size is uncertain, mainly because its distance is uncertain.
 • At that size, nearly 10 billion Suns would fit inside it, and its surface would lie beyond Saturn's orbit.
-• In the Sun's place, Earth would be deep inside the star.
+• In the Sun's place it would cover the orbits of Mercury, Venus, Earth, Mars, Jupiter and Saturn. Only Uranus and Neptune would stay outside, under hundreds of times the sunlight Earth gets today (our estimate).
 • It may shine up to about 440,000 times brighter than the Sun (estimates vary widely).
 • With that much energy, the oceans would boil away and the crust would melt (our estimate).
 • A planet inside a star is slowed by drag from the gas and spirals inward.
 
-This is a thought experiment, not a prediction. Animation is not to scale. The timeline in the video is our own rough illustration.
+This is a thought experiment, not a prediction. Animation is not to scale. The timeline and the way the star arrives are our own illustration. Planets are drawn far larger than they are.
 
 Sources:
 https://www.sterngucker.de/en/stars/stephenson-2-18
@@ -599,3 +599,4 @@ Eyal, 30.12 (live): Lightbound grew from 30 long videos and only 3 Shorts, thank
 Test scene generator/land.py + erode.c (Blender Cycles, terrain with erosion, lake, trees; run in one folder, compile erode.c to ./erode): believable at a distance, trees near the camera look artificial; 1 min per frame at 960x540, over 5 min at 1920x1080, so only for still plates. The lake setting is also too close to Lightbound: do not use it as the look of the next long video.
 Eyal made the window thumbnail for "What If Earth Ended?" (quiet kitchen, giant cracked Moon in the window, THIS IS ONLY #3): long/five_ways/thumbnail_window.jpg. Not yet set on YouTube. SIGNATURE LOOK candidate for all thumbnails: ordinary room, catastrophe in the window.
 30.12 evening: thumbnail of the long video gpQAiGxX71k REPLACED with long/five_ways/thumbnail_window.jpg (Eyal said yes). Baseline before the change: 22 impressions at 20 h. The old one is long/five_ways/thumbnail.jpg. Compare impressions and CTR on 5.1.
+LESSON (Eyal, 30.12): calm, comfortable pacing beats fast cuts; no flashes. When he describes a story, build THAT story and show him a contact sheet or preview before the full render.

@@ -9,6 +9,9 @@
 #define T3 10.5f
 #define DS 600.f   // star centre to Earth in phase 1, Earth radii (the Sun is to scale against this: radius 2.8)
 #define RSUN 2.8f
+#ifndef FLASH3
+#define FLASH3 2.4f
+#endif
 static float ezz(float a, float b, float s) { return sstep(a, b, s); }
 static int PH; static float camD, flashK, tailK, hotK, fadeE, Rs, Rau, u4; static V flow, Cs;
 // star radius in solar radii
@@ -23,7 +26,7 @@ static int setshot(const char *nm, float s, float D) { (void)nm; (void)D; starG 
     V o = v3(.35f, .85f + .25f * sstep(0, T1, s), 6.6f - .5f * sstep(0, T1, s)); shake = 26 * sstep(380, 600, Rs); cam(o, v3(0, .95f, 0), 40, -.03f); eRot = .80f; return 1; }
   if (s < T3) { PH = 2; eOn = 0; Rau = .00465f * stars(s); V o, ta; cam2(s, &o, &ta); cam(o, ta, 40, 0); return 1; }
   PH = 3; float u = s - T3; u4 = u; KL = nrm(v3(-.62f, .30f, .72f)); flow = nrm(v3(.80f, -.12f, -.58f));
-  flashK = expf(-u * 2.6f); hotK = 1; KC = mul(v3(3.6f, 1.45f, .48f), 1 + 1.2f * flashK); lights = 0;
+  flashK = FLASH3 > 0 ? expf(-u * 2.6f) : 0; hotK = 1; KC = mul(v3(3.6f, 1.45f, .48f), 1 + 1.2f * flashK); lights = 0;
   steam = .25f + .70f * ezz(0, 5.5f, u); melt = .95f * ezz(6.5f, 14.5f, u); crack = .55f * ezz(11, 18, u); thr = 2;
   tailK = ezz(.3f, 4, u) * (1 - .35f * ezz(17.5f, 22, u)); fadeE = ezz(18.5f, 23.3f, u);
   float az = .10f - .014f * u, el = .10f + .05f * ezz(0, 20, u); camD = 6.4f - .3f * ezz(0, 14, u) + 1.6f * ezz(15, 23.5f, u);
@@ -83,6 +86,6 @@ static void phase3(void) { float u = u4;
     float ph = fmodf(T * (.16f + .10f * j[2]) + j[3], 1), L = 3.6f * powf(ph, 1.25f); V tw_ = nrm(cross(flow, n)); V p = add3(add3(mul(n, 1.015f + .06f * ph), mul(flow, L * (.6f + .5f * j[4]))), mul(tw_, .25f * ph * sinf(T * .7f + j[5] * 6)));
     float r0 = len(p); if (r0 < 1.01f) p = mul(p, 1.01f / r0); if (hidden(p)) continue; float X, Y, k; if (!proj(p, &X, &Y, &k)) continue; float b = tailK * powf(1 - ph, 1.6f) * sstep(0, .06f, ph) * (.010f + .022f * j[6]) * (1 - fadeE * .7f), sz = fmaxf(.9f, k * (.016f + .05f * ph) * (.5f + j[7]));
     float hr = melt; splat(X, Y, fminf(sz, 60), b * (1.10f + .5f * hr), b * (.70f - .15f * hr), b * (.42f - .30f * hr)); }
-  if (u < 1.5f) { float f = 2.4f * expf(-u * 3.2f); for (int y = 0; y < H; y++) for (int x = 0; x < W; x++) { img[y][x][0] += f * 1.1f; img[y][x][1] += f * .6f; img[y][x][2] += f * .25f; } } }
+  if (u < 1.5f) { float f = FLASH3 * expf(-u * 3.2f); for (int y = 0; y < H; y++) for (int x = 0; x < W; x++) { img[y][x][0] += f * 1.1f; img[y][x][1] += f * .6f; img[y][x][2] += f * .25f; } } }
 static void extra(void) { if (PH == 1) phase1(); else if (PH == 2) phase2(); else phase3();
   for (int y = 0; y < 640; y++) { float q = 1 - .62f * sstep(640, 180, y); for (int x = 0; x < W; x++) for (int c = 0; c < 3; c++) img[y][x][c] *= q; } }
