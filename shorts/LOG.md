@@ -548,9 +548,9 @@ Eyal, 30.12 morning (live): sent a 10 s Kling clip (848x480 landscape, burned-in
 30.12 scheduled run: short20 uploaded through Windsor, id 487NBTnCxEA, private, metadata as above. Next: build short21 (FAST type, for 31.12) on the same renderer and mark it PENDING UPLOAD.
 
 ## short21_stephenson.mp4 - PENDING UPLOAD on Thursday 31.12, private (built by the 30.12 scheduled run; the 30.12 quota went to short20)
-32.0 s, 27.5 MB, one shot, all in code, text only, no cold open, FAST type (the star's edge sweeps over the sky from frame 1 and passes Earth at 0.4 s; light turns red and steam visible by about 2 s), CLAIM hook (short20 was a question), dark ending (Earth fades into the glow). Standard scary score (space_music2.py dread, shifted -2 semitones), -13.8 LUFS, peak -2.5 dBFS.
-Build: generator/giant.h + make_giant_short.py <work dir with textures> <out> (about 25 min; STEP=6 preview about 4 min).
-Experiment: second FAST Short (after short20), against short18/short19 (slow).
+VERSION 2 (Eyal, 30.12 live: the first version, seen only from Earth, was a bit boring; he wanted to SEE the swap, the size comparison and the star looming over Earth). 34.0 s, all in code, text only: the Sun behind Earth swells into the giant and engulfs Earth (star fills the sky by 1.8 s, engulfed at 2.4 s) -> wide shot of the solar system, the star outgrows the orbits of Mars, Jupiter and Saturn, live counter 1 to 2,150 Suns, our Sun marked as smaller than a pixel -> dive in -> Earth inside: steam, lava, fades into the glow. NOT one continuous shot: two cuts hidden by flashes. CLAIM hook (short20 was a question), dark ending. Score: space_music2.py dread, -2 semitones; -13.9 LUFS, peak -4.5 dBFS, 36.2 MB.
+Build: generator/giant.h + giant_cam.py (same timing in Python, for counter and labels) + make_giant_short.py <work dir with textures> <out> (about 20 min; STEP=6 preview about 4 min; delete giant_*.mp4 in the work dir after any change).
+Experiment: second FAST Short (after short20), against short18/short19 (slow). Caution: it also changes a second thing (several viewpoints instead of one shot), so read its result with care.
 Our own estimates (say so if asked): oceans gone in roughly half a day to a day (flux about 440,000 x the solar constant on Earth's cross-section against the energy to boil the oceans); the on-screen timeline is illustrative. Size and brightness are published estimates with large uncertainty (distance disputed; luminosity estimates range from about 90,000 to 440,000 Suns).
 Title: What If Stephenson 2-18 Replaced the Sun? 🔴☀️ #space #science #whatif
 Tags: what if, stephenson 2-18, biggest star, largest star, red supergiant, sun replaced, star size comparison, space simulation, astronomy, science explained
@@ -580,3 +580,8 @@ Which disaster should we simulate next?
 
 #space #science #whatif #stephenson218 #biggeststar #sun #astronomy #shorts
 Eyal, 30.12 (live): published short20 (487NBTnCxEA) himself; pinned comment sent to him.
+
+Eyal, 30.12 (live): the channel must NOT be locked to disasters, or the ideas will run out; he wants a wide range of topics (example he liked but is taken: putting out the Sun with all of Earth's water). NEW NAME: Universe Simulation, handle @UniverseSimulation (his idea; Studio showed the handle as free on 30.12; @RunTheUniverse is taken). It replaces Cosmoclysm; YouTube blocks the change until 31.12. A similar channel exists, SimulaVerse (simulations of Earth and the Solar System). New banner: branding/universe_simulation_banner_2560x1440.png; the profile picture stays cosmoclysm_profile_800.png (no text on it). Plan doc updated.
+Ideas he liked (30.12), mix them with the disasters: a teaspoon of neutron star on Earth; jumping into a tunnel through Earth; all humans jump at once; how long a fall from the Moon to Earth takes.
+Lesson from short21: show scale and threat from OUTSIDE too; a whole Short from one viewpoint can be dull.
+STANDING (Eyal, 30.12): every text he has to copy, search for, type or publish (pinned comment, name, handle, description) goes in its own code block in the message, so he can copy it with one tap.
