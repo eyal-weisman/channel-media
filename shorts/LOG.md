@@ -611,3 +611,41 @@ REBRAND LIVE (screenshot 30.12 22:50): name 8 Minutes Left, handle @8MinutesLeft
 Channel totals, Studio all time, screenshot late 30.12: 9.7K views, 114 likes (1.2% of views), 9 comments, 3 shares, 11 subscribers (about 1 per 880 views). New logo v2 is live. Weakest: subscribers and shares. To try from the 1.1 Short on: in the last 2-3 s name tomorrow's question on screen ("Tomorrow: ...").
 
 31.12 scheduled run: short21 uploaded through Windsor, id 3kPWDjMoEys, private, metadata as in its section. Next: build the Short for 1.1 ("What If the Sun Vanished?") and mark it PENDING UPLOAD.
+
+## short22_sun_vanished.mp4 - PENDING UPLOAD on Friday 1.1.2027, private (built by the 31.12 scheduled run; the 31.12 quota went to short21)
+42.0 s, 19.3 MB, all in code, text only, one shot with a dive and dissolve (like short21): inner solar system from above, the Sun disappears at 0.8 s (no flash), the LAST SUNLIGHT ring leaves at light speed; Mercury goes dark at 6.1 s and Venus at 10.7 s and each leaves its orbit in a straight line (gravity's change moves at the same speed); dive to Earth; at 14.5 s (8 min 20 s) Earth's daylight goes out, city lights, Jupiter still shining; days -> a year -> 1,000 years: ice spreads, slow pull back into the dark. Counter: time since the Sun vanished, then day + average temperature, then years. Claim hook ("If the Sun vanished right now, you wouldn't notice for 8 minutes"), dark ending. -13.9 LUFS, peak -4.6 dBFS.
+NEW: first "Tomorrow:" end line (39-42 s): "Tomorrow: a teaspoon of neutron star on Earth". So the 1.1 run must build that topic for 2.1 (Eyal liked it on 30.12), unless Eyal says otherwise.
+Experiment: NOT a clean fast/slow data point: the big visible event (the Sun vanishing) is at 0.8 s, but Earth itself changes only at 14.5 s. Hook type = claim.
+Build: generator/vanish.h + vanish_cam.py (same timing in Python) + vanish_cues.py + make_vanish_short.py <work dir> <out> (about 12 min on 2 cores; STEP=6 preview 3 min).
+Our own estimates (say so if asked): Jupiter's last reflected light reaches Earth 76-97 min after the Sun vanishes (43 min Sun->Jupiter + 33-54 min Jupiter->Earth, NASA distances), i.e. 68-89 min after Earth goes dark. Temperature counter: 15 - 88*ln(1+d/3)/ln(1+365/3) degC (about -3 at day 5, -73 at a year), a rough curve through Caltech's figures, not a model.
+Title: What If the Sun Vanished? ☀️⚫ #space #science #whatif
+Tags: what if, what if the sun vanished, sun disappeared, speed of gravity, speed of light, 8 minutes, frozen earth, space simulation, astronomy, science explained
+Pinned comment: For 8 minutes and 20 seconds the Sun would already be gone, and nobody on Earth would know. ☀️ What should vanish next: the Moon or Jupiter?
+Description:
+What if the Sun vanished?
+
+• Sunlight takes about 8 minutes 20 seconds to reach Earth, so for that long we would still see the Sun.
+• Gravity is just as slow: gravitational waves travel at the speed of light, as measured in 2017. So Earth would keep circling the empty spot for those same 8 minutes.
+• Then Earth would fly off in a straight line at its orbital speed, about 30 km/s (107,000 km/h).
+• Jupiter would keep shining in our night sky for more than an hour, because its reflected sunlight is still on the way (our calculation from NASA distances).
+• Within days to a week, the surface would cool below the freezing point of seawater.
+• In about a year it would be below about -73°C (-100°F), and the oceans would be capped with ice.
+• The water in the deepest oceans would freeze after about 1,000 years.
+
+This is a thought experiment, not a prediction: the Sun cannot simply vanish. Animation is not to scale. The timeline is sped up, and the temperature counter is a rough illustration between the published estimates above.
+
+Sources:
+https://howthingsfly.si.edu/ask-an-explainer/how-long-does-it-take-light-sun-get-earth
+https://arxiv.org/abs/1710.05834
+https://nssdc.gsfc.nasa.gov/planetary/factsheet/earthfact.html
+https://nssdc.gsfc.nasa.gov/planetary/factsheet/jupiterfact.html
+https://experts.caltech.edu/news/caltech-question-month-if-sun-ceased-exist-right-now-how-long-would-mankind-survive-would
+https://www.livescience.com/planet-earth/what-would-happen-to-earth-if-the-sun-suddenly-vanished
+
+Earth and Moon maps: NASA.
+Original animation and sound design, made from scratch for this channel.
+
+Which disaster should we simulate next?
+
+#space #science #whatif #sun #sunvanished #8minutesleft #astronomy #shorts
+Plan doc said to review the provisional Shorts template on 31.12 with short18's 72 h numbers; the log has only the 28.12 reading (54.9%). Asked Eyal on 31.12 for short18's current "stayed to watch". Template unchanged until then.
