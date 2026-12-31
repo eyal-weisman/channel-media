@@ -15,6 +15,7 @@
 | 2026-12-24 | short11_earth_sun.mp4 | uploaded manually by Eyal (id to be filled in from Windsor get_data) | public, published by Eyal 2026-12-24 | opening type = claim ("Earth would hit the Sun in just 65 days") + first COLD OPEN: 2.2 s of the climax, 0.7 s rewind, "65 days earlier..." |
 | 2026-12-24 (for 25.12) | short12_black_hole.mp4 | l3L_nFEvyMg | private - REPLACED by short12b, keep private, do not publish | narration test 1: claim hook + cold open + am_michael voice; traced light bending |
 | 2026-12-27 | short13_asteroid.mp4 | OKNHEesSSw0 | private - Eyal marks AI use and publishes | claim hook + cold open; narration + AI shots (does not decide the narration test) |
+| 2026-12-31 | short21_stephenson.mp4 | 3kPWDjMoEys | private - Eyal marks AI use and publishes | question hook, no cold open; calm wide solar-system story (not a clean fast/slow data point) |
 
 ## Data check 2026-12-19 (Windsor; analytics lag ~2 days, lifetime views as of today)
 | video | hook | lifetime views | day-1 views | engaged/views day 1 |
@@ -547,7 +548,7 @@ Eyal, 30.12 morning (live): sent a 10 s Kling clip (848x480 landscape, burned-in
 
 30.12 scheduled run: short20 uploaded through Windsor, id 487NBTnCxEA, private, metadata as above. Next: build short21 (FAST type, for 31.12) on the same renderer and mark it PENDING UPLOAD.
 
-## short21_stephenson.mp4 - PENDING UPLOAD on Thursday 31.12, private (built by the 30.12 scheduled run; the 30.12 quota went to short20)
+## short21_stephenson.mp4 - UPLOADED 31.12 ~10:10 Israel (scheduled run), id 3kPWDjMoEys, private - Eyal marks AI use and publishes (question hook, calm wide solar-system story)
 VERSION 3 is the file in shorts/ (30.12 evening). Eyal REJECTED versions 1 and 2: too fast, uncomfortable (flashes, jumps), and not what he asked for: he wants to see the SOLAR SYSTEM, a giant star arriving and replacing the Sun, and what that does to the planets, Earth above all. v3: 44.0 s, 47.6 MB, all in code, text only, no cuts and no flashes: calm solar system with labels, the giant already at the edge of frame 1 -> glides in and swallows Saturn 4.1 s, Jupiter 5.6, Mars 7.5, Venus 8.8, Sun 9.1, Mercury 9.5, Earth 10.7 (counter PLANETS SWALLOWED) -> size comparison -> pull back: only Uranus and Neptune outside -> slow dive, dissolve to Earth: steam, lava, fades. Question hook, dark ending. -13.8 LUFS, peak -3.6 dBFS. Waiting for his reaction.
 Build: generator/arrive.h (includes giant.h) + arrive_cam.py (same timing in Python) + arrive_cues.py (music cues) + make_arrive_short.py <work dir> <out> (about 20 min; STEP=6 preview 4 min).
 Experiment: NOT a clean data point for fast vs slow damage (first planet at 4.1 s, Earth at 10.7 s, 44 s long, wide view). Read it as a test of a calm, wide solar-system story.
@@ -608,3 +609,5 @@ REBRAND LIVE (screenshot 30.12 22:50): name 8 Minutes Left, handle @8MinutesLeft
 30.12 late evening: Eyal set the last rain videos to private. Checked through Windsor (field privacy_status works): 9 public videos, all from the new format: Moon mlpKndiooSU, Sun SMSevbuZtH4, fall into a black hole ntxRv0s6IB4, spinning OeqALJviZm0, asteroid OKNHEesSSw0, neutron stars RfVMN0TjFCI, rogue planet -oO-zXiqtL4, long video gpQAiGxX71k, Mars 487NBTnCxEA. Everything else is private.
 30.12 late: Eyal made new versions of the art. New logo is better (the glow joins the two circles): prepared as branding/channel_logo_v2_800.png, recommended to him. New banner is practically the same as the first, with the text too far left again; keep the live one, channel_banner_2560x1440.jpg.
 Channel totals, Studio all time, screenshot late 30.12: 9.7K views, 114 likes (1.2% of views), 9 comments, 3 shares, 11 subscribers (about 1 per 880 views). New logo v2 is live. Weakest: subscribers and shares. To try from the 1.1 Short on: in the last 2-3 s name tomorrow's question on screen ("Tomorrow: ...").
+
+31.12 scheduled run: short21 uploaded through Windsor, id 3kPWDjMoEys, private, metadata as in its section. Next: build the Short for 1.1 ("What If the Sun Vanished?") and mark it PENDING UPLOAD.
