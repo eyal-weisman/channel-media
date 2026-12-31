@@ -50,7 +50,7 @@ while t<TDV+.4:
     t+=1/15
 t=TD1
 while t<20.4: lab(t,905-24,1690,'Jupiter',6,255*(1-ee(TD1,TD1+.6,t))+255*ee(19.6,20.4,t)); t+=1/15
-open(W+'/vanish.ass','w').write(H+'\n'.join(E)+'\n'); run(f'python3 {G}/space_music2.py {W}/vanish.wav dread {D} 0.8 14.5 1 {G}/vanish_cues.py')
+open(W+'/vanish.ass','w').write(H+'\n'.join(E)+'\n'); run(f'python3 {G}/score_vanish.py {W}/vanish.wav')
 L=[]
 for k in range(0,D*30,60):
     p=f'{W}/vanish_{k}_s{STEP}.mp4'; L.append(p)

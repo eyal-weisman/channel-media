@@ -16,7 +16,7 @@
 
 - **Shorts on the same renderer (best look so far, short20):** `generator/mars.h` + `make_mars_short.py` compile scenes.c with W=1080, H=1920, 30 fps and a custom shot. Copy mars.h for new Shorts. Textures in the work dir: earth_day.rgb 4096x2048, earth_night.rgb 2048x1024, earth_clouds.g 4096x2048, earth_spec.g 2048x1024, moon.rgb 4096x2048, moon_bump.g 2048x1024 (ffmpeg rawvideo from scenes/space/).
 
-- **Standard Short sound (approved 2026-12-29):** `generator/space_music2.py out.wav dread secs impact second_moment` - scary, dramatic, no noise layers. mars_audio.py is retired.
+- **Short sound - RULE (Eyal, 31.12): every Short gets its OWN score.** He does not like hearing the same music in every video (short20-22 all used the dread palette). Write a new score file per Short (like `generator/score_vanish.py`), with different instruments, rhythm and key from the last few, still dramatic and tonal, no noise layers. `space_music2.py dread` is no longer the default; do not reuse a score palette for two Shorts in a row. List the palette of each Short in LOG.md.
 
 # Old rain format (retired, kept for reference)
 
