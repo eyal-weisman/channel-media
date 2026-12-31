@@ -15,7 +15,7 @@
 | 2026-12-24 | short11_earth_sun.mp4 | uploaded manually by Eyal (id to be filled in from Windsor get_data) | public, published by Eyal 2026-12-24 | opening type = claim ("Earth would hit the Sun in just 65 days") + first COLD OPEN: 2.2 s of the climax, 0.7 s rewind, "65 days earlier..." |
 | 2026-12-24 (for 25.12) | short12_black_hole.mp4 | l3L_nFEvyMg | private - REPLACED by short12b, keep private, do not publish | narration test 1: claim hook + cold open + am_michael voice; traced light bending |
 | 2026-12-27 | short13_asteroid.mp4 | OKNHEesSSw0 | private - Eyal marks AI use and publishes | claim hook + cold open; narration + AI shots (does not decide the narration test) |
-| 2026-12-31 | short21_stephenson.mp4 | 3kPWDjMoEys | private - Eyal marks AI use and publishes | question hook, no cold open; calm wide solar-system story (not a clean fast/slow data point) |
+| 2026-12-31 | short21_stephenson.mp4 | 3kPWDjMoEys | public, published by Eyal 31.12 (comment pinned) | question hook, no cold open; calm wide solar-system story (not a clean fast/slow data point) |
 
 ## Data check 2026-12-19 (Windsor; analytics lag ~2 days, lifetime views as of today)
 | video | hook | lifetime views | day-1 views | engaged/views day 1 |
@@ -651,3 +651,4 @@ Which disaster should we simulate next?
 Plan doc said to review the provisional Shorts template on 31.12 with short18's 72 h numbers; the log has only the 28.12 reading (54.9%). Asked Eyal on 31.12 for short18's current "stayed to watch". Template unchanged until then.
 Eyal, 31.12 (live): "I don't like that the music repeats in every video." STANDING RULE: every Short gets its own score (see PIPELINE.md). short22 re-scored with generator/score_vanish.py (ticking countdown + pulsing low ostinato + piano motif, silence and one timpani hit at lights out, then glass pads, celesta "ice", bowed drone, falling piano; D minor). The file in shorts/ is the new version (42.0 s, 19.3 MB, -14.1 LUFS, peak -3.0 dBFS). Palettes so far: short20, short21 = dread (space_music2); short22 = countdown/ice (score_vanish). Next Short: a different palette again.
 Eyal, 31.12 (live): has not pinned the comment on "What If Stephenson 2-18 Replaced the Sun?" (3kPWDjMoEys) yet. Windsor cannot post a new YouTube comment (only reply, moderate, delete), so Eyal posts and pins it himself after the video is public; text resent to him.
+Eyal, 31.12 (live): "What If Stephenson 2-18 Replaced the Sun?" (3kPWDjMoEys) is public (published by him) and the comment is pinned. Early reading: 171 views. Measure "stayed to watch" at 72 h (3.1).
