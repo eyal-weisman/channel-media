@@ -53,3 +53,5 @@ Kokoro-82M (Apache-2.0). Weights: npm `kokoro-q8-shards` (join the 6 parts, sha2
 
 - `generator/arrive.h` + `arrive_cam.py` + `arrive_cues.py` + `make_arrive_short.py` (short21): labelled solar system seen from above, a body gliding in and swallowing planets, smooth log zooms, dissolve into a close-up of Earth. Best base for any solar-system story.
 - `space_music2.py` 7th argument: a cue sheet (.py) with hits, STR, CHO, FAL, BEAT at the video's own times; use it for every video longer than 30 s.
+
+- `generator/vanish.h` + `vanish_cam.py` + `vanish_cues.py` + `make_vanish_short.py <work dir> <out>` (short22): inner solar system from above with a light-speed front (ring) that darkens planets and releases them from orbit, dive + dissolve to an Earth close-up whose light, ice and city lights follow a days/years table. Reusable for any "signal travels outward" story. Full render about 12 min, STEP=6 preview 3 min. Big soft glows: use sglow() there, not splat() (splat's square cut-off shows as a box).
