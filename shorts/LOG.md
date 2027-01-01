@@ -703,3 +703,37 @@ Eyal, 1.1 (live): pinned comment on short23 (uV8rPPg64gE) is posted and pinned.
 Eyal, 1.1 10:10 (Studio): 11 subscribers total (same as 30.12: zero new in ~2 days despite ~4K new views); last 28 days 9.7K views, 36.2 watch hours (~9/week vs target 50). Asteroid (OKNHEesSSw0) traffic: 70% channel page, 20% Shorts feed, 10% search; 'stayed to watch' 83.3% on ~6 viewers (meaningless). Conclusion: the Shorts feed essentially never tested it; not a hook/retention problem. It is one of the three AI-clip/narration Shorts that all got little feed reach; cause unknown (do not claim YouTube penalises AI clips). Template stays code-only. Subscribers are the weakest metric; candidate next experiment after fast/slow: subscribe conversion (end card / series framing).
 Eyal, 1.1 10:12 (Studio, 'stayed to watch'): Stephenson (short21) 58.8% at ~23 h; Mars (short20, FAST) 61.4% at ~47 h, average view 0:22 (73.2%). Fast/slow so far: fast short20 61.4% vs slow short18 57.6% = +3.8 pts, below the +10 hypothesis; still missing short19 (rogue, slow) and short23 (fast). Not decided.
 Eyal, 1.1 10:13 (Studio): Rogue planet (short19, SLOW) 'stayed to watch' 64.0% at ~2.5 days. INTERIM fast/slow: slow short18 57.6%, short19 64.0% (avg 60.8%); fast short20 61.4% => +0.6 pts, far from +10. Heading to REJECTED; formal close after short23 at 72 h (4.1). All template Shorts 57-64% (above 50% target): retention is not the bottleneck, subscribers are (0 new since 30.12). Proposed to Eyal: next experiment targets subscriber conversion instead of question vs claim.
+
+## short24_jupiter_moon.mp4 - PENDING UPLOAD on Monday 4.1.2027, private (built live 1.1 from Eyal's Muse clip). The Sunday 3.1 run uploads short22 as planned and builds the Short for 5.1, NOT a new one for 4.1.
+31.0 s, 53 MB, 1080x1920 24 fps (clip is 720p, upscaled). Picture = ONE Muse Video 2 clip by Eyal (scenes/jupiter_moon/muse_clip_v1.mp4, 30 s, one shot) from Claude's checked prompt (scenes/jupiter_moon/muse_prompt.md). AI clip => AI use = Yes (must). Code: generator/jupiter/ (timing.py, comp.py, score.py); render about 2 min.
+Cold open 2.0 s (wall of water under Jupiter, clip 17.6-19.6 s), rewind 0.7 s, story; soft dissolve into space sped up 2x; final frame held 1.6 s with slow push-in. Dark ending (Earth = one more moon of Jupiter). Hook = QUESTION ("What if Jupiter replaced the Moon?" / "The oceans would rise to meet it"). Counter: size in the sky 0.5 -> 21.1 deg, pull on the oceans x1 -> x25,839, one orbit 1.5 days. Label "Illustration. Not to scale".
+Experiment: not a clean fast/slow point (first visible damage at 0 s in the cold open, in the story at ~15 s); it is the first Short with AI footage since the code-only template (AI-clip Shorts so far got little feed reach): a test Eyal chose.
+Score palette (new): bowed string ensemble ostinato, wordless choir (vowel formants), low tubular bells, Karplus-Strong harp, timpani; E minor. -15.6 LUFS, peak -2.2 dBFS.
+Checks done: 36 frames incl. 5 in the first second; captions clear of Jupiter (moved to y 132/224 for this clip); no hard cuts (scene detection); soft morph at clip 20-21 s (wave -> volcanic coast) accepted; Moon visible beside rising Jupiter for ~2 s (works as a size comparison).
+Our calculations from NASA data (say so if asked): width 2*atan(71,492/384,400) = 21.1 deg vs Moon 0.52 deg (~40x); tidal pull ratio = Jupiter mass / Moon mass = 1.898e27/7.346e22 = 25,839; orbit period at 384,400 km around Jupiter ~1.5 days; brightness ~7,600x the full Moon ((71,492/1,737)^2 x 0.538/0.12); Earth's distance would be just inside Io's (~422,000 km); Roche limit ~110,000 km, so Earth is not torn apart.
+Title: What If Jupiter Replaced the Moon? 🪐🌕 #space #science #whatif
+Tags: what if, jupiter, jupiter replaced the moon, jupiter instead of the moon, tides, io, volcanoes, space simulation, astronomy, science explained
+Pinned comment: Jupiter in the Moon's place would look 40 times wider, and Earth would end up as its moon. 🪐 Which planet should we put in the Moon's spot next: Saturn or Mars?
+Description:
+What if Jupiter replaced the Moon?
+
+• Jupiter has 318 times Earth's mass.
+• At the Moon's distance it would look about 40 times wider than the Moon, like a dinner plate held at arm's length (our calculation from NASA data).
+• Its full disk would reflect thousands of times more light than the full Moon, so nights would be almost as bright as day (our estimate).
+• Its pull on the oceans would be about 26,000 times the Moon's (our calculation from NASA masses).
+• Jupiter's tides flex its moon Io by up to 100 meters, making Io the most volcanically active world in the Solar System. Earth's crust would crack in a similar way.
+• Earth would no longer have a moon: it would become one of Jupiter's moons, circling it about every 1.5 days (our calculation).
+
+This is a thought experiment, not a prediction. Animation is not to scale, time is sped up, and the size of the flood is an illustration.
+
+Sources:
+https://nssdc.gsfc.nasa.gov/planetary/factsheet/jupiterfact.html
+https://nssdc.gsfc.nasa.gov/planetary/factsheet/moonfact.html
+https://science.nasa.gov/jupiter/jupiter-moons/io/facts
+https://www.sciencealert.com/this-incredible-video-shows-what-we-would-see-if-the-planets-replaced-the-moon
+
+The footage was generated with an AI video model (Meta Muse) from our own prompt. Captions, numbers and sound design are original, made for this channel.
+
+Which disaster should we simulate next?
+
+#space #science #whatif #jupiter #moon #astronomy #physics #shorts
