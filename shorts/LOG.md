@@ -16,6 +16,7 @@
 | 2026-12-24 (for 25.12) | short12_black_hole.mp4 | l3L_nFEvyMg | private - REPLACED by short12b, keep private, do not publish | narration test 1: claim hook + cold open + am_michael voice; traced light bending |
 | 2026-12-27 | short13_asteroid.mp4 | OKNHEesSSw0 | private - Eyal marks AI use and publishes | claim hook + cold open; narration + AI shots (does not decide the narration test) |
 | 2026-12-31 | short21_stephenson.mp4 | 3kPWDjMoEys | public, published by Eyal 31.12 (comment pinned) | question hook, no cold open; calm wide solar-system story (not a clean fast/slow data point) |
+| 2027-01-01 | short23_teaspoon.mp4 | uV8rPPg64gE | private - Eyal marks AI use and publishes | claim hook, no cold open; FAST type (first damage ~1.2 s); new realistic look (path-traced kitchen) |
 
 ## Data check 2026-12-19 (Windsor; analytics lag ~2 days, lifetime views as of today)
 | video | hook | lifetime views | day-1 views | engaged/views day 1 |
@@ -655,7 +656,7 @@ Eyal, 31.12 (live): "What If Stephenson 2-18 Replaced the Sun?" (3kPWDjMoEys) is
 Eyal, 31.12 (live): "What If Two Neutron Stars Collided?" (short18) "stayed to watch" 57.6% at about 3 days (51.5% early, 54.9% on 28.12). Above the 50% target, below short10 (60.8%) and short11 (64.2%). Template review done: the provisional template STAYS. Plan doc updated (template paragraph + one score per Short).
 Windsor check 31.12 (Eyal asked, re a second channel): plan = TRIAL (not paid). Upload limit is per TEAM, not per channel: "1 upload a day for this team", resets midnight Pacific; paid plans allow up to 100 YouTube uploads a day (Basic $19/mo annual, $23 monthly; 3 data sources, 75 accounts). Free plan: 10 sources / 15 accounts for the first 30 days, then 1 source / 1 account. First Windsor action 16.12 18:41 UTC, so the extra capacity probably ends around 15.1.2027 (not confirmed; Eyal can see it in Windsor). A second channel would share the single daily upload.
 
-## short23_teaspoon.mp4 - PENDING UPLOAD TODAY, Friday 1.1.2027, private (built live with Eyal, night of 31.12-1.1; he moved it ahead of short22). THE 1.1 RUN: upload THIS one, build nothing, do the weekly review.
+## short23_teaspoon.mp4 - UPLOADED 1.1.2027 ~10:10 Israel (scheduled run), id uV8rPPg64gE, private - Eyal marks AI use and publishes (claim hook, FAST type ~1.2 s, path-traced kitchen + ray-traced Earth)
 Eyal, 31.12 (live): wants the videos to go up a level, "the highest level you can make", drawing viewers in by realism.
 New look: 0-7.6 s real path-traced kitchen (Blender Cycles + pybullet), spoon with glowing matter, everything on the table falls into it and shatters; release; white swell; 7.6-35.5 s new ray-traced Earth with a volumetric fireball and shock wall. Code: generator/teaspoon/ (kitchen.py, blast.c, score.py, make.py). CC0 textures/HDRI: npm aframe-enviropacks (Poly Haven, ambientCG).
 Finished 1.1, 04:35: 35.5 s, 57 MB, -13.8 LUFS, peak -3.0 dBFS. Preview sent to Eyal; full version waiting for his reaction. Claim hook; first visible damage about 1.2 s (FAST type). No "Tomorrow" line. Score palette: spoon tap, glass harmonica, ceramic/glass modes, drums that speed up, low horns (score.py).
@@ -692,3 +693,5 @@ Which disaster should we simulate next?
 #space #science #whatif #neutronstar #gravity #astronomy #physics #shorts
 
 Eyal, 1.1 (live, about 08:00): ORDER CHANGED. This overrides every earlier date for these two: Friday 1.1 = short23 teaspoon, Saturday 2.1 = short22 Sun vanished. One upload a day, both private. The 2.1 run uploads short22 and builds the next Short for 3.1.
+
+1.1 scheduled run: short23 uploaded through Windsor, id uV8rPPg64gE, private, metadata as in its section. Nothing built (per the log). Saturday 2.1: upload short22 (PENDING) and build the Short for 3.1.
