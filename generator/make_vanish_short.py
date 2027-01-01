@@ -13,7 +13,7 @@ for a,b,x,y in CAP:
     fd='{\\fad(%d,%d)}'%(0 if a==0 else 200,0 if b==D else 180); k=1.21 # libass sizes Inter smaller than PIL for the same number
     E+=[f'Dialogue: 0,{f(a)},{f(b)},A,,0,0,180,,{fd}{{\\fs{int(fit(x,74)*k)}}}{x}',f'Dialogue: 0,{f(a)},{f(b)},B,,0,0,278,,{fd}{{\\fs{int(fit(y,54)*k)}}}{y}']
 sys.path.insert(0,G); _w,_h=W,H; from vanish_cam import *; W,H=_w,_h
-TOM=39.0
+TOM=99.0 # no 'Tomorrow' line
 def temp(d): return 15-88*math.log(1+d/3)/math.log(1+365/3)
 def counter(s):
     if s>=TOM: return None
@@ -29,7 +29,6 @@ while t<=D+.01:
         if last: E.append(f'Dialogue: 0,{f(s0)},{f(t)},C,,0,0,384,,{last}')
         s0=t; last=x
     t+=1/30
-E.append(f'Dialogue: 0,{f(TOM)},{f(D)},T,,0,0,388,,{{\\fad(300,0)}}Tomorrow: a teaspoon of neutron star on Earth')
 E.append(f'Dialogue: 0,{f(0)},{f(D)},N,,0,0,452,,Thought experiment. Not to scale.')
 lab=lambda t,x,y,txt,al=4,op=0: E.append(f'Dialogue: 1,{f(t)},{f(t+1/15)},L,,0,0,0,,{{\\an{al}\\pos({x:.0f},{y:.0f})\\alpha&H{int(min(255,op)):02X}&}}{txt}')
 t=0

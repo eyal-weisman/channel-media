@@ -612,9 +612,9 @@ Channel totals, Studio all time, screenshot late 30.12: 9.7K views, 114 likes (1
 
 31.12 scheduled run: short21 uploaded through Windsor, id 3kPWDjMoEys, private, metadata as in its section. Next: build the Short for 1.1 ("What If the Sun Vanished?") and mark it PENDING UPLOAD.
 
-## short22_sun_vanished.mp4 - PENDING UPLOAD on Friday 1.1.2027, private (built by the 31.12 scheduled run; the 31.12 quota went to short21)
+## short22_sun_vanished.mp4 - PENDING UPLOAD on Saturday 2.1.2027, private (moved from 1.1 by Eyal; NOT on 1.1) (built by the 31.12 scheduled run; the 31.12 quota went to short21)
 42.0 s, 19.3 MB, all in code, text only, one shot with a dive and dissolve (like short21): inner solar system from above, the Sun disappears at 0.8 s (no flash), the LAST SUNLIGHT ring leaves at light speed; Mercury goes dark at 6.1 s and Venus at 10.7 s and each leaves its orbit in a straight line (gravity's change moves at the same speed); dive to Earth; at 14.5 s (8 min 20 s) Earth's daylight goes out, city lights, Jupiter still shining; days -> a year -> 1,000 years: ice spreads, slow pull back into the dark. Counter: time since the Sun vanished, then day + average temperature, then years. Claim hook ("If the Sun vanished right now, you wouldn't notice for 8 minutes"), dark ending. -13.9 LUFS, peak -4.6 dBFS.
-NEW: first "Tomorrow:" end line (39-42 s): "Tomorrow: a teaspoon of neutron star on Earth". So the 1.1 run must build that topic for 2.1 (Eyal liked it on 30.12), unless Eyal says otherwise.
+The "Tomorrow:" end line was REMOVED on 1.1, because the teaspoon now goes up first; the year counter runs to the end instead.
 Experiment: NOT a clean fast/slow data point: the big visible event (the Sun vanishing) is at 0.8 s, but Earth itself changes only at 14.5 s. Hook type = claim.
 Build: generator/vanish.h + vanish_cam.py (same timing in Python) + vanish_cues.py + make_vanish_short.py <work dir> <out> (about 12 min on 2 cores; STEP=6 preview 3 min).
 Our own estimates (say so if asked): Jupiter's last reflected light reaches Earth 76-97 min after the Sun vanishes (43 min Sun->Jupiter + 33-54 min Jupiter->Earth, NASA distances), i.e. 68-89 min after Earth goes dark. Temperature counter: 15 - 88*ln(1+d/3)/ln(1+365/3) degC (about -3 at day 5, -73 at a year), a rough curve through Caltech's figures, not a model.
@@ -655,7 +655,7 @@ Eyal, 31.12 (live): "What If Stephenson 2-18 Replaced the Sun?" (3kPWDjMoEys) is
 Eyal, 31.12 (live): "What If Two Neutron Stars Collided?" (short18) "stayed to watch" 57.6% at about 3 days (51.5% early, 54.9% on 28.12). Above the 50% target, below short10 (60.8%) and short11 (64.2%). Template review done: the provisional template STAYS. Plan doc updated (template paragraph + one score per Short).
 Windsor check 31.12 (Eyal asked, re a second channel): plan = TRIAL (not paid). Upload limit is per TEAM, not per channel: "1 upload a day for this team", resets midnight Pacific; paid plans allow up to 100 YouTube uploads a day (Basic $19/mo annual, $23 monthly; 3 data sources, 75 accounts). Free plan: 10 sources / 15 accounts for the first 30 days, then 1 source / 1 account. First Windsor action 16.12 18:41 UTC, so the extra capacity probably ends around 15.1.2027 (not confirmed; Eyal can see it in Windsor). A second channel would share the single daily upload.
 
-## short23_teaspoon.mp4 - PENDING UPLOAD on Saturday 2.1.2027, private (built live with Eyal, night of 31.12-1.1). THE 1.1 RUN MUST NOT BUILD IT AGAIN: upload short22 and do the weekly review only.
+## short23_teaspoon.mp4 - PENDING UPLOAD TODAY, Friday 1.1.2027, private (built live with Eyal, night of 31.12-1.1; he moved it ahead of short22). THE 1.1 RUN: upload THIS one, build nothing, do the weekly review.
 Eyal, 31.12 (live): wants the videos to go up a level, "the highest level you can make", drawing viewers in by realism.
 New look: 0-7.6 s real path-traced kitchen (Blender Cycles + pybullet), spoon with glowing matter, everything on the table falls into it and shatters; release; white swell; 7.6-35.5 s new ray-traced Earth with a volumetric fireball and shock wall. Code: generator/teaspoon/ (kitchen.py, blast.c, score.py, make.py). CC0 textures/HDRI: npm aframe-enviropacks (Poly Haven, ambientCG).
 Finished 1.1, 04:35: 35.5 s, 57 MB, -13.8 LUFS, peak -3.0 dBFS. Preview sent to Eyal; full version waiting for his reaction. Claim hook; first visible damage about 1.2 s (FAST type). No "Tomorrow" line. Score palette: spoon tap, glass harmonica, ceramic/glass modes, drums that speed up, low horns (score.py).
@@ -690,3 +690,5 @@ Original animation and sound design, made from scratch for this channel.
 Which disaster should we simulate next?
 
 #space #science #whatif #neutronstar #gravity #astronomy #physics #shorts
+
+Eyal, 1.1 (live, about 08:00): ORDER CHANGED. This overrides every earlier date for these two: Friday 1.1 = short23 teaspoon, Saturday 2.1 = short22 Sun vanished. One upload a day, both private. The 2.1 run uploads short22 and builds the next Short for 3.1.
