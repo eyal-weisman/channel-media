@@ -655,6 +655,38 @@ Eyal, 31.12 (live): "What If Stephenson 2-18 Replaced the Sun?" (3kPWDjMoEys) is
 Eyal, 31.12 (live): "What If Two Neutron Stars Collided?" (short18) "stayed to watch" 57.6% at about 3 days (51.5% early, 54.9% on 28.12). Above the 50% target, below short10 (60.8%) and short11 (64.2%). Template review done: the provisional template STAYS. Plan doc updated (template paragraph + one score per Short).
 Windsor check 31.12 (Eyal asked, re a second channel): plan = TRIAL (not paid). Upload limit is per TEAM, not per channel: "1 upload a day for this team", resets midnight Pacific; paid plans allow up to 100 YouTube uploads a day (Basic $19/mo annual, $23 monthly; 3 data sources, 75 accounts). Free plan: 10 sources / 15 accounts for the first 30 days, then 1 source / 1 account. First Windsor action 16.12 18:41 UTC, so the extra capacity probably ends around 15.1.2027 (not confirmed; Eyal can see it in Windsor). A second channel would share the single daily upload.
 
-## short23_teaspoon.mp4 - IN PROGRESS, built live with Eyal from the night of 31.12 (for Saturday 2.1). THE 1.1 RUN MUST NOT BUILD IT AGAIN: upload short22 and do the weekly review only.
+## short23_teaspoon.mp4 - PENDING UPLOAD on Saturday 2.1.2027, private (built live with Eyal, night of 31.12-1.1). THE 1.1 RUN MUST NOT BUILD IT AGAIN: upload short22 and do the weekly review only.
 Eyal, 31.12 (live): wants the videos to go up a level, "the highest level you can make", drawing viewers in by realism.
 New look: 0-7.6 s real path-traced kitchen (Blender Cycles + pybullet), spoon with glowing matter, everything on the table falls into it and shatters; release; white swell; 7.6-35.5 s new ray-traced Earth with a volumetric fireball and shock wall. Code: generator/teaspoon/ (kitchen.py, blast.c, score.py, make.py). CC0 textures/HDRI: npm aframe-enviropacks (Poly Haven, ambientCG).
+Finished 1.1, 04:35: 35.5 s, 57 MB, -13.8 LUFS, peak -3.0 dBFS. Preview sent to Eyal; full version waiting for his reaction. Claim hook; first visible damage about 1.2 s (FAST type). No "Tomorrow" line. Score palette: spoon tap, glass harmonica, ceramic/glass modes, drums that speed up, low horns (score.py).
+Our own estimates (say so if asked): 5 ml x ~4e17 kg/m3 = about 2 billion tonnes (published figures run from 1 to 10 billion tons); its pull equals Earth's at about 3-4 m and is hundreds of g at 10 cm. Energy from neutron decay alone (0.08% of the mass, Gizmodo's figure) for 1-2 billion tonnes = 0.7-1.5e26 J, against 1.3e24-5.8e25 J for the dinosaur asteroid. One star 20 km wide = about 8e17 teaspoons. How the blast looks and its timing are our illustration.
+Title: What If a Teaspoon of Neutron Star Landed on Earth? 🥄💥 #space #science #whatif
+Tags: what if, neutron star, teaspoon of neutron star, neutron star on earth, densest matter, gravity, shock wave, space simulation, astronomy, science explained
+Pinned comment: One teaspoon. Over a billion tons. 🥄 What should we put on the kitchen table next: a piece of the Sun or a tiny black hole?
+Description:
+What if a teaspoon of neutron star landed on Earth?
+
+• One teaspoon would weigh over a billion tons, about as much as a mountain. Published estimates run from about 1 to 10 billion tons.
+• Its own gravity would pull in everything on the table. Within a few meters it would pull harder than Earth does (our estimate).
+• Inside the star, crushing gravity keeps this matter squeezed. Take it away and it expands violently.
+• The energy released would be more than the asteroid that ended the dinosaurs (our estimate from published figures).
+• A shock wave can run around the whole planet: the pressure wave of Krakatoa in 1883 went around 3 to 4 times.
+• After the dinosaur asteroid, debris falling back heated the upper atmosphere until the sky glowed red.
+• One neutron star, only about 20 km wide, holds roughly a billion billion teaspoons (our estimate).
+
+This is a thought experiment, not a prediction. Nobody can bring neutron star matter to Earth. Animation is not to scale, the kitchen is shown in extreme slow motion, and the look and timing of the blast are our own illustration.
+
+Sources:
+https://science.nasa.gov/universe/neutron-stars-are-weird
+https://www.astronomy.com/science/what-would-happen-if-tablespoonful-neutron-star-was-brought-to-earth/
+https://gizmodo.com/5805244/what-would-a-teaspoonful-of-neutron-star-do-to-you
+https://arxiv.org/abs/1403.6391
+https://nautil.us/the-sound-so-loud-that-it-circled-the-earth-four-times-235101/
+https://www.colorado.edu/today/2013/03/27/cu-study-provides-new-evidence-ancient-asteroid-caused-global-firestorm-earth
+
+Earth maps: NASA. Wood texture and window view: Poly Haven and ambientCG (CC0).
+Original animation and sound design, made from scratch for this channel.
+
+Which disaster should we simulate next?
+
+#space #science #whatif #neutronstar #gravity #astronomy #physics #shorts

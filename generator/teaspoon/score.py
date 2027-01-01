@@ -3,7 +3,7 @@ a spoon tapped on porcelain, glass-harmonica tones, objects as tuned ceramic and
 war drums that speed up with the shock front, low horns, and the same spoon tap to end. G minor, 36 s, tonal sounds only."""
 import sys,wave,numpy as np
 from scipy.signal import butter,sosfilt,fftconvolve
-out=sys.argv[1]; bk=[float(x) for x in sys.argv[2:6]] or [2.77,3.7,4.53,6.93]; REL=bk[3] if len(bk)>3 else 6.93; HIT=REL+.62; END=29.6; D=35.5; sr=44100; n=int(D*sr); dry=np.zeros((n,2)); wet=np.zeros((n,2)); R=np.random.default_rng(5)
+out=sys.argv[1]; bk=[float(x) for x in sys.argv[2:6]] or [2.77,3.57,4.40,6.93]; REL=bk[3] if len(bk)>3 else 6.93; HIT=REL+.62; END=29.6; D=35.5; sr=44100; n=int(D*sr); dry=np.zeros((n,2)); wet=np.zeros((n,2)); R=np.random.default_rng(5)
 hz=lambda m:440*2**((m-69)/12); Q=lambda d:np.arange(int(d*sr))/sr; sm=lambda a,b,x:(lambda q:q*q*(3-2*q))(np.clip((x-a)/(b-a),0,1))
 def put(b,t,y,p=0.,g=1.):
     i=int(max(0,t)*sr); y=y[:max(0,n-i)]; b[i:i+len(y),0]+=y*g*np.cos((p+1)*np.pi/4); b[i:i+len(y),1]+=y*g*np.sin((p+1)*np.pi/4)
