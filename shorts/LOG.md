@@ -16,7 +16,7 @@
 | 2026-12-24 (for 25.12) | short12_black_hole.mp4 | l3L_nFEvyMg | private - REPLACED by short12b, keep private, do not publish | narration test 1: claim hook + cold open + am_michael voice; traced light bending |
 | 2026-12-27 | short13_asteroid.mp4 | OKNHEesSSw0 | private - Eyal marks AI use and publishes | claim hook + cold open; narration + AI shots (does not decide the narration test) |
 | 2026-12-31 | short21_stephenson.mp4 | 3kPWDjMoEys | public, published by Eyal 31.12 (comment pinned) | question hook, no cold open; calm wide solar-system story (not a clean fast/slow data point) |
-| 2027-01-01 | short23_teaspoon.mp4 | uV8rPPg64gE | private - Eyal marks AI use and publishes | claim hook, no cold open; FAST type (first damage ~1.2 s); new realistic look (path-traced kitchen) |
+| 2027-01-01 | short23_teaspoon.mp4 | uV8rPPg64gE | public, AI use marked and published by Eyal 1.1 | claim hook, no cold open; FAST type (first damage ~1.2 s); new realistic look (path-traced kitchen) |
 
 ## Data check 2026-12-19 (Windsor; analytics lag ~2 days, lifetime views as of today)
 | video | hook | lifetime views | day-1 views | engaged/views day 1 |
@@ -697,3 +697,4 @@ Eyal, 1.1 (live, about 08:00): ORDER CHANGED. This overrides every earlier date 
 1.1 scheduled run: short23 uploaded through Windsor, id uV8rPPg64gE, private, metadata as in its section. Nothing built (per the log). Saturday 2.1: upload short22 (PENDING) and build the Short for 3.1.
 Weekly review 1.1 (scheduled): Windsor views (may lag): Moon 2359, neutron stars 1736, Earth-Sun 1540, rogue 1406, spin 254, fall BH 108, asteroid 7, long 2. Subscribers ~6/week vs target 25 = weakest. Fast/slow experiment not decided (slow: short18, short19; fast: short20, short23); template unchanged. Asked Eyal for 72 h 'stayed to watch' of short19/20/21, watch hours, subscribers, long-video CTR/impressions. Plan doc: weekly-review paragraph added (1.1), nothing else changed.
 Correction, 1.1 (live): the daily task runs Sunday to Friday only, so nothing runs on Saturday 2.1. short22 (Sun vanished) goes up with the Sunday 3.1 run, unless Eyal asks in the live chat for a Saturday upload (then it is marked as uploaded above).
+Eyal, 1.1 (live): short23 (uV8rPPg64gE) marked AI use = Yes and made PUBLIC by him. Pinned comment not confirmed yet. Measure 'stayed to watch' at 72 h (4.1). AI-disclosure question discussed: he keeps marking.
