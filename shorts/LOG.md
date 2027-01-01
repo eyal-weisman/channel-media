@@ -619,7 +619,7 @@ The "Tomorrow:" end line was REMOVED on 1.1, because the teaspoon now goes up fi
 Experiment: NOT a clean fast/slow data point: the big visible event (the Sun vanishing) is at 0.8 s, but Earth itself changes only at 14.5 s. Hook type = claim.
 Build: generator/vanish.h + vanish_cam.py (same timing in Python) + vanish_cues.py + make_vanish_short.py <work dir> <out> (about 12 min on 2 cores; STEP=6 preview 3 min).
 Our own estimates (say so if asked): Jupiter's last reflected light reaches Earth 76-97 min after the Sun vanishes (43 min Sun->Jupiter + 33-54 min Jupiter->Earth, NASA distances), i.e. 68-89 min after Earth goes dark. Temperature counter: 15 - 88*ln(1+d/3)/ln(1+365/3) degC (about -3 at day 5, -73 at a year), a rough curve through Caltech's figures, not a model.
-Title: What If the Sun Vanished? ☀️⚫ #space #science #whatif
+Title: If the Sun Vanished, You'd Have 8 Minutes ☀️⚫ #space #science #whatif  (changed 1.1 by Eyal's title rule)
 Tags: what if, what if the sun vanished, sun disappeared, speed of gravity, speed of light, 8 minutes, frozen earth, space simulation, astronomy, science explained
 Pinned comment: For 8 minutes and 20 seconds the Sun would already be gone, and nobody on Earth would know. ☀️ What should vanish next: the Moon or Jupiter?
 Description:
@@ -711,7 +711,7 @@ Experiment: not a clean fast/slow point (first visible damage at 0 s in the cold
 Score palette (new): bowed string ensemble ostinato, wordless choir (vowel formants), low tubular bells, Karplus-Strong harp, timpani; E minor. -15.6 LUFS, peak -2.2 dBFS.
 Checks done: 36 frames incl. 5 in the first second; captions clear of Jupiter (moved to y 132/224 for this clip); no hard cuts (scene detection); soft morph at clip 20-21 s (wave -> volcanic coast) accepted; Moon visible beside rising Jupiter for ~2 s (works as a size comparison).
 Our calculations from NASA data (say so if asked): width 2*atan(71,492/384,400) = 21.1 deg vs Moon 0.52 deg (~40x); tidal pull ratio = Jupiter mass / Moon mass = 1.898e27/7.346e22 = 25,839; orbit period at 384,400 km around Jupiter ~1.5 days; brightness ~7,600x the full Moon ((71,492/1,737)^2 x 0.538/0.12); Earth's distance would be just inside Io's (~422,000 km); Roche limit ~110,000 km, so Earth is not torn apart.
-Title: What If Jupiter Replaced the Moon? 🪐🌕 #space #science #whatif
+Title: If Jupiter Replaced the Moon, Earth Would Become Its Moon 🪐 #space #science #whatif  (changed 1.1 by Eyal's title rule)
 Tags: what if, jupiter, jupiter replaced the moon, jupiter instead of the moon, tides, io, volcanoes, space simulation, astronomy, science explained
 Pinned comment: Jupiter in the Moon's place would look 40 times wider, and Earth would end up as its moon. 🪐 Which planet should we put in the Moon's spot next: Saturn or Mars?
 Description:
@@ -737,3 +737,6 @@ The footage was generated with an AI video model (Meta Muse) from our own prompt
 Which disaster should we simulate next?
 
 #space #science #whatif #jupiter #moon #astronomy #physics #shorts
+
+## STANDING RULE: titles (Eyal, 1.1.2027, live): not every Short title starts with "What If". Overrides "Titles always start with What If" in the task prompt and the plan.
+Vary the opening: "If ..., ...", "Imagine ...", "... in 8 Minutes", a claim or a number first. "What If" at most every third title. Each title must still read clearly as hypothetical (If / Imagine / Could / a question), never as news. Keep an emoji and #space #science #whatif at the end. Already-published titles unchanged unless Eyal says so.
